@@ -321,88 +321,78 @@
     async function loadRSSFeed(rssUrl, containerId, sourceName) {
         const container = document.getElementById(containerId);
         if (!container) return;
-        const proxyUrl = `https://api.allorigins.win/get?url=${encodeURIComponent(rssUrl)}`;
+
+        const apiUrl = `https://api.rss2json.com/v1/api.json?rss_url=${encodeURIComponent(rssUrl)}`;
 
         try {
-            const response = await fetch(proxyUrl);
+            const response = await fetch(apiUrl);
             const data = await response.json();
-            
-            if (data.contents) {
-                const parser = new DOMParser();
-                const xmlDoc = parser.parseFromString(data.contents, "text/xml");
-                const items = xmlDoc.querySelectorAll("item");
 
-                if (items.length > 0) {
-                    if (container.innerHTML.includes('Loading feeds...')) {
-                        container.innerHTML = '';
-                    }
-
-                    let count = 0;
-                    items.forEach(item => {
-                        if (count >= 2) return;
-                        
-                        const title = item.querySelector("title") ? item.querySelector("title").textContent : "Untitled Story";
-                        const link = item.querySelector("link") ? item.querySelector("link").textContent : "#";
-                        const descriptionNode = item.querySelector("description");
-                        const pubDateNode = item.querySelector("pubDate");
-
-                        const dateStr = pubDateNode ? pubDateNode.textContent.substring(0, 16) : 'Recent';
-                        const rawDesc = descriptionNode ? descriptionNode.textContent : 'Read full story...';
-                        const snippet = rawDesc.replace(/<[^>]*>?/gm, '').substring(0, 120);
-
-                        const cardHTML = `
-                            <a href="${link}" target="_blank" class="card-link">
-                                <div class="card">
-                                    <div>
-                                        <div class="meta-row">
-                                            <span class="outlet-tag">${sourceName}</span>
-                                            <span class="date">${dateStr}</span>
-                                        </div>
-                                        <h3 class="headline-title">${title}</h3>
-                                        <p>${snippet}...</p>
-                                    </div>
-                                </div>
-                            </a>
-                        `;
-                        container.innerHTML += cardHTML;
-                        count++;
-                    });
+            if (data.status === "ok" && Array.isArray(data.items) && data.items.length > 0) {
+                if (container.innerHTML.includes("Loading feeds...")) {
+                    container.innerHTML = "";
                 }
+
+                data.items.slice(0, 2).forEach(item => {
+                    const title = item.title || "Untitled Story";
+                    const link = item.link || "#";
+                    const dateStr = item.pubDate ? item.pubDate.substring(0, 10) : "Recent";
+                    const cleanDesc = (item.description || "Read full story...")
+                        .replace(/<[^>]*>?/gm, "")
+                        .trim()
+                        .substring(0, 120);
+
+                    const cardHTML = `
+                        <a href="${link}" target="_blank" rel="noopener noreferrer" class="card-link">
+                            <div class="card">
+                                <div>
+                                    <div class="meta-row">
+                                        <span class="outlet-tag">${sourceName}</span>
+                                        <span class="date">${dateStr}</span>
+                                    </div>
+                                    <h3 class="headline-title">${title}</h3>
+                                    <p>${cleanDesc}...</p>
+                                </div>
+                            </div>
+                        </a>
+                    `;
+                    container.insertAdjacentHTML("beforeend", cardHTML);
+                });
             }
         } catch (error) {
-            console.error("Error loading feed for " + sourceName, error);
+            console.error(`Error loading feed for ${sourceName}:`, error);
         }
     }
 
     document.addEventListener("DOMContentLoaded", () => {
         // London & South East
         loadRSSFeed("https://feeds.bbci.co.uk/news/england/london/rss.xml", "london-se-grid", "BBC London");
-        loadRSSFeed("https://www.standard.co.uk/news/london/rss", "london-se-grid", "Evening Standard");
+        loadRSSFeed("https://www.theguardian.com/uk/london/rss", "london-se-grid", "The Guardian");
 
         // Scotland
         loadRSSFeed("https://feeds.bbci.co.uk/news/scotland/rss.xml", "scotland-grid", "BBC Scotland");
-        loadRSSFeed("https://www.scotsman.com/news/rss", "scotland-grid", "The Scotsman");
+        loadRSSFeed("https://www.theguardian.com/uk/scotland/rss", "scotland-grid", "The Guardian");
 
         // Wales
         loadRSSFeed("https://feeds.bbci.co.uk/news/wales/rss.xml", "wales-grid", "BBC Wales");
-        loadRSSFeed("https://www.walesonline.co.uk/?service=rss", "wales-grid", "Wales Online");
+        loadRSSFeed("https://www.theguardian.com/uk/wales/rss", "wales-grid", "The Guardian");
 
         // Northern Ireland
         loadRSSFeed("https://feeds.bbci.co.uk/news/northern_ireland/rss.xml", "northern-ireland-grid", "BBC NI");
-        loadRSSFeed("https://www.belfasttelegraph.co.uk/rss/", "northern-ireland-grid", "Belfast Telegraph");
+        loadRSSFeed("https://www.theguardian.com/uk/northernireland/rss", "northern-ireland-grid", "The Guardian");
 
         // Midlands
-        loadRSSFeed("https://feeds.bbci.co.uk/news/england/stoke_and_staffordshire/rss.xml", "midlands-grid", "BBC Midlands");
-        loadRSSFeed("https://www.birminghammail.co.uk/?service=rss", "midlands-grid", "Birmingham Mail");
+        loadRSSFeed("https://feeds.bbci.co.uk/news/england/birmingham_and_black_country/rss.xml", "midlands-grid", "BBC Midlands");
+        loadRSSFeed("https://feeds.bbci.co.uk/news/england/nottingham/rss.xml", "midlands-grid", "BBC Nottingham");
 
         // North of England
-        loadRSSFeed("https://feeds.bbci.co.uk/news/england/manchester/rss.xml", "north-england-grid", "BBC North");
-        loadRSSFeed("https://www.manchestereveningnews.co.uk/?service=rss", "north-england-grid", "Manchester Evening News");
+        loadRSSFeed("https://feeds.bbci.co.uk/news/england/manchester/rss.xml", "north-england-grid", "BBC Manchester");
+        loadRSSFeed("https://feeds.bbci.co.uk/news/england/leeds/rss.xml", "north-england-grid", "BBC Yorkshire");
 
         // UK Politics
         loadRSSFeed("https://feeds.bbci.co.uk/news/politics/rss.xml", "uk-politics-grid", "BBC Politics");
         loadRSSFeed("https://www.theguardian.com/politics/rss", "uk-politics-grid", "The Guardian");
     });
-</script>
+    </script>
 </body>
 </html>

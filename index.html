@@ -111,6 +111,106 @@
             background-color: var(--accent-hover);
             border-color: #b22222;
         }
+
+        /* UK Leading Stories Embed Styles */
+        .olit-leads-embed {
+            max-width: 1350px;
+            margin: 0 auto 45px auto;
+        }
+        .olit-leads-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: baseline;
+            border-bottom: 2px solid var(--border-sharp);
+            padding-bottom: 6px;
+            margin-bottom: 20px;
+            gap: 12px;
+            flex-wrap: wrap;
+        }
+        .olit-leads-title {
+            margin: 0;
+            font-size: 1.5rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+        .olit-leads-meta {
+            font-family: monospace;
+            font-size: 0.8rem;
+            color: var(--text-muted);
+        }
+        .olit-leads-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+            gap: 25px;
+        }
+        .olit-lead-card-link {
+            text-decoration: none;
+            color: inherit;
+            display: flex;
+        }
+        .olit-lead-card {
+            background-color: transparent;
+            border: 1px solid var(--border-sharp);
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            width: 100%;
+        }
+        .olit-lead-card-link:hover .olit-lead-card {
+            border-width: 2px;
+        }
+        .olit-lead-img {
+            width: 100%;
+            height: 180px;
+            object-fit: cover;
+            display: block;
+            border-bottom: 1px solid var(--border-sharp);
+        }
+        .olit-lead-body {
+            padding: 18px 20px 14px 20px;
+        }
+        .olit-lead-region {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+            font-size: 0.72rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            color: #b22222;
+            margin-bottom: 6px;
+        }
+        .olit-lead-headline {
+            margin: 0 0 10px 0;
+            font-size: 1.15rem;
+            font-weight: 700;
+            line-height: 1.35;
+        }
+        .olit-lead-summary {
+            line-height: 1.5;
+            color: var(--text-muted);
+            font-size: 0.88rem;
+            margin: 0;
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+        }
+        .olit-lead-footer {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 10px 20px 16px 20px;
+            font-size: 0.75rem;
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+            text-transform: uppercase;
+        }
+        .outlet-tag {
+            font-weight: 700;
+            border-bottom: 1px solid var(--border-sharp);
+        }
+        .date {
+            color: var(--text-muted);
+            font-family: monospace;
+        }
+
+        /* Photo Showcase & Region Sections */
         .photo-showcase-container {
             max-width: 1350px;
             margin: 0 auto 45px auto;
@@ -153,53 +253,6 @@
             grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
             gap: 25px;
         }
-        .card-link {
-            text-decoration: none;
-            color: inherit;
-            display: flex;
-        }
-        .card {
-            background-color: transparent;
-            border: 1px solid var(--border-sharp);
-            padding: 20px;
-            display: flex;
-            flex-direction: column;
-            justify-content: space-between;
-            width: 100%;
-        }
-        .card-link:hover .card {
-            border-width: 2px;
-        }
-        .meta-row {
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-            margin-bottom: 10px;
-            font-size: 0.75rem;
-            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
-            text-transform: uppercase;
-        }
-        .outlet-tag {
-            font-weight: 700;
-            border-bottom: 1px solid var(--border-sharp);
-        }
-        .date {
-            color: var(--text-muted);
-            font-family: monospace;
-        }
-        h3.headline-title {
-            margin: 0 0 10px 0;
-            font-size: 1.15rem;
-            font-weight: 700;
-            line-height: 1.35;
-        }
-        p {
-            line-height: 1.5;
-            color: var(--text-muted);
-            font-size: 0.88rem;
-            margin: 0;
-            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
-        }
     </style>
 </head>
 <body>
@@ -218,6 +271,7 @@
     </div>
 
     <div class="sticky-nav">
+        <a href="#uk-leads">Leading Stories</a> •
         <a href="#london-se">London & SE</a> •
         <a href="#scotland">Scotland</a> •
         <a href="#wales">Wales</a> •
@@ -241,6 +295,17 @@
         </div>
     </div>
 
+    <!-- UK Leading Stories Embed -->
+    <section class="olit-leads-embed" id="uk-leads" aria-label="UK Leading Stories">
+        <div class="olit-leads-header">
+            <h2 class="olit-leads-title">UK Leading Stories</h2>
+            <span class="olit-leads-meta" id="olit-leads-timestamp">Loading...</span>
+        </div>
+        <div class="olit-leads-grid" id="olit-leads-grid">
+            <p style="padding: 10px;">Loading regional lead stories...</p>
+        </div>
+    </section>
+
     <div class="photo-showcase-container">
         <div class="photo-showcase-header">
             <span>Photo: UK Prime Minister, Andy Burnham, at U.N General Assembly</span>
@@ -251,28 +316,19 @@
         </div>
     </div>
 
-    <!-- London & South East Section -->
     <div class="region-section" id="london-se">
         <div class="region-header">London & South East</div>
-        <div class="stories-grid" id="london-se-grid">
-            <p style="padding: 10px;">Loading feeds...</p>
-        </div>
+        <div class="stories-grid" id="london-se-grid"></div>
     </div>
 
-    <!-- Scotland Section -->
     <div class="region-section" id="scotland">
         <div class="region-header">Scotland</div>
-        <div class="stories-grid" id="scotland-grid">
-            <p style="padding: 10px;">Loading feeds...</p>
-        </div>
+        <div class="stories-grid" id="scotland-grid"></div>
     </div>
 
-    <!-- Wales Section -->
     <div class="region-section" id="wales">
         <div class="region-header">Wales</div>
-        <div class="stories-grid" id="wales-grid">
-            <p style="padding: 10px;">Loading feeds...</p>
-        </div>
+        <div class="stories-grid" id="wales-grid"></div>
     </div>
 
     <div class="photo-showcase-container">
@@ -285,114 +341,104 @@
         </div>
     </div>
 
-    <!-- Northern Ireland Section -->
     <div class="region-section" id="northern-ireland">
         <div class="region-header">Northern Ireland</div>
-        <div class="stories-grid" id="northern-ireland-grid">
-            <p style="padding: 10px;">Loading feeds...</p>
-        </div>
+        <div class="stories-grid" id="northern-ireland-grid"></div>
     </div>
 
-    <!-- Midlands Section -->
     <div class="region-section" id="midlands">
         <div class="region-header">Midlands</div>
-        <div class="stories-grid" id="midlands-grid">
-            <p style="padding: 10px;">Loading feeds...</p>
-        </div>
+        <div class="stories-grid" id="midlands-grid"></div>
     </div>
 
-    <!-- North of England Section -->
     <div class="region-section" id="north-england">
         <div class="region-header">North of England</div>
-        <div class="stories-grid" id="north-england-grid">
-            <p style="padding: 10px;">Loading feeds...</p>
-        </div>
+        <div class="stories-grid" id="north-england-grid"></div>
     </div>
 
-    <!-- UK Politics & National Section -->
     <div class="region-section" id="uk-politics">
         <div class="region-header">UK Politics & National</div>
-        <div class="stories-grid" id="uk-politics-grid">
-            <p style="padding: 10px;">Loading feeds...</p>
-        </div>
+        <div class="stories-grid" id="uk-politics-grid"></div>
     </div>
 
     <script>
-    async function loadRSSFeed(rssUrl, containerId, sourceName) {
-        const container = document.getElementById(containerId);
-        if (!container) return;
+    (function () {
+        const JSON_PATH = "uk_lead_stories.json";
 
-        const apiUrl = `https://api.rss2json.com/v1/api.json?rss_url=${encodeURIComponent(rssUrl)}`;
+        function escapeHTML(str) {
+            return String(str || "")
+                .replace(/&/g, "&amp;")
+                .replace(/</g, "&lt;")
+                .replace(/>/g, "&gt;")
+                .replace(/"/g, "&quot;");
+        }
 
-        try {
-            const response = await fetch(apiUrl);
-            const data = await response.json();
+        async function loadOlitLeadStories() {
+            const grid = document.getElementById("olit-leads-grid");
+            const stamp = document.getElementById("olit-leads-timestamp");
+            if (!grid) return;
 
-            if (data.status === "ok" && Array.isArray(data.items) && data.items.length > 0) {
-                if (container.innerHTML.includes("Loading feeds...")) {
-                    container.innerHTML = "";
+            try {
+                const response = await fetch(`${JSON_PATH}?v=${Date.now()}`);
+                if (!response.ok) {
+                    throw new Error(`HTTP ${response.status}`);
                 }
 
-                data.items.slice(0, 2).forEach(item => {
-                    const title = item.title || "Untitled Story";
-                    const link = item.link || "#";
-                    const dateStr = item.pubDate ? item.pubDate.substring(0, 10) : "Recent";
-                    const cleanDesc = (item.description || "Read full story...")
-                        .replace(/<[^>]*>?/gm, "")
-                        .trim()
-                        .substring(0, 120);
+                const data = await response.json();
+                const stories = Array.isArray(data.stories) ? data.stories : [];
 
-                    const cardHTML = `
-                        <a href="${link}" target="_blank" rel="noopener noreferrer" class="card-link">
-                            <div class="card">
+                if (stamp) {
+                    stamp.textContent = data.updated_at ? `Updated: ${data.updated_at}` : "";
+                }
+
+                if (stories.length === 0) {
+                    grid.innerHTML = `<p style="padding: 10px;">No lead stories found in JSON.</p>`;
+                    return;
+                }
+
+                grid.innerHTML = stories.map(story => {
+                    const region = escapeHTML(story.region);
+                    const outlet = escapeHTML(story.outlet);
+                    const title = escapeHTML(story.title);
+                    const summary = escapeHTML(story.summary);
+                    const published = escapeHTML(story.published);
+                    const link = escapeHTML(story.link || "#");
+                    const imageHtml = story.image
+                        ? `<img class="olit-lead-img" src="${escapeHTML(story.image)}" alt="${title}" loading="lazy">`
+                        : "";
+
+                    return `
+                        <a href="${link}" target="_blank" rel="noopener noreferrer" class="olit-lead-card-link">
+                            <article class="olit-lead-card">
                                 <div>
-                                    <div class="meta-row">
-                                        <span class="outlet-tag">${sourceName}</span>
-                                        <span class="date">${dateStr}</span>
+                                    ${imageHtml}
+                                    <div class="olit-lead-body">
+                                        <div class="olit-lead-region">${region}</div>
+                                        <h3 class="olit-lead-headline">${title}</h3>
+                                        <p class="olit-lead-summary">${summary}</p>
                                     </div>
-                                    <h3 class="headline-title">${title}</h3>
-                                    <p>${cleanDesc}...</p>
                                 </div>
-                            </div>
+                                <div class="olit-lead-footer">
+                                    <span class="outlet-tag">${outlet}</span>
+                                    <span class="date">${published}</span>
+                                </div>
+                            </article>
                         </a>
                     `;
-                    container.insertAdjacentHTML("beforeend", cardHTML);
-                });
+                }).join("");
+            } catch (err) {
+                console.error("Failed to load UK lead stories:", err);
+                if (stamp) stamp.textContent = "JSON load error";
+                grid.innerHTML = `<p style="padding: 10px;">Could not load <code>${escapeHTML(JSON_PATH)}</code>. Run via a local web server and check the file path.</p>`;
             }
-        } catch (error) {
-            console.error(`Error loading feed for ${sourceName}:`, error);
         }
-    }
 
-    document.addEventListener("DOMContentLoaded", () => {
-        // London & South East
-        loadRSSFeed("https://feeds.bbci.co.uk/news/england/london/rss.xml", "london-se-grid", "BBC London");
-        loadRSSFeed("https://www.theguardian.com/uk/london/rss", "london-se-grid", "The Guardian");
-
-        // Scotland
-        loadRSSFeed("https://feeds.bbci.co.uk/news/scotland/rss.xml", "scotland-grid", "BBC Scotland");
-        loadRSSFeed("https://www.theguardian.com/uk/scotland/rss", "scotland-grid", "The Guardian");
-
-        // Wales
-        loadRSSFeed("https://feeds.bbci.co.uk/news/wales/rss.xml", "wales-grid", "BBC Wales");
-        loadRSSFeed("https://www.theguardian.com/uk/wales/rss", "wales-grid", "The Guardian");
-
-        // Northern Ireland
-        loadRSSFeed("https://feeds.bbci.co.uk/news/northern_ireland/rss.xml", "northern-ireland-grid", "BBC NI");
-        loadRSSFeed("https://www.theguardian.com/uk/northernireland/rss", "northern-ireland-grid", "The Guardian");
-
-        // Midlands
-        loadRSSFeed("https://feeds.bbci.co.uk/news/england/birmingham_and_black_country/rss.xml", "midlands-grid", "BBC Midlands");
-        loadRSSFeed("https://feeds.bbci.co.uk/news/england/nottingham/rss.xml", "midlands-grid", "BBC Nottingham");
-
-        // North of England
-        loadRSSFeed("https://feeds.bbci.co.uk/news/england/manchester/rss.xml", "north-england-grid", "BBC Manchester");
-        loadRSSFeed("https://feeds.bbci.co.uk/news/england/leeds/rss.xml", "north-england-grid", "BBC Yorkshire");
-
-        // UK Politics
-        loadRSSFeed("https://feeds.bbci.co.uk/news/politics/rss.xml", "uk-politics-grid", "BBC Politics");
-        loadRSSFeed("https://www.theguardian.com/politics/rss", "uk-politics-grid", "The Guardian");
-    });
+        if (document.readyState === "loading") {
+            document.addEventListener("DOMContentLoaded", loadOlitLeadStories);
+        } else {
+            loadOlitLeadStories();
+        }
+    })();
     </script>
 </body>
 </html>

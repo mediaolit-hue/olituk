@@ -87,7 +87,7 @@
             align-items: center;
             border-bottom: 1px solid var(--border-sharp);
             padding-bottom: 10px;
-            margin-bottom: 14px;
+            margin-bottom: 16px;
             gap: 12px;
             flex-wrap: wrap;
         }
@@ -102,59 +102,16 @@
             font-size: 0.78rem;
             color: var(--text-muted);
         }
-        .ai-tabs {
-            display: flex;
-            gap: 8px;
-            margin-bottom: 16px;
-            flex-wrap: wrap;
-        }
-        .ai-tab-btn {
-            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
-            font-size: 0.75rem;
-            font-weight: 700;
-            text-transform: uppercase;
-            letter-spacing: 0.8px;
-            background: transparent;
-            color: var(--text-main);
-            border: 1px solid var(--border-sharp);
-            padding: 6px 12px;
-            cursor: pointer;
-        }
-        .ai-tab-btn.active {
-            background: var(--text-main);
-            color: var(--bg-cream);
-        }
-        .ai-tab-content {
-            display: none;
+        .ai-summary-body {
             line-height: 1.65;
             font-size: 0.98rem;
         }
-        .ai-tab-content.active {
-            display: block;
-        }
-        .ai-tab-content ul {
-            margin: 8px 0 0 0;
+        .ai-summary-body ul {
+            margin: 12px 0 0 0;
             padding-left: 20px;
         }
-        .ai-tab-content li {
+        .ai-summary-body li {
             margin-bottom: 8px;
-        }
-        .ai-region-block {
-            margin-bottom: 14px;
-            padding-bottom: 10px;
-            border-bottom: 1px dashed #bbb;
-        }
-        .ai-region-block:last-child {
-            border-bottom: none;
-        }
-        .ai-region-title {
-            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
-            font-size: 0.8rem;
-            font-weight: 700;
-            text-transform: uppercase;
-            letter-spacing: 1px;
-            color: var(--accent-red);
-            margin-bottom: 4px;
         }
 
         .sticky-nav {
@@ -382,16 +339,11 @@
     <section class="ai-briefing-panel" id="ai-briefing-panel" aria-label="Olit UK A.I Overvie">
         <div class="ai-briefing-top">
             <h2 class="ai-briefing-heading">Olit UK A.I Overvie</h2>
-            <span class="ai-briefing-badge" id="ai-briefing-mode">Loading briefing...</span>
+            <span class="ai-briefing-badge" id="ai-briefing-mode">Loading overview...</span>
         </div>
-        <div class="ai-tabs" role="tablist">
-            <button type="button" class="ai-tab-btn active" data-tab="tab-narrative">Concatenated Narrative</button>
-            <button type="button" class="ai-tab-btn" data-tab="tab-relational">Common vs. Unique Across Nations</button>
-            <button type="button" class="ai-tab-btn" data-tab="tab-regional">Regional &amp; National Breakdown</button>
+        <div class="ai-summary-body" id="ai-briefing-body">
+            <p>Run <code>python build_olit_uk.py</code> to generate the overview.</p>
         </div>
-        <div class="ai-tab-content active" id="tab-narrative"></div>
-        <div class="ai-tab-content" id="tab-relational"></div>
-        <div class="ai-tab-content" id="tab-regional"></div>
     </section>
 
     <div class="sticky-nav">
@@ -528,27 +480,16 @@
                     toggleBtn.setAttribute("aria-expanded", String(isOpen));
                 });
             }
-
-            document.querySelectorAll(".ai-tab-btn").forEach(btn => {
-                btn.addEventListener("click", () => {
-                    document.querySelectorAll(".ai-tab-btn").forEach(b => b.classList.remove("active"));
-                    document.querySelectorAll(".ai-tab-content").forEach(c => c.classList.remove("active"));
-                    btn.classList.add("active");
-                    const target = document.getElementById(btn.dataset.tab);
-                    if (target) target.classList.add("active");
-                });
-            });
         }
 
         function renderBriefing(briefing) {
             const modeEl = document.getElementById("ai-briefing-mode");
-            const navEl = document.getElementById("tab-narrative");
-            const relEl = document.getElementById("tab-relational");
-            const regEl = document.getElementById("tab-regional");
+            const bodyEl = document.getElementById("ai-briefing-body");
+            if (!bodyEl) return;
 
             if (!briefing) {
                 if (modeEl) modeEl.textContent = "Unavailable";
-                if (navEl) navEl.innerHTML = "<p>Run <code>python build_olit_uk.py</code> to generate the overview.</p>";
+                bodyEl.innerHTML = "<p>Run <code>python build_olit_uk.py</code> to generate the overview.</p>";
                 return;
             }
 
@@ -556,40 +497,21 @@
                 modeEl.textContent = briefing.source_mode || "Generated";
             }
 
-            if (navEl) {
-                const paras = Array.isArray(briefing.concatenated_narrative)
-                    ? briefing.concatenated_narrative
-                    : [briefing.concatenated_narrative || ""];
-                navEl.innerHTML = paras
-                    .filter(Boolean)
-                    .map(p => `<p>${formatInlineBold(p)}</p>`)
-                    .join("");
-            }
+            const paragraphs = Array.isArray(briefing.paragraphs)
+                ? briefing.paragraphs
+                : (briefing.paragraphs ? [briefing.paragraphs] : []);
+            const bullets = Array.isArray(briefing.bullets) ? briefing.bullets : [];
 
-            if (relEl) {
-                const common = Array.isArray(briefing.common_threads) ? briefing.common_threads : [];
-                const unique = Array.isArray(briefing.unique_signatures) ? briefing.unique_signatures : [];
-                relEl.innerHTML = `
-                    <div class="ai-region-block">
-                        <div class="ai-region-title">What Is Common Across UK Nations &amp; Regions</div>
-                        <ul>${common.map(item => `<li>${formatInlineBold(item)}</li>`).join("")}</ul>
-                    </div>
-                    <div class="ai-region-block">
-                        <div class="ai-region-title">What Is Unique to Each Nation &amp; Region</div>
-                        <ul>${unique.map(item => `<li>${formatInlineBold(item)}</li>`).join("")}</ul>
-                    </div>
-                `;
-            }
+            const paraHtml = paragraphs
+                .filter(Boolean)
+                .map(p => `<p>${formatInlineBold(p)}</p>`)
+                .join("");
 
-            if (regEl) {
-                const sections = Array.isArray(briefing.regional_breakdown) ? briefing.regional_breakdown : [];
-                regEl.innerHTML = sections.map(sec => `
-                    <div class="ai-region-block">
-                        <div class="ai-region-title">${escapeHTML(sec.region || "")}</div>
-                        <ul>${(sec.bullets || []).map(b => `<li>${formatInlineBold(b)}</li>`).join("")}</ul>
-                    </div>
-                `).join("");
-            }
+            const bulletHtml = bullets.length
+                ? `<ul>${bullets.map(b => `<li>${formatInlineBold(b)}</li>`).join("")}</ul>`
+                : "";
+
+            bodyEl.innerHTML = (paraHtml + bulletHtml) || "<p>No overview content available.</p>";
         }
 
         function normalizeStory(item) {

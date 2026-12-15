@@ -1,48 +1,385 @@
 {
+  "version": "2.0",
+  "region_sections": [
+    "uk-leads",
+    "uk-politics",
+    "london-se",
+    "scotland",
+    "wales",
+    "northern-ireland",
+    "midlands",
+    "north-england"
+  ],
   "feeds": [
-    { "outlet": "BBC News UK", "region": "UK National Lead", "section": "uk-leads", "locality": "United Kingdom", "url": "https://feeds.bbci.co.uk/news/uk/rss.xml" },
-    { "outlet": "The Guardian UK", "region": "UK National Lead", "section": "uk-leads", "locality": "United Kingdom", "url": "https://www.theguardian.com/uk-news/rss" },
-    { "outlet": "The Independent UK", "region": "UK National Lead", "section": "uk-leads", "locality": "United Kingdom", "url": "https://www.independent.co.uk/news/uk/rss" },
-    { "outlet": "Sky News UK", "region": "UK National Lead", "section": "uk-leads", "locality": "United Kingdom", "url": "https://feeds.skynews.com/feeds/rss/uk.xml" },
-
-    { "outlet": "The Guardian Politics", "region": "UK Politics & National", "section": "uk-politics", "locality": "Westminster", "url": "https://www.theguardian.com/politics/rss" },
-    { "outlet": "The Independent Politics", "region": "UK Politics & National", "section": "uk-politics", "locality": "Westminster", "url": "https://www.independent.co.uk/news/uk/politics/rss" },
-    { "outlet": "Sky News Politics", "region": "UK Politics & National", "section": "uk-politics", "locality": "Westminster", "url": "https://feeds.skynews.com/feeds/rss/politics.xml" },
-
-    { "outlet": "BBC London", "region": "London & South East", "section": "london-se", "locality": "Greater London", "url": "https://feeds.bbci.co.uk/news/england/london/rss.xml" },
-    { "outlet": "Evening Standard London", "region": "London & South East", "section": "london-se", "locality": "London", "url": "https://www.standard.co.uk/news/london/rss" },
-    { "outlet": "MyLondon", "region": "London & South East", "section": "london-se", "locality": "Greater London", "url": "https://www.mylondon.news/?service=rss" },
-    { "outlet": "KentOnline", "region": "London & South East", "section": "london-se", "locality": "Kent", "url": "https://www.kentonline.co.uk/kent/news/?service=rss" },
-    { "outlet": "The Argus Sussex", "region": "London & South East", "section": "london-se", "locality": "Brighton & Sussex", "url": "https://www.theargus.co.uk/news/rss/" },
-    { "outlet": "Oxford Mail", "region": "London & South East", "section": "london-se", "locality": "Oxfordshire", "url": "https://www.oxfordmail.co.uk/news/rss/" },
-
-    { "outlet": "BBC Scotland", "region": "Scotland", "section": "scotland", "locality": "Scotland", "url": "https://feeds.bbci.co.uk/news/scotland/rss.xml" },
-    { "outlet": "The Scotsman", "region": "Scotland", "section": "scotland", "locality": "Edinburgh", "url": "https://www.scotsman.com/news/rss" },
-    { "outlet": "The Herald Scotland", "region": "Scotland", "section": "scotland", "locality": "Glasgow", "url": "https://www.heraldscotland.com/news/rss/" },
-    { "outlet": "STV News", "region": "Scotland", "section": "scotland", "locality": "Scotland", "url": "https://news.stv.tv/feed" },
-    { "outlet": "Press & Journal", "region": "Scotland", "section": "scotland", "locality": "Aberdeen & Highlands", "url": "https://www.pressandjournal.co.uk/feed/" },
-
-    { "outlet": "BBC Wales", "region": "Wales", "section": "wales", "locality": "Wales", "url": "https://feeds.bbci.co.uk/news/wales/rss.xml" },
-    { "outlet": "WalesOnline", "region": "Wales", "section": "wales", "locality": "Cardiff & Wales", "url": "https://www.walesonline.co.uk/?service=rss" },
-    { "outlet": "Nation.Cymru", "region": "Wales", "section": "wales", "locality": "Wales", "url": "https://nation.cymru/feed/" },
-    { "outlet": "South Wales Argus", "region": "Wales", "section": "wales", "locality": "Newport", "url": "https://www.southwalesargus.co.uk/news/rss/" },
-    { "outlet": "North Wales Live", "region": "Wales", "section": "wales", "locality": "North Wales", "url": "https://www.dailypost.co.uk/?service=rss" },
-
-    { "outlet": "BBC Northern Ireland", "region": "Northern Ireland", "section": "northern-ireland", "locality": "Northern Ireland", "url": "https://feeds.bbci.co.uk/news/northern_ireland/rss.xml" },
-    { "outlet": "Belfast Telegraph", "region": "Northern Ireland", "section": "northern-ireland", "locality": "Belfast", "url": "https://www.belfasttelegraph.co.uk/news/rss/" },
-    { "outlet": "The Irish News", "region": "Northern Ireland", "section": "northern-ireland", "locality": "Belfast & Ulster", "url": "https://www.irishnews.com/arc/outboundfeeds/rss/" },
-    { "outlet": "Belfast Live", "region": "Northern Ireland", "section": "northern-ireland", "locality": "Belfast", "url": "https://www.belfastlive.co.uk/?service=rss" },
-
-    { "outlet": "BBC Midlands", "region": "Midlands", "section": "midlands", "locality": "Midlands", "url": "https://feeds.bbci.co.uk/news/england/birmingham_and_black_country/rss.xml" },
-    { "outlet": "BirminghamLive", "region": "Midlands", "section": "midlands", "locality": "Birmingham", "url": "https://www.birminghammail.co.uk/?service=rss" },
-    { "outlet": "Express & Star", "region": "Midlands", "section": "midlands", "locality": "Black Country", "url": "https://www.expressandstar.com/news/feed/" },
-    { "outlet": "Nottinghamshire Live", "region": "Midlands", "section": "midlands", "locality": "Nottingham", "url": "https://www.nottinghampost.com/?service=rss" },
-    { "outlet": "Leicestershire Live", "region": "Midlands", "section": "midlands", "locality": "Leicester", "url": "https://www.leicestermercury.co.uk/?service=rss" },
-
-    { "outlet": "BBC Manchester", "region": "North of England", "section": "north-england", "locality": "Greater Manchester", "url": "https://feeds.bbci.co.uk/news/england/manchester/rss.xml" },
-    { "outlet": "Manchester Evening News", "region": "North of England", "section": "north-england", "locality": "Greater Manchester", "url": "https://www.manchestereveningnews.co.uk/?service=rss" },
-    { "outlet": "Liverpool Echo", "region": "North of England", "section": "north-england", "locality": "Liverpool & Merseyside", "url": "https://www.liverpoolecho.co.uk/?service=rss" },
-    { "outlet": "The Yorkshire Post", "region": "North of England", "section": "north-england", "locality": "Leeds & Yorkshire", "url": "https://www.yorkshirepost.co.uk/news/rss" },
-    { "outlet": "ChronicleLive", "region": "North of England", "section": "north-england", "locality": "Newcastle", "url": "https://www.chroniclelive.co.uk/?service=rss" }
+    {
+      "id": "bbc-uk-top",
+      "name": "BBC News — UK",
+      "outlet": "BBC News UK",
+      "section": "uk-leads",
+      "region": "UK National Lead",
+      "locality": "United Kingdom",
+      "website": "https://www.bbc.co.uk/news",
+      "rss_url": "https://feeds.bbci.co.uk/news/uk/rss.xml"
+    },
+    {
+      "id": "guardian-uk",
+      "name": "The Guardian — UK News",
+      "outlet": "The Guardian UK",
+      "section": "uk-leads",
+      "region": "UK National Lead",
+      "locality": "United Kingdom",
+      "website": "https://www.theguardian.com/uk-news",
+      "rss_url": "https://www.theguardian.com/uk-news/rss"
+    },
+    {
+      "id": "independent-uk",
+      "name": "The Independent — UK",
+      "outlet": "The Independent UK",
+      "section": "uk-leads",
+      "region": "UK National Lead",
+      "locality": "United Kingdom",
+      "website": "https://www.independent.co.uk/news/uk",
+      "rss_url": "https://www.independent.co.uk/news/uk/rss"
+    },
+    {
+      "id": "sky-news-uk",
+      "name": "Sky News — UK",
+      "outlet": "Sky News UK",
+      "section": "uk-leads",
+      "region": "UK National Lead",
+      "locality": "United Kingdom",
+      "website": "https://news.sky.com/uk",
+      "rss_url": "https://feeds.skynews.com/feeds/rss/uk.xml"
+    },
+    {
+      "id": "guardian-politics",
+      "name": "The Guardian — Politics",
+      "outlet": "The Guardian Politics",
+      "section": "uk-politics",
+      "region": "UK Politics & National",
+      "locality": "Westminster",
+      "website": "https://www.theguardian.com/politics",
+      "rss_url": "https://www.theguardian.com/politics/rss"
+    },
+    {
+      "id": "independent-politics",
+      "name": "The Independent — UK Politics",
+      "outlet": "The Independent Politics",
+      "section": "uk-politics",
+      "region": "UK Politics & National",
+      "locality": "Westminster",
+      "website": "https://www.independent.co.uk/news/uk/politics",
+      "rss_url": "https://www.independent.co.uk/news/uk/politics/rss"
+    },
+    {
+      "id": "sky-politics",
+      "name": "Sky News — Politics",
+      "outlet": "Sky News Politics",
+      "section": "uk-politics",
+      "region": "UK Politics & National",
+      "locality": "Westminster",
+      "website": "https://news.sky.com/politics",
+      "rss_url": "https://feeds.skynews.com/feeds/rss/politics.xml"
+    },
+    {
+      "id": "bbc-london",
+      "name": "BBC News — London",
+      "outlet": "BBC London",
+      "section": "london-se",
+      "region": "London & South East",
+      "locality": "Greater London",
+      "website": "https://www.bbc.co.uk/news/england/london",
+      "rss_url": "https://feeds.bbci.co.uk/news/england/london/rss.xml"
+    },
+    {
+      "id": "evening-standard-london",
+      "name": "Evening Standard — London",
+      "outlet": "Evening Standard London",
+      "section": "london-se",
+      "region": "London & South East",
+      "locality": "London",
+      "website": "https://www.standard.co.uk/news/london",
+      "rss_url": "https://www.standard.co.uk/news/london/rss"
+    },
+    {
+      "id": "mylondon-news",
+      "name": "MyLondon",
+      "outlet": "MyLondon",
+      "section": "london-se",
+      "region": "London & South East",
+      "locality": "Greater London",
+      "website": "https://www.mylondon.news",
+      "rss_url": "https://www.mylondon.news/?service=rss"
+    },
+    {
+      "id": "kentonline-news",
+      "name": "KentOnline",
+      "outlet": "KentOnline",
+      "section": "london-se",
+      "region": "London & South East",
+      "locality": "Kent",
+      "website": "https://www.kentonline.co.uk",
+      "rss_url": "https://www.kentonline.co.uk/kent/news/?service=rss"
+    },
+    {
+      "id": "the-argus-sussex",
+      "name": "The Argus — Brighton & Sussex",
+      "outlet": "The Argus Sussex",
+      "section": "london-se",
+      "region": "London & South East",
+      "locality": "Brighton & Sussex",
+      "website": "https://www.theargus.co.uk",
+      "rss_url": "https://www.theargus.co.uk/news/rss/"
+    },
+    {
+      "id": "oxford-mail",
+      "name": "Oxford Mail",
+      "outlet": "Oxford Mail",
+      "section": "london-se",
+      "region": "London & South East",
+      "locality": "Oxfordshire",
+      "website": "https://www.oxfordmail.co.uk",
+      "rss_url": "https://www.oxfordmail.co.uk/news/rss/"
+    },
+    {
+      "id": "bbc-scotland",
+      "name": "BBC News — Scotland",
+      "outlet": "BBC Scotland",
+      "section": "scotland",
+      "region": "Scotland",
+      "locality": "Scotland",
+      "website": "https://www.bbc.co.uk/news/scotland",
+      "rss_url": "https://feeds.bbci.co.uk/news/scotland/rss.xml"
+    },
+    {
+      "id": "the-scotsman",
+      "name": "The Scotsman",
+      "outlet": "The Scotsman",
+      "section": "scotland",
+      "region": "Scotland",
+      "locality": "Edinburgh",
+      "website": "https://www.scotsman.com/news",
+      "rss_url": "https://www.scotsman.com/news/rss"
+    },
+    {
+      "id": "herald-scotland",
+      "name": "The Herald Scotland",
+      "outlet": "The Herald Scotland",
+      "section": "scotland",
+      "region": "Scotland",
+      "locality": "Glasgow",
+      "website": "https://www.heraldscotland.com",
+      "rss_url": "https://www.heraldscotland.com/news/rss/"
+    },
+    {
+      "id": "stv-news-scotland",
+      "name": "STV News",
+      "outlet": "STV News",
+      "section": "scotland",
+      "region": "Scotland",
+      "locality": "Scotland",
+      "website": "https://news.stv.tv",
+      "rss_url": "https://news.stv.tv/feed"
+    },
+    {
+      "id": "press-and-journal",
+      "name": "The Press and Journal",
+      "outlet": "Press & Journal",
+      "section": "scotland",
+      "region": "Scotland",
+      "locality": "Aberdeen & Highlands",
+      "website": "https://www.pressandjournal.co.uk",
+      "rss_url": "https://www.pressandjournal.co.uk/feed/"
+    },
+    {
+      "id": "bbc-wales",
+      "name": "BBC News — Wales",
+      "outlet": "BBC Wales",
+      "section": "wales",
+      "region": "Wales",
+      "locality": "Wales",
+      "website": "https://www.bbc.co.uk/news/wales",
+      "rss_url": "https://feeds.bbci.co.uk/news/wales/rss.xml"
+    },
+    {
+      "id": "walesonline-news",
+      "name": "WalesOnline",
+      "outlet": "WalesOnline",
+      "section": "wales",
+      "region": "Wales",
+      "locality": "Cardiff & Wales",
+      "website": "https://www.walesonline.co.uk",
+      "rss_url": "https://www.walesonline.co.uk/?service=rss"
+    },
+    {
+      "id": "nation-cymru",
+      "name": "Nation.Cymru",
+      "outlet": "Nation.Cymru",
+      "section": "wales",
+      "region": "Wales",
+      "locality": "Wales",
+      "website": "https://nation.cymru",
+      "rss_url": "https://nation.cymru/feed/"
+    },
+    {
+      "id": "south-wales-argus",
+      "name": "South Wales Argus",
+      "outlet": "South Wales Argus",
+      "section": "wales",
+      "region": "Wales",
+      "locality": "Newport",
+      "website": "https://www.southwalesargus.co.uk",
+      "rss_url": "https://www.southwalesargus.co.uk/news/rss/"
+    },
+    {
+      "id": "daily-post-north-wales",
+      "name": "North Wales Live (Daily Post)",
+      "outlet": "North Wales Live",
+      "section": "wales",
+      "region": "Wales",
+      "locality": "North Wales",
+      "website": "https://www.dailypost.co.uk",
+      "rss_url": "https://www.dailypost.co.uk/?service=rss"
+    },
+    {
+      "id": "bbc-ni",
+      "name": "BBC News — Northern Ireland",
+      "outlet": "BBC Northern Ireland",
+      "section": "northern-ireland",
+      "region": "Northern Ireland",
+      "locality": "Northern Ireland",
+      "website": "https://www.bbc.co.uk/news/northern_ireland",
+      "rss_url": "https://feeds.bbci.co.uk/news/northern_ireland/rss.xml"
+    },
+    {
+      "id": "belfast-telegraph",
+      "name": "Belfast Telegraph",
+      "outlet": "Belfast Telegraph",
+      "section": "northern-ireland",
+      "region": "Northern Ireland",
+      "locality": "Belfast",
+      "website": "https://www.belfasttelegraph.co.uk/news",
+      "rss_url": "https://www.belfasttelegraph.co.uk/news/rss/"
+    },
+    {
+      "id": "irish-news-ni",
+      "name": "The Irish News",
+      "outlet": "The Irish News",
+      "section": "northern-ireland",
+      "region": "Northern Ireland",
+      "locality": "Belfast & Ulster",
+      "website": "https://www.irishnews.com",
+      "rss_url": "https://www.irishnews.com/arc/outboundfeeds/rss/"
+    },
+    {
+      "id": "belfast-live",
+      "name": "Belfast Live",
+      "outlet": "Belfast Live",
+      "section": "northern-ireland",
+      "region": "Northern Ireland",
+      "locality": "Belfast",
+      "website": "https://www.belfastlive.co.uk",
+      "rss_url": "https://www.belfastlive.co.uk/?service=rss"
+    },
+    {
+      "id": "bbc-midlands",
+      "name": "BBC News — Birmingham & Black Country",
+      "outlet": "BBC Midlands",
+      "section": "midlands",
+      "region": "Midlands",
+      "locality": "Midlands",
+      "website": "https://www.bbc.co.uk/news/england/birmingham_and_black_country",
+      "rss_url": "https://feeds.bbci.co.uk/news/england/birmingham_and_black_country/rss.xml"
+    },
+    {
+      "id": "birmingham-live",
+      "name": "BirminghamLive",
+      "outlet": "BirminghamLive",
+      "section": "midlands",
+      "region": "Midlands",
+      "locality": "Birmingham",
+      "website": "https://www.birminghammail.co.uk",
+      "rss_url": "https://www.birminghammail.co.uk/?service=rss"
+    },
+    {
+      "id": "express-and-star",
+      "name": "Express & Star",
+      "outlet": "Express & Star",
+      "section": "midlands",
+      "region": "Midlands",
+      "locality": "Black Country",
+      "website": "https://www.expressandstar.com",
+      "rss_url": "https://www.expressandstar.com/news/feed/"
+    },
+    {
+      "id": "nottingham-post",
+      "name": "Nottinghamshire Live",
+      "outlet": "Nottinghamshire Live",
+      "section": "midlands",
+      "region": "Midlands",
+      "locality": "Nottingham",
+      "website": "https://www.nottinghampost.com",
+      "rss_url": "https://www.nottinghampost.com/?service=rss"
+    },
+    {
+      "id": "leicester-mercury",
+      "name": "Leicestershire Live",
+      "outlet": "Leicestershire Live",
+      "section": "midlands",
+      "region": "Midlands",
+      "locality": "Leicester",
+      "website": "https://www.leicestermercury.co.uk",
+      "rss_url": "https://www.leicestermercury.co.uk/?service=rss"
+    },
+    {
+      "id": "bbc-manchester",
+      "name": "BBC News — Manchester",
+      "outlet": "BBC Manchester",
+      "section": "north-england",
+      "region": "North of England",
+      "locality": "Greater Manchester",
+      "website": "https://www.bbc.co.uk/news/england/manchester",
+      "rss_url": "https://feeds.bbci.co.uk/news/england/manchester/rss.xml"
+    },
+    {
+      "id": "manchester-evening-news",
+      "name": "Manchester Evening News",
+      "outlet": "Manchester Evening News",
+      "section": "north-england",
+      "region": "North of England",
+      "locality": "Greater Manchester",
+      "website": "https://www.manchestereveningnews.co.uk",
+      "rss_url": "https://www.manchestereveningnews.co.uk/?service=rss"
+    },
+    {
+      "id": "liverpool-echo",
+      "name": "Liverpool Echo",
+      "outlet": "Liverpool Echo",
+      "section": "north-england",
+      "region": "North of England",
+      "locality": "Liverpool & Merseyside",
+      "website": "https://www.liverpoolecho.co.uk",
+      "rss_url": "https://www.liverpoolecho.co.uk/?service=rss"
+    },
+    {
+      "id": "yorkshire-post",
+      "name": "The Yorkshire Post",
+      "outlet": "The Yorkshire Post",
+      "section": "north-england",
+      "region": "North of England",
+      "locality": "Leeds & Yorkshire",
+      "website": "https://www.yorkshirepost.co.uk/news",
+      "rss_url": "https://www.yorkshirepost.co.uk/news/rss"
+    },
+    {
+      "id": "chronicle-live-newcastle",
+      "name": "ChronicleLive",
+      "outlet": "ChronicleLive",
+      "section": "north-england",
+      "region": "North of England",
+      "locality": "Newcastle",
+      "website": "https://www.chroniclelive.co.uk",
+      "rss_url": "https://www.chroniclelive.co.uk/?service=rss"
+    }
   ]
 }

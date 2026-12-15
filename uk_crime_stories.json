@@ -1,0 +1,122 @@
+{
+  "updated_at": "2026-12-15 23:59 UTC",
+  "briefing_mode": "Automated Wire Digest",
+  "briefing_html": "<p>Automated court and crime wire monitoring identified <strong>10</strong> relevant dispatches across UK national and regional outlets (4 homicide/murder reports; 6 sexual offence proceedings).</p><ul><li><strong>BBC News UK (National &amp; Law):</strong> West Ham co-owner David Sullivan faces new sexual misconduct claims from 12 women</li>\n<li><strong>The Yorkshire Post (Midlands &amp; North):</strong> ‘I was abused by 50 people in a grooming gang - police treated me like a child prostitute’</li>\n<li><strong>BBC Midlands (Midlands &amp; North):</strong> Murderer jailed after victim&#x27;s cry heard on 999 call</li>\n<li><strong>BBC News UK (National &amp; Law):</strong> Grooming gang victim &#x27;prosecuted rather than protected&#x27;, inquiry hears</li>\n<li><strong>BirminghamLive (Midlands &amp; North):</strong> Man who tried to murder wife with metal pole jailed for 27 years</li>\n<li><strong>MyLondon (London &amp; South East):</strong> &#x27;Sleazy&#x27; man, 40, confronted by mum after groping girl he groomed from &#x27;moment she turned 16&#x27;</li></ul>",
+  "counts": {
+    "total": 10,
+    "homicide": 4,
+    "sexual_offences": 6
+  },
+  "stories": [
+    {
+      "title": "West Ham co-owner David Sullivan faces new sexual misconduct claims from 12 women",
+      "summary": "The women accuse the billionaire businessman of sexual abuse and predatory behaviour - claims he denies.",
+      "url": "https://www.bbc.co.uk/news/articles/cqdjvv8zgrzdo?at_medium=RSS&at_campaign=rss",
+      "outlet": "BBC News UK",
+      "region": "National & Law",
+      "category": "sexual-offences",
+      "published": "15 Dec 2026 · 22:00",
+      "timestamp": 1797372003.0,
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e22f/live/9d26c050-f7e5-11f1-a11e-7d1d67700488.jpg"
+    },
+    {
+      "title": "‘I was abused by 50 people in a grooming gang - police treated me like a child prostitute’",
+      "summary": "The woman, whose identity is being kept anonymous, was one of a number of survivors giving evidence to the Independent Inquiry into Grooming Gangs.",
+      "url": "https://www.yorkshirepost.co.uk/news/crime/grooming-gang-inquiry-west-yorkshire-9508751",
+      "outlet": "The Yorkshire Post",
+      "region": "Midlands & North",
+      "category": "sexual-offences",
+      "published": "15 Dec 2026 · 18:08",
+      "timestamp": 1797358138.0,
+      "image": "https://www.yorkshirepost.co.uk/jpim-static/image/2026/10/22/15/13/Grooming-Gangs-inquiry.jpeg?width=1200&auto=webp&trim=40%2C0%2C40%2C0"
+    },
+    {
+      "title": "Murderer jailed after victim's cry heard on 999 call",
+      "summary": "Paul Holloway is sentenced to a minimum prison term of 23 years for the murder of Mark Regan.",
+      "url": "https://www.bbc.co.uk/news/articles/cq99ez13l0jvo?at_medium=RSS&at_campaign=rss",
+      "outlet": "BBC Midlands",
+      "region": "Midlands & North",
+      "category": "homicide",
+      "published": "15 Dec 2026 · 17:45",
+      "timestamp": 1797356751.0,
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/dedd/live/ec241ba0-d862-11f1-a701-fddedf244c16.jpg"
+    },
+    {
+      "title": "Grooming gang victim 'prosecuted rather than protected', inquiry hears",
+      "summary": "A grooming gang victim says she was \"raped more times than she can count\"",
+      "url": "https://www.bbc.co.uk/news/articles/cm0rkl178540o?at_medium=RSS&at_campaign=rss",
+      "outlet": "BBC News UK",
+      "region": "National & Law",
+      "category": "sexual-offences",
+      "published": "15 Dec 2026 · 17:24",
+      "timestamp": 1797355447.0,
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c7ed/live/ba7892d0-4adc-11f0-a4de-4daf16cf49db.jpg"
+    },
+    {
+      "title": "Man who tried to murder wife with metal pole jailed for 27 years",
+      "summary": "A \"violent and dangerous\" man who attempted to murder his wife by battering her with a metal pole has been jailed for 27 years. The victim has spoken out about the ordeal",
+      "url": "https://www.birminghammail.co.uk/news/uk-news/man-jailed-27-years-after-35060112",
+      "outlet": "BirminghamLive",
+      "region": "Midlands & North",
+      "category": "homicide",
+      "published": "15 Dec 2026 · 17:02",
+      "timestamp": 1797354162.0,
+      "image": "https://i2-prod.birminghammail.co.uk/incoming/article35060121.ece/ALTERNATES/s98/0_Screenshot-2026-12-15-at-164121jpeg.jpg"
+    },
+    {
+      "title": "'Sleazy' man, 40, confronted by mum after groping girl he groomed from 'moment she turned 16'",
+      "summary": "Armando de Brito was found guilty of two counts of sexual assault and continues to deny the offences despite begging the girl's mum not to report him to police",
+      "url": "https://www.mylondon.news/news/north-london-news/sleazy-man-40-confronted-mum-35059717",
+      "outlet": "MyLondon",
+      "region": "London & South East",
+      "category": "sexual-offences",
+      "published": "15 Dec 2026 · 17:01",
+      "timestamp": 1797354070.0,
+      "image": "https://i2-prod.mylondon.news/news/local-news/article35059403.ece/ALTERNATES/s98/2_Armando-de-Brito-court-photo.jpg"
+    },
+    {
+      "title": "'Smug' doorman's one punch of colleague was fatal",
+      "summary": "Richard Deakin is jailed for the manslaughter of Joshua Johnson-Hector outside a Birmingham bar.",
+      "url": "https://www.bbc.co.uk/news/articles/cm0jx0z9d5w2o?at_medium=RSS&at_campaign=rss",
+      "outlet": "BBC Midlands",
+      "region": "Midlands & North",
+      "category": "homicide",
+      "published": "15 Dec 2026 · 15:54",
+      "timestamp": 1797350055.0,
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/fb0e/live/84afecd0-f89a-11f1-a177-cdd300155b36.jpg"
+    },
+    {
+      "title": "Man charged with murder over Mile End shooting",
+      "summary": "Tanhar Ahmed, 23, of Poulett Road, East Ham, is charged with the murder of Shahriyar Rahman, 23.",
+      "url": "https://www.bbc.co.uk/news/articles/cm62pywek7lzo?at_medium=RSS&at_campaign=rss",
+      "outlet": "BBC London",
+      "region": "London & South East",
+      "category": "homicide",
+      "published": "15 Dec 2026 · 10:17",
+      "timestamp": 1797329858.0,
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ea89/live/61a3e2d0-f4be-11f1-adce-d13ac0b54061.jpg"
+    },
+    {
+      "title": "'No squeamishness' in grooming gangs inquiry, says chairwoman",
+      "summary": "Baroness Anne Longfield warns that similar abuse is \"still happening now\" as the inquiry holds its first hearing.",
+      "url": "https://www.bbc.co.uk/news/articles/cqvg25yvrlyyo?at_medium=RSS&at_campaign=rss",
+      "outlet": "BBC Midlands",
+      "region": "Midlands & North",
+      "category": "sexual-offences",
+      "published": "14 Dec 2026 · 16:37",
+      "timestamp": 1797266266.0,
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c630/live/347964c0-f7dd-11f1-a11e-7d1d67700488.jpg"
+    },
+    {
+      "title": "Joanne Young says drug-rape campaign by husband and men ‘could happen to anyone’",
+      "summary": "Woman abused for years without knowledge says evidence makes her think she could have died if Philip Young had not been caught Joanne Young, whose husband orchestrated a years-long campaign of rape and sexual abuse against her along...",
+      "url": "https://www.theguardian.com/society/2026/dec/14/joanne-young-drug-rape-husband-philip",
+      "outlet": "The Guardian Law",
+      "region": "National & Law",
+      "category": "sexual-offences",
+      "published": "14 Dec 2026 · 08:41",
+      "timestamp": 1797237678.0,
+      "image": "https://i.guim.co.uk/img/media/372bbab8eb0f9c3c387704a6a9088eb1a8bc910c/444_0_3992_3193/master/3992.jpg?width=140&quality=85&auto=format&fit=max&s=dc1b45376e1545a0e3ea37992c7de14d"
+    }
+  ]
+}

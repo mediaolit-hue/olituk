@@ -1,5 +1,87 @@
 {
-  "updated_at": "2026-12-15 12:46 UTC",
+  "updated_at": "2026-12-15 12:52 UTC",
+  "lead_stories": [
+    {
+      "region": "UK National Lead • United Kingdom",
+      "section": "uk-leads",
+      "outlet": "BBC News UK",
+      "title": "Social care failings in England enough to make blood boil, says government review",
+      "summary": "The government has been urged to implement 'radical reform' within England's social care system in the peer's interim independent report.",
+      "link": "https://www.bbc.co.uk/news/articles/cqe87xknz10wo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4a62/live/f1d16070-f857-11f1-a177-cdd300155b36.jpg",
+      "published": "Tue, 15 Dec 2026 10:02:22 GMT"
+    },
+    {
+      "region": "London & South East • Greater London",
+      "section": "london-se",
+      "outlet": "BBC London",
+      "title": "Restaurant helps allergy sufferers eat confidently",
+      "summary": "Anita says she has to research menus and contact restaurants before eating out with her daughter.",
+      "link": "https://www.bbc.co.uk/news/articles/c6lywd34379no?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a8ad/live/e89f6e50-ed82-11f1-b51d-fbf7c298adc7.jpg",
+      "published": "Tue, 15 Dec 2026 05:54:06 GMT"
+    },
+    {
+      "region": "Scotland",
+      "section": "scotland",
+      "outlet": "BBC Scotland",
+      "title": "Warning against 'quick fix' segregated approach to homelessness crisis",
+      "summary": "Charities and academics say dedicated accommodation for homeless people risks social exclusion and diverting valuable resources.",
+      "link": "https://www.bbc.co.uk/news/articles/c65y17znk7l7o?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e462/live/c01b0090-3363-11f1-8cd9-39191e032bba.jpg",
+      "published": "Tue, 15 Dec 2026 06:34:33 GMT"
+    },
+    {
+      "region": "Wales",
+      "section": "wales",
+      "outlet": "BBC Wales",
+      "title": "Man shot by police after he aimed a crossbow at officers is jailed",
+      "summary": "Ben Bray, 21, was shot by an officer on 11 July when he was armed with a crossbow in Newport.",
+      "link": "https://www.bbc.co.uk/news/articles/c67920y7vx10o?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f048/live/a2ed0900-f7e9-11f1-9c1a-3364855818c2.png",
+      "published": "Tue, 15 Dec 2026 12:31:23 GMT"
+    },
+    {
+      "region": "Northern Ireland",
+      "section": "northern-ireland",
+      "outlet": "BBC Northern Ireland",
+      "title": "'Paedophile hunters' evidence linked to almost 60 convictions",
+      "summary": "Police warn against paedophile hunter groups despite figures showing their reports helped secure 59 convictions since 2021.",
+      "link": "https://www.bbc.co.uk/news/articles/cm5y10zdz4l2o?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2974/live/67ee20f0-f7d5-11f1-b390-bfacab8ed0b3.png",
+      "published": "Tue, 15 Dec 2026 11:26:32 GMT"
+    },
+    {
+      "region": "Midlands",
+      "section": "midlands",
+      "outlet": "BBC Midlands",
+      "title": "Birmingham named as UK's 'most generous' city",
+      "summary": "Donations were driven by appeals after wildfires tore through the region.",
+      "link": "https://www.bbc.co.uk/news/articles/crjeq50xl318o?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f017/live/0e713ac0-f880-11f1-a177-cdd300155b36.jpg",
+      "published": "Tue, 15 Dec 2026 11:54:31 GMT"
+    },
+    {
+      "region": "North of England • Greater Manchester",
+      "section": "north-england",
+      "outlet": "BBC Manchester",
+      "title": "Work ramps up on 'cut off' town's railway station",
+      "summary": "The station will link Golborne to Wigan and the national network for the first time in 60 years.",
+      "link": "https://www.bbc.co.uk/news/articles/cq36gllnj57ro?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a53d/live/c9683ce0-f806-11f1-a639-d1aecddfabab.jpg",
+      "published": "Tue, 15 Dec 2026 06:39:06 GMT"
+    },
+    {
+      "region": "UK Politics & National • Westminster",
+      "section": "uk-politics",
+      "outlet": "The Guardian Politics",
+      "title": "Burnham’s Russia comment sounded like ‘walking back of strategy’, claims Badenoch – UK politics live",
+      "summary": "Tory leader says Burnham may need to explain to parliament what he meant by saying the UK was not seeking ‘strategic defeat of Russia’ Andy Burnham met Xi Jinping , the Chinese president, at the G20 summit last night. He",
+      "link": "https://www.theguardian.com/politics/live/2026/dec/15/uk-andy-burnham-g20-russia-ai-trump-casey-defence-latest-news-updates",
+      "image": "https://i.guim.co.uk/img/media/03d8bd3ef46c8eb6e56d1f1a14208d69b2e560a6/855_0_4921_3936/master/4921.jpg?width=140&quality=85&auto=format&fit=max&s=eae841d2da2179675270c7a0f3258ba9",
+      "published": "Tue, 15 Dec 2026 12:05:44 GMT"
+    }
+  ],
   "stories": [
     {
       "region": "UK National Lead • United Kingdom",
@@ -455,21 +537,21 @@
       "region": "Wales",
       "section": "wales",
       "outlet": "BBC Wales",
-      "title": "Grieving woman's fight for law change after sister killed in crash reaches parliament",
-      "summary": "Sophie Brimble, 20, was killed in 2017 when her boyfriend Jay Bayliss crashed the car while racing.",
-      "link": "https://www.bbc.co.uk/news/articles/ckyvdzz1lr2lo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b7d1/live/794c5620-f864-11f1-8195-9b194497d3ab.jpg",
-      "published": "Tue, 15 Dec 2026 09:53:03 GMT"
-    },
-    {
-      "region": "Wales",
-      "section": "wales",
-      "outlet": "BBC Wales",
       "title": "Man shot by police after he aimed a crossbow at officers is jailed",
       "summary": "Ben Bray, 21, was shot by an officer on 11 July when he was armed with a crossbow in Newport.",
       "link": "https://www.bbc.co.uk/news/articles/c67920y7vx10o?at_medium=RSS&at_campaign=rss",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f048/live/a2ed0900-f7e9-11f1-9c1a-3364855818c2.png",
       "published": "Tue, 15 Dec 2026 12:31:23 GMT"
+    },
+    {
+      "region": "Wales",
+      "section": "wales",
+      "outlet": "BBC Wales",
+      "title": "Grieving woman's fight for law change after sister killed in crash reaches parliament",
+      "summary": "Sophie Brimble, 20, was killed in 2017 when her boyfriend Jay Bayliss crashed the car while racing.",
+      "link": "https://www.bbc.co.uk/news/articles/ckyvdzz1lr2lo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b7d1/live/794c5620-f864-11f1-8195-9b194497d3ab.jpg",
+      "published": "Tue, 15 Dec 2026 09:53:03 GMT"
     },
     {
       "region": "Wales",
@@ -485,6 +567,26 @@
       "region": "Wales • Cardiff & Wales",
       "section": "wales",
       "outlet": "WalesOnline",
+      "title": "Season’s callings - Brits prefer phone calls over Christmas cards, new research finds",
+      "summary": "New research from Vodafone has revealed that whilst some festive traditions have changed, the need for human connection at the most wonderful time of the year is stronger than ever",
+      "link": "https://www.walesonline.co.uk/news/uk-news/christmas-prefer-phone-britain-tendendo-35056616",
+      "image": "https://i2-prod.walesonline.co.uk/incoming/article35056601.ece/ALTERNATES/s98/0_pexels-cottonbro-6140200.jpg",
+      "published": "Tue, 15 Dec 2026 12:46:15 +0000"
+    },
+    {
+      "region": "Wales • Cardiff & Wales",
+      "section": "wales",
+      "outlet": "WalesOnline",
+      "title": "Best times to shop at Aldi for shorter queues and calmer aisles",
+      "summary": "The supermarket suggested these times for people looking to complete Christmas shopping with less chaos",
+      "link": "https://www.walesonline.co.uk/news/uk-news/best-times-shop-aldi-shorter-35057885",
+      "image": "https://i2-prod.walesonline.co.uk/news/uk-news/article35057883.ece/ALTERNATES/s98/0_GettyImages-1281594232.jpg",
+      "published": "Tue, 15 Dec 2026 12:44:19 +0000"
+    },
+    {
+      "region": "Wales • Cardiff & Wales",
+      "section": "wales",
+      "outlet": "WalesOnline",
       "title": "Clare Balding lands top BBC job as announcement made after star's exit",
       "summary": "The sports presenter will take on one of radio's most iconic programmes",
       "link": "https://www.walesonline.co.uk/sport/uk-sport-news/clare-balding-lands-top-bbc-35058034",
@@ -492,24 +594,14 @@
       "published": "Tue, 15 Dec 2026 12:40:45 +0000"
     },
     {
-      "region": "Wales • Cardiff & Wales",
+      "region": "Wales",
       "section": "wales",
-      "outlet": "WalesOnline",
-      "title": "Strictly's Craig Revel Horwood 'exposes' 2026 winners days before final",
-      "summary": "Strictly Come Dancing's 2026 final is set to air this weekend with just three couples still battling for the trophy",
-      "link": "https://www.walesonline.co.uk/lifestyle/tv/strictlys-craig-revel-horwood-exposes-35057676",
-      "image": "https://i2-prod.mylondon.news/incoming/article35016760.ece/ALTERNATES/s98/4_craig-strictly.jpg",
-      "published": "Tue, 15 Dec 2026 12:39:24 +0000"
-    },
-    {
-      "region": "Wales • Cardiff & Wales",
-      "section": "wales",
-      "outlet": "WalesOnline",
-      "title": "BBC legend Sue Barker lands new job and reunites with Wimbledon winner four years after exit",
-      "summary": "Sue Barker will reunite with tennis icons John McEnroe and Billie Jean King for a special conversation at The O2 Arena in London ahead of the 2027 Wimbledon Championships",
-      "link": "https://www.walesonline.co.uk/sport/other-sport/tennis/bbc-sue-barker-wimbledon-mcenroe-35057950",
-      "image": "https://i2-prod.football.london/incoming/article31972782.ece/ALTERNATES/s98/1_Day-Four-The-Championships-Wimbledon-2024.jpg",
-      "published": "Tue, 15 Dec 2026 12:25:34 +0000"
+      "outlet": "Nation.Cymru",
+      "title": "Police issue warning after victims lose £1,200 in sextortion cases",
+      "summary": "Nation.CymruPolice have issued a warning after victims of an online blackmail scam lost around £1,200 following threats to share intimate images.North Wales Pol...",
+      "link": "https://nation.cymru/news/police-issue-warning-after-victims-lose-ps1200-in-sextortion-cases",
+      "image": "https://media.nation.cymru/2026/11/01KV2FH9VT7FE7HD24AHA7DDQ2-scaled-e1793889372185.jpg",
+      "published": "Tue, 15 Dec 26 12:50:46 +0000"
     },
     {
       "region": "Wales",
@@ -530,16 +622,6 @@
       "link": "https://nation.cymru/news/welsh-forestry-firm-opens-door-for-next-generation-of-workers-amid-skills-shortage",
       "image": "https://media.nation.cymru/media/2026/12/01M9N4HZ4FZNTCPWDCM6B5J0XM-social-1200x630.webp",
       "published": "Tue, 15 Dec 26 12:20:58 +0000"
-    },
-    {
-      "region": "Wales",
-      "section": "wales",
-      "outlet": "Nation.Cymru",
-      "title": "GoFundMe reveals Wales’ most generous city in 2026",
-      "summary": "Jordan Reynolds, Press AssociationThe most generous city in Wales this year has been revealed, according to figures from a fundraising platform.GoFundMe ranked...",
-      "link": "https://nation.cymru/news/gofundme-reveals-wales-most-generous-city-in-2026",
-      "image": "https://media.nation.cymru/2025/07/The-River-Usk-in-Newport.-Credit-LDRS.jpg",
-      "published": "Tue, 15 Dec 26 12:08:16 +0000"
     },
     {
       "region": "Wales • Newport",
@@ -665,6 +747,16 @@
       "region": "Northern Ireland • Belfast & Ulster",
       "section": "northern-ireland",
       "outlet": "The Irish News",
+      "title": "Proportion of degrees awarded top grades is highest outside pandemic",
+      "summary": "The pandemic saw a rise in grade inflation after institutions adopted ‘no detriment’ policies on final grading as a result of disruption.",
+      "link": "https://www.irishnews.com/news/uk/proportion-of-degrees-awarded-top-grades-is-highest-outside-pandemic-RC33BPKWWJJUPI4ZNVZDZ36N24/",
+      "image": "https://irishnews-irishnews-prod.web.arc-cdn.net/resizer/j94UEFvm7bEepbxpP9uQpjbaF5Y=/1536x1097/cloudfront-eu-central-1.images.arcpublishing.com/irishnews/IW7QSEMDSFPHTFTRT6B5A5NW2Q.jpg",
+      "published": "Tue, 15 Dec 2026 12:43:53 +0000"
+    },
+    {
+      "region": "Northern Ireland • Belfast & Ulster",
+      "section": "northern-ireland",
+      "outlet": "The Irish News",
       "title": "What time and channel is Conahy v Swatragh on? TV and live stream info for the All-Ireland Club Junior Hurling Championship semi-final",
       "summary": "Derry champions Swatragh meet Kilkenny counterparts Conahy for place in All-Ireland junior hurling final",
       "link": "https://www.irishnews.com/gaa/hurling-camogie/what-time-and-channel-is-conahy-v-swatragh-on-tv-and-live-stream-info-for-the-all-ireland-club-junior-hurling-championship-semi-final-XV2FRCTFAZCXFFODYNATLETIIA/",
@@ -680,16 +772,6 @@
       "link": "https://www.irishnews.com/life/heres-how-to-get-your-car-ready-for-the-new-year-EVVOSAF2TNLDRNY3QUE4TDIK5U/",
       "image": "https://irishnews-irishnews-prod.web.arc-cdn.net/resizer/id2aR13rhS7EEf0AIXiEO3C909k=/1536x1097/cloudfront-eu-central-1.images.arcpublishing.com/irishnews/NWJRNJY22ZPFJHPGP7H4SELML4.jpg",
       "published": "Tue, 15 Dec 2026 12:36:02 +0000"
-    },
-    {
-      "region": "Northern Ireland • Belfast & Ulster",
-      "section": "northern-ireland",
-      "outlet": "The Irish News",
-      "title": "Clare Balding named as new presenter of Desert Island Discs",
-      "summary": "She will take over from Lauren Laverne, presenting the new series from January.",
-      "link": "https://www.irishnews.com/news/uk/clare-balding-named-as-new-presenter-of-desert-island-discs-IBA2BHSHSNOJVML2W3KGP2M7UU/",
-      "image": "https://irishnews-irishnews-prod.web.arc-cdn.net/resizer/5pNTILJkezfVX9SZrqHm-BqtlEw=/1536x1097/cloudfront-eu-central-1.images.arcpublishing.com/irishnews/KZFHCYTHLZLL5NKEJSR72QQM6Y.jpg",
-      "published": "Tue, 15 Dec 2026 12:33:57 +0000"
     },
     {
       "region": "Northern Ireland • Belfast",
@@ -755,31 +837,31 @@
       "region": "Midlands • Birmingham",
       "section": "midlands",
       "outlet": "BirminghamLive",
+      "title": "Royal Mail confirms full list of 57 items banned from post this Christmas",
+      "summary": "The warning comes ahead of a busy time of year for the postal delivery service",
+      "link": "https://www.birminghammail.co.uk/news/midlands-news/royal-mail-confirms-full-list-35058149",
+      "image": "https://i2-prod.birminghammail.co.uk/news/midlands-news/article35058089.ece/ALTERNATES/s98/0_royal-mail1.jpg",
+      "published": "Tue, 15 Dec 2026 12:49:59 +0000"
+    },
+    {
+      "region": "Midlands • Birmingham",
+      "section": "midlands",
+      "outlet": "BirminghamLive",
+      "title": "DWP confirms 'additional' £230 a week for some state pensioners born before 1953",
+      "summary": "Additional State Pension is an extra pension payment on top of the basic State Pension for men born before 6 April 1951 and women born before 6 April 1953",
+      "link": "https://www.birminghammail.co.uk/news/cost-of-living/dwp-confirms-additional-230-week-35051017",
+      "image": "https://i2-prod.birminghammail.co.uk/news/midlands-news/article35051033.ece/ALTERNATES/s98/0_pensioners6.jpg",
+      "published": "Tue, 15 Dec 2026 12:40:52 +0000"
+    },
+    {
+      "region": "Midlands • Birmingham",
+      "section": "midlands",
+      "outlet": "BirminghamLive",
       "title": "Andy Burnham government considering change to A-level and GCSE exam questions",
       "summary": "It follows research and analysis by Ofqual",
       "link": "https://www.birminghammail.co.uk/news/midlands-news/andy-burnham-government-considering-change-35051077",
       "image": "https://i2-prod.birminghammail.co.uk/news/midlands-news/article35051124.ece/ALTERNATES/s98/0_gcse.jpg",
       "published": "Tue, 15 Dec 2026 12:21:41 +0000"
-    },
-    {
-      "region": "Midlands • Birmingham",
-      "section": "midlands",
-      "outlet": "BirminghamLive",
-      "title": "'Perfect for first-time parents' baby care kit offers 'must have' essentials for £10 each",
-      "summary": "The Elite Bay Care Kit from Momcozy would make a great last-minute Christmas gift for parents to be with an Electric Nail Trimmer, Nasal Aspirator and a Heated Tummy Wrap",
-      "link": "https://www.birminghammail.co.uk/whats-on/shopping/perfect-first-time-parents-kit-35056687",
-      "image": "https://i2-prod.birminghammail.co.uk/incoming/article35056905.ece/ALTERNATES/s98/1_momcozy-header.jpg",
-      "published": "Tue, 15 Dec 2026 12:19:19 +0000"
-    },
-    {
-      "region": "Midlands • Birmingham",
-      "section": "midlands",
-      "outlet": "BirminghamLive",
-      "title": "Dudley councillors told there is no way to count borough HMOs",
-      "summary": "Report raises concerns about data and cost of surveys to introduce tough new controls on HMO numbers",
-      "link": "https://www.birminghammail.co.uk/black-country/dudley-councillors-told-no-way-35057754",
-      "image": "https://i2-prod.birminghammail.co.uk/black-country/article35057753.ece/ALTERNATES/s98/0_Pitched-roofs-and-chimneys-of-traditional-brick-houses-in-England.jpg",
-      "published": "Tue, 15 Dec 2026 12:17:02 +0000"
     },
     {
       "region": "Midlands • Nottingham",
@@ -875,31 +957,31 @@
       "region": "North of England • Greater Manchester",
       "section": "north-england",
       "outlet": "Manchester Evening News",
+      "title": "Wayne Rooney plotting new hobby as he becomes 'besties' with I'm A Celebrity co-star",
+      "summary": "Wayne Rooney seems to be keen to keep his jungle friendships going after winning I'm A Celebrity 2026",
+      "link": "https://www.manchestereveningnews.co.uk/news/tv/wayne-rooney-plotting-new-hobby-35057776",
+      "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article35058066.ece/ALTERNATES/s98/1_Im-a-CelebrityGet-Me-Out-of-Here-TV-show-Series-26-Australia-29-Nov-2026.jpg",
+      "published": "Tue, 15 Dec 2026 12:50:19 +0000"
+    },
+    {
+      "region": "North of England • Greater Manchester",
+      "section": "north-england",
+      "outlet": "Manchester Evening News",
+      "title": "Old police station and courtroom up for sale at much cheaper price than the average home",
+      "summary": "A four-bed former police station complete with its own courtroom is going under the hammer",
+      "link": "https://www.manchestereveningnews.co.uk/news/property/old-police-station-courtroom-up-35057725",
+      "image": "https://i2-prod.manchestereveningnews.co.uk/news/uk-news/article35057719.ece/ALTERNATES/s98/0_SWNS_POLICE_STATION_020_191446_0015958.jpg",
+      "published": "Tue, 15 Dec 2026 12:46:16 +0000"
+    },
+    {
+      "region": "North of England • Greater Manchester",
+      "section": "north-england",
+      "outlet": "Manchester Evening News",
       "title": "Manchester United could fall into hidden January transfer window trap",
       "summary": "Man Utd will look to strengthen their squad in the January transfer window to help steer them into the top half.",
       "link": "https://www.manchestereveningnews.co.uk/sport/football/manchester-united-could-fall-hidden-35052313",
       "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article35057969.ece/ALTERNATES/s98/0_GettyImages-2308979007.jpg",
       "published": "Tue, 15 Dec 2026 12:36:10 +0000"
-    },
-    {
-      "region": "North of England • Greater Manchester",
-      "section": "north-england",
-      "outlet": "Manchester Evening News",
-      "title": "Sainsbury's customers warned personal data may have been accessed in cyber attack",
-      "summary": "The UK supermarket giant has apologised to its customers",
-      "link": "https://www.manchestereveningnews.co.uk/news/uk-news/sainsburys-customers-warned-personal-data-35057924",
-      "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article35057945.ece/ALTERNATES/s98/0_Sainsburys-brings-back-£3-weekly-offer-for-families-ahead-of-Christmas.jpg",
-      "published": "Tue, 15 Dec 2026 12:28:31 +0000"
-    },
-    {
-      "region": "North of England • Greater Manchester",
-      "section": "north-england",
-      "outlet": "Manchester Evening News",
-      "title": "Venezuela Fury, 17, opens up on married life as she and husband Noah 'want 10 kids'",
-      "summary": "Venezuela Fury has opened up for the first time about married life as she and husband Noah celebrate their first Christmas as husband and wife",
-      "link": "https://www.manchestereveningnews.co.uk/news/showbiz-news/venezuela-fury-17-opens-up-35057663",
-      "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article35057808.ece/ALTERNATES/s98/1_JSR_MEN_290926_VenezuelaFury_03.jpg",
-      "published": "Tue, 15 Dec 2026 12:27:01 +0000"
     },
     {
       "region": "North of England • Liverpool & Merseyside",
@@ -965,6 +1047,16 @@
       "region": "North of England • Newcastle",
       "section": "north-england",
       "outlet": "ChronicleLive",
+      "title": "North East city named among most generous places in UK for GoFundMe donations",
+      "summary": "The fundraising platform has released new figures, with the residents of a city in our region being commended for their generosity",
+      "link": "https://www.chroniclelive.co.uk/news/north-east-news/north-east-city-named-among-35056602",
+      "image": "https://i2-prod.chroniclelive.co.uk/incoming/article35057593.ece/ALTERNATES/s98/0_North-East-city-named-amongst-most-generous-in-UK-for-GoFundMe-donations.jpg",
+      "published": "Tue, 15 Dec 2026 12:43:56 +0000"
+    },
+    {
+      "region": "North of England • Newcastle",
+      "section": "north-england",
+      "outlet": "ChronicleLive",
       "title": "BBC Morning Live doctor says spend £13 on 'incredibly powerful' anti-flu measure",
       "summary": "BBC Morning Live doctor Dr Xand spoke as the UK faces a surge in flu and RSV cases, with hospital admissions in England at their highest level since the pandemic",
       "link": "https://www.chroniclelive.co.uk/news/health/bbc-morning-live-doctor-says-35058031",
@@ -980,16 +1072,6 @@
       "link": "https://www.chroniclelive.co.uk/whats-on/whats-on-news/new-year-road-closures-newcastle-35057878",
       "image": "https://i2-prod.gazettelive.co.uk/incoming/article33149042.ece/ALTERNATES/s98/0_Quayside-New-Years-Eve-fireworks.jpg",
       "published": "Tue, 15 Dec 2026 12:35:41 +0000"
-    },
-    {
-      "region": "North of England • Newcastle",
-      "section": "north-england",
-      "outlet": "ChronicleLive",
-      "title": "Ross Wilson explains why Newcastle have handed Jacob Murphy new contract - 'Who he is'",
-      "summary": "Jacob Murphy has extended his stay at Newcastle until 2028",
-      "link": "https://www.chroniclelive.co.uk/sport/football/football-news/ross-wilson-explains-newcastle-handed-35057810",
-      "image": "https://i2-prod.chroniclelive.co.uk/incoming/article34879037.ece/ALTERNATES/s98/0_GettyImages-2303989173.jpg",
-      "published": "Tue, 15 Dec 2026 12:30:00 +0000"
     }
   ]
 }

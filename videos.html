@@ -59,64 +59,6 @@
             text-transform: uppercase;
             font-weight: 700;
         }
-        .sticky-nav {
-            position: sticky;
-            top: 0;
-            z-index: 1000;
-            background-color: var(--bg-cream);
-            max-width: 1350px;
-            margin: 0 auto 15px auto;
-            padding: 10px 0;
-            display: flex;
-            justify-content: center;
-            gap: 15px;
-            overflow-x: auto;
-            white-space: nowrap;
-            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
-            font-size: 0.8rem;
-            text-transform: uppercase;
-            letter-spacing: 1px;
-            border-bottom: 1px solid #ddd;
-        }
-        .sticky-nav a {
-            color: var(--text-main);
-            text-decoration: none;
-            font-weight: 700;
-        }
-        .sticky-nav a:hover {
-            text-decoration: underline;
-        }
-        .sticky-nav-dark {
-            position: sticky;
-            top: 41px;
-            z-index: 999;
-            background-color: var(--border-sharp);
-            color: #ffffff;
-            max-width: 1350px;
-            margin: 0 auto 15px auto;
-            padding: 8px 0;
-            display: flex;
-            justify-content: center;
-            gap: 20px;
-            overflow-x: auto;
-            white-space: nowrap;
-            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
-            font-size: 0.75rem;
-            text-transform: uppercase;
-            letter-spacing: 1.5px;
-        }
-        .sticky-nav-dark span {
-            color: #cccccc;
-        }
-        .sticky-nav-dark a {
-            color: #ffffff;
-            text-decoration: none;
-            font-weight: 600;
-        }
-        .sticky-nav-dark a:hover {
-            text-decoration: underline;
-            color: #ffcccc;
-        }
         .interactive-map-wrapper {
             max-width: 1350px;
             margin: 0 auto 40px auto;
@@ -333,6 +275,7 @@
             }
         }
     </style>
+    <link rel="stylesheet" href="site-navigation.css">
 </head>
 <body>
     <div class="header-container">
@@ -342,14 +285,13 @@
         </div>
     </div>
 
-     <div class="sticky-nav-dark">
-        <span>Edition:</span>
-        <a href="index.html">Olit UK</a> •
-        <a href="world.html">Olit Globe</a> •
+    <nav class="sticky-nav-dark" aria-label="Main navigation">
+        <a href="index.html">Olit UK</a>
+        <a href="world.html">Olit Globe</a>
         <a href="videos.html">Olit Videos</a>
-        <a href="discussion.html">Olit Discussion</a> •
-        <a href="editorial-policy.html">Editorial Standards</a> •
-    </div>
+        <a href="discussion.html">Olit Discussion</a>
+        <a href="editorial-policy.html">Editorial Standards</a>
+    </nav>
 
     <div class="interactive-map-wrapper">
         <div class="map-instruction">Click directly on any continent to jump to its video feed</div>
@@ -371,17 +313,17 @@
         <div id="story-search-results"></div>
     </section>
 
-    <div class="sticky-nav">
-        <a href="#video-story-leads">UK Story Searches</a> •
-        <a href="#publisher-video-leads">Recent Videos</a> •
-        <a href="#north-america">North America</a> •
-        <a href="#latin-america">Latin America</a> •
-        <a href="#europe">Europe</a> •
-        <a href="#africa">Africa</a> •
-        <a href="#russia-eurasia">Russia &amp; Eurasia</a> •
-        <a href="#east-asia">East Asia</a> •
+    <nav class="sticky-nav" aria-label="Video sections and regions">
+        <a href="#video-story-leads">UK Story Searches</a>
+        <a href="#publisher-video-leads">Recent Videos</a>
+        <a href="#north-america">North America</a>
+        <a href="#latin-america">Latin America</a>
+        <a href="#europe">Europe</a>
+        <a href="#africa">Africa</a>
+        <a href="#russia-eurasia">Russia &amp; Eurasia</a>
+        <a href="#east-asia">East Asia</a>
         <a href="#australia-oceania">Australia &amp; Oceania</a>
-    </div>
+    </nav>
 
     <section class="video-leads" id="video-story-leads" aria-labelledby="video-story-leads-heading">
         <h2 id="video-story-leads-heading">Find video coverage for today's UK stories</h2>

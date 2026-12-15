@@ -182,33 +182,6 @@
             margin-bottom: 8px;
         }
 
-        .sticky-nav {
-            position: sticky;
-            top: 0;
-            z-index: 1000;
-            background-color: var(--bg-cream);
-            max-width: 1350px;
-            margin: 0 auto 15px auto;
-            padding: 10px 0;
-            display: flex;
-            justify-content: center;
-            gap: 15px;
-            overflow-x: auto;
-            white-space: nowrap;
-            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
-            font-size: 0.8rem;
-            text-transform: uppercase;
-            letter-spacing: 1px;
-            border-bottom: 1px solid #ddd;
-        }
-        .sticky-nav a {
-            color: var(--text-main);
-            text-decoration: none;
-            font-weight: 700;
-        }
-        .sticky-nav a:hover {
-            text-decoration: underline;
-        }
         .interactive-map-wrapper {
             max-width: 1350px;
             margin: 0 auto 40px auto;
@@ -443,6 +416,7 @@
             }
         }
     </style>
+    <link rel="stylesheet" href="site-navigation.css">
 </head>
 <body>
     <div class="header-container">
@@ -454,6 +428,14 @@
             Olit UK A.I Summary
         </button>
     </div>
+
+    <nav class="sticky-nav-dark" aria-label="Main navigation">
+        <a href="index.html">Olit UK</a>
+        <a href="world.html">Olit Globe</a>
+        <a href="videos.html">Olit Videos</a>
+        <a href="discussion.html">Olit Discussion</a>
+        <a href="editorial-policy.html">Editorial Standards</a>
+    </nav>
 
     <section class="ai-briefing-panel" id="ai-briefing-panel" aria-label="Olit UK A.I Summary">
         <div class="ai-briefing-top">
@@ -482,26 +464,7 @@
         </div>
     </section>
 
-    <div class="sticky-nav">
-        <a href="index.html">Olit UK</a> &bull;
-        <a href="world.html">Olit Globe</a> &bull;
-        <a href="videos.html">Olit Video</a> &bull;
-        <a href="discussion.html">Olit Discussion</a> &bull;
-        <a href="editorial-policy.html">Editorial Standards</a>
-    </div>
-
     <p class="editorial-disclaimer">AI summaries are assistive and may miss context. Check the linked original reporting; social posts and feed items are not independently verified by The Olit. <a href="editorial-policy.html">Editorial standards and corrections</a>.</p>
-
-    <div class="sticky-nav">
-        <a href="#uk-leads">Leading Stories</a> &bull;
-        <a href="#london-se">London &amp; SE</a> &bull;
-        <a href="#scotland">Scotland</a> &bull;
-        <a href="#wales">Wales</a> &bull;
-        <a href="#northern-ireland">Northern Ireland</a> &bull;
-        <a href="#midlands">Midlands</a> &bull;
-        <a href="#north-england">North England</a> &bull;
-        <a href="#uk-politics">Politics</a>
-    </div>
 
     <div class="interactive-map-wrapper">
         <div class="map-instruction">Click directly on any UK region to jump to its feeds</div>
@@ -516,6 +479,17 @@
             <a href="#uk-politics" title="UK Politics" aria-label="Go to UK politics stories"><div class="continent-hotspot" style="top: 75%; left: 40%; width: 25%; height: 15%;"></div></a>
         </div>
     </div>
+
+    <nav class="sticky-nav" aria-label="UK regions">
+        <a href="#uk-leads">Leading Stories</a>
+        <a href="#london-se">London &amp; SE</a>
+        <a href="#scotland">Scotland</a>
+        <a href="#wales">Wales</a>
+        <a href="#northern-ireland">Northern Ireland</a>
+        <a href="#midlands">Midlands</a>
+        <a href="#north-england">North England</a>
+        <a href="#uk-politics">Politics</a>
+    </nav>
 
     <section class="olit-leads-embed" id="uk-leads" aria-label="UK Leading Stories">
         <div class="olit-leads-header">

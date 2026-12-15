@@ -12,7 +12,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent
 REQUIRED_PAGES = ("index.html", "world.html", "videos.html", "discussion.html")
 ASSET_DIRECTORIES = ("images",)
-STATIC_SUFFIXES = {".html", ".json", ".txt", ".xml", ".mp4"}
+STATIC_SUFFIXES = {".css", ".html", ".json", ".txt", ".xml", ".mp4"}
 
 
 def source_files():

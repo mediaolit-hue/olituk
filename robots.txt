@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://mediaolit-hue.github.io/olituk/sitemap.xml

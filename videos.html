@@ -3,7 +3,17 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>The Olit / Videos | Events. Stories. Perspectives.</title>
+    <title>News Videos &amp; Video Coverage | The Olit</title>
+    <meta name="description" content="Watch video reports and find video coverage for leading UK and international news stories on The Olit.">
+    <link rel="canonical" href="https://mediaolit-hue.github.io/olituk/videos.html">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://mediaolit-hue.github.io/olituk/videos.html">
+    <meta property="og:title" content="News Videos &amp; Video Coverage | The Olit">
+    <meta property="og:description" content="Watch video reports and find video coverage for leading UK and international news stories on The Olit.">
+    <meta property="og:image" content="https://mediaolit-hue.github.io/olituk/images/watercolor-world-map-irina-march.jpg">
+    <meta property="og:image:alt" content="Illustrated map of the world">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:image" content="https://mediaolit-hue.github.io/olituk/images/watercolor-world-map-irina-march.jpg">
     <style>
         :root {
             --bg-cream: #fbf9f5;
@@ -20,6 +30,10 @@
             padding: 24px;
             min-height: 100vh;
             scroll-behavior: smooth;
+        }
+        a:focus-visible {
+            outline: 3px solid #b22222;
+            outline-offset: 3px;
         }
         .header-container {
             max-width: 1350px;
@@ -164,6 +178,92 @@
             max-width: 700px;
             margin: 0 auto;
         }
+        .story-search-panel {
+            max-width: 700px;
+            margin: 0 auto 36px;
+            padding: 18px;
+            border: 1px solid var(--border-sharp);
+        }
+        .story-search-panel h2 {
+            margin: 0 0 8px;
+            font-size: 1.15rem;
+        }
+        .story-search-panel p {
+            margin-bottom: 12px;
+        }
+        .story-search-link {
+            display: inline-block;
+            margin: 8px 12px 0 0;
+            color: #b22222;
+            font: 700 0.85rem -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+        }
+        .story-search-video {
+            width: 100%;
+            margin-top: 12px;
+        }
+        .video-leads,
+        .publisher-videos {
+            max-width: 1350px;
+            margin: 0 auto 38px;
+        }
+        .video-leads h2,
+        .publisher-videos h2 {
+            margin: 0 0 8px;
+            font-size: 1.4rem;
+            text-transform: uppercase;
+        }
+        .video-leads-intro,
+        .publisher-videos-intro {
+            margin-bottom: 16px;
+        }
+        .video-story-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(270px, 1fr));
+            gap: 16px;
+        }
+        .video-story-card,
+        .publisher-video-card {
+            border: 1px solid var(--border-sharp);
+            padding: 16px;
+            background: var(--bg-cream);
+        }
+        .video-story-meta {
+            display: flex;
+            justify-content: space-between;
+            gap: 10px;
+            margin-bottom: 10px;
+            font: 700 0.72rem -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+            text-transform: uppercase;
+        }
+        .video-story-card h3,
+        .publisher-video-card h3 {
+            margin: 0 0 10px;
+            font-size: 1.05rem;
+            line-height: 1.35;
+        }
+        .video-lead-actions {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px 18px;
+            margin-top: 12px;
+        }
+        .publisher-video-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+            gap: 18px;
+        }
+        .publisher-video-frame {
+            width: 100%;
+            aspect-ratio: 16 / 9;
+            border: 0;
+            background: #000;
+        }
+        .video-feed-status {
+            grid-column: 1 / -1;
+            padding: 12px;
+            border-left: 3px solid #b22222;
+            background: #f3efe6;
+        }
         .card {
             background-color: transparent;
             border: 1px solid var(--border-sharp);
@@ -223,6 +323,15 @@
             margin: 0;
             font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
         }
+        @media (max-width: 640px) {
+            body {
+                padding: 14px;
+            }
+            .video-story-grid,
+            .publisher-video-grid {
+                grid-template-columns: minmax(0, 1fr);
+            }
+        }
     </style>
 </head>
 <body>
@@ -239,9 +348,32 @@
         <a href="world.html">Olit Globe</a> •
         <a href="videos.html">Olit Videos</a>
         <a href="discussion.html">Olit Discussion</a> •
+        <a href="editorial-policy.html">Editorial Standards</a> •
     </div>
 
+    <div class="interactive-map-wrapper">
+        <div class="map-instruction">Click directly on any continent to jump to its video feed</div>
+        <div class="map-container">
+            <img src="images/watercolor-world-map-irina-march.jpg" alt="Watercolor World Map">
+            <a href="#north-america" title="North America" aria-label="Go to North America videos"><div class="continent-hotspot" style="top: 14%; left: 10%; width: 30%; height: 38%;"></div></a>
+            <a href="#latin-america" title="Latin America" aria-label="Go to Latin America videos"><div class="continent-hotspot" style="top: 52%; left: 21%; width: 18%; height: 36%;"></div></a>
+            <a href="#europe" title="Europe" aria-label="Go to Europe videos"><div class="continent-hotspot" style="top: 18%; left: 45%; width: 14%; height: 24%;"></div></a>
+            <a href="#africa" title="Africa" aria-label="Go to Africa videos"><div class="continent-hotspot" style="top: 42%; left: 45%; width: 18%; height: 36%;"></div></a>
+            <a href="#russia-eurasia" title="Russia & Eurasia" aria-label="Go to Russia and Eurasia videos"><div class="continent-hotspot" style="top: 10%; left: 59%; width: 28%; height: 30%;"></div></a>
+            <a href="#east-asia" title="East Asia" aria-label="Go to East Asia videos"><div class="continent-hotspot" style="top: 26%; left: 74%; width: 18%; height: 32%;"></div></a>
+            <a href="#australia-oceania" title="Australia & Oceania" aria-label="Go to Australia and Oceania videos"><div class="continent-hotspot" style="top: 60%; left: 78%; width: 16%; height: 26%;"></div></a>
+        </div>
+    </div>
+
+    <section class="story-search-panel" id="story-search-panel" hidden aria-live="polite">
+        <h2 id="story-search-title"></h2>
+        <p id="story-search-note"></p>
+        <div id="story-search-results"></div>
+    </section>
+
     <div class="sticky-nav">
+        <a href="#video-story-leads">UK Story Searches</a> •
+        <a href="#publisher-video-leads">Recent Videos</a> •
         <a href="#north-america">North America</a> •
         <a href="#latin-america">Latin America</a> •
         <a href="#europe">Europe</a> •
@@ -251,23 +383,22 @@
         <a href="#australia-oceania">Australia &amp; Oceania</a>
     </div>
 
-  
-
-    <div class="interactive-map-wrapper">
-        <div class="map-instruction">Click directly on any continent to jump to its video feed</div>
-        <div class="map-container">
-            <img src="images/watercolor-world-map-irina-march.jpg" alt="Watercolor World Map">
-            <a href="#north-america" title="North America"><div class="continent-hotspot" style="top: 14%; left: 10%; width: 30%; height: 38%;"></div></a>
-            <a href="#latin-america" title="Latin America"><div class="continent-hotspot" style="top: 52%; left: 21%; width: 18%; height: 36%;"></div></a>
-            <a href="#europe" title="Europe"><div class="continent-hotspot" style="top: 18%; left: 45%; width: 14%; height: 24%;"></div></a>
-            <a href="#africa" title="Africa"><div class="continent-hotspot" style="top: 42%; left: 45%; width: 18%; height: 36%;"></div></a>
-            <a href="#russia-eurasia" title="Russia & Eurasia"><div class="continent-hotspot" style="top: 10%; left: 59%; width: 28%; height: 30%;"></div></a>
-            <a href="#east-asia" title="East Asia"><div class="continent-hotspot" style="top: 26%; left: 74%; width: 18%; height: 32%;"></div></a>
-            <a href="#australia-oceania" title="Australia & Oceania"><div class="continent-hotspot" style="top: 60%; left: 78%; width: 16%; height: 26%;"></div></a>
+    <section class="video-leads" id="video-story-leads" aria-labelledby="video-story-leads-heading">
+        <h2 id="video-story-leads-heading">Find video coverage for today's UK stories</h2>
+        <p class="video-leads-intro">These searches are built from the current UK lead stories. Results open on YouTube and are not selected or verified by The Olit.</p>
+        <div class="video-story-grid" id="video-story-grid">
+            <p class="video-feed-status" role="status">Loading UK story searches...</p>
         </div>
-    </div>
+    </section>
 
-    
+    <section class="publisher-videos" id="publisher-video-leads" aria-labelledby="publisher-video-heading">
+        <h2 id="publisher-video-heading">Recent videos from news publishers</h2>
+        <p class="publisher-videos-intro">Videos are embedded from publisher channels; they are recent uploads, not necessarily coverage of the stories above.</p>
+        <div class="publisher-video-grid" id="publisher-video-grid">
+            <p class="video-feed-status" role="status">Loading publisher video feeds...</p>
+        </div>
+    </section>
+
         <div class="region-section" id="north-america">
             <div class="region-header">North America</div>
             <div class="video-feed-container">
@@ -295,9 +426,9 @@
             <div class="region-header">Europe</div>
             <div class="video-feed-container">
 
-                <video width="100%" controls>
-  <source src="https://github.com/mediaolit-hue/olituk/raw/main/jourchabadbusoxfordstnalism.mp4" type="video/mp4">
-</video>
+                <video width="100%" controls preload="metadata" aria-label="The Olit video report from Oxford">
+                    <source src="jourchabadbusoxfordstnalism.mp4" type="video/mp4">
+                </video>
 
                 
             </div>
@@ -337,6 +468,242 @@
                 
             </div>
         </div>
-        
+    <script>
+        const PUBLISHER_VIDEO_CHANNELS = [
+            ["BBC News", "UC16niRr50-MSBwiO3YDb3RA"],
+            ["Sky News", "UCoMdktPbSTixAyNGwb-UYkQ"],
+            ["Al Jazeera English", "UCNye-wNBqNL5ZzHSJj3l8Bg"]
+        ];
+
+        function normalizedTerms(value) {
+            return String(value || "").toLowerCase().split(/[^a-z0-9]+/).filter(word => word.length > 2);
+        }
+
+        function safeHttpUrl(value) {
+            try {
+                const url = new URL(value);
+                return ["https:", "http:"].includes(url.protocol) ? url.href : null;
+            } catch {
+                return null;
+            }
+        }
+
+        function textOnly(value) {
+            const parsed = new DOMParser().parseFromString(String(value || ""), "text/html");
+            return (parsed.body.textContent || "").replace(/\s+/g, " ").trim();
+        }
+
+        function youtubeVideoId(value) {
+            try {
+                const url = new URL(value);
+                const id = url.hostname === "youtu.be"
+                    ? url.pathname.slice(1)
+                    : url.searchParams.get("v") || url.pathname.split("/").pop();
+                return /^[\w-]{11}$/.test(id || "") ? id : null;
+            } catch {
+                return null;
+            }
+        }
+
+        async function loadUKVideoSearches() {
+            const container = document.getElementById("video-story-grid");
+            try {
+                const response = await fetch("uk_lead_stories.json", { cache: "no-store" });
+                if (!response.ok) throw new Error(`HTTP ${response.status}`);
+                const data = await response.json();
+                const stories = (Array.isArray(data.lead_stories) ? data.lead_stories : [])
+                    .filter(story => story && story.title)
+                    .slice(0, 8);
+
+                const cards = stories.map(story => {
+                    const card = document.createElement("article");
+                    card.className = "video-story-card";
+                    const meta = document.createElement("div");
+                    meta.className = "video-story-meta";
+                    const source = document.createElement("span");
+                    source.textContent = story.outlet || "UK News";
+                    const date = document.createElement("span");
+                    date.textContent = textOnly(story.published || "");
+                    meta.append(source, date);
+                    const title = document.createElement("h3");
+                    title.textContent = story.title;
+
+                    const actions = document.createElement("div");
+                    actions.className = "video-lead-actions";
+                    const search = document.createElement("a");
+                    search.className = "story-search-link";
+                    search.href = `https://www.youtube.com/results?search_query=${encodeURIComponent(`${story.title} ${story.outlet || ""} news video`)}`;
+                    search.target = "_blank";
+                    search.rel = "noopener noreferrer";
+                    search.textContent = "Search related videos";
+                    actions.append(search);
+
+                    const articleUrl = safeHttpUrl(story.link);
+                    if (articleUrl) {
+                        const articleLink = document.createElement("a");
+                        articleLink.className = "story-search-link";
+                        articleLink.href = articleUrl;
+                        articleLink.target = "_blank";
+                        articleLink.rel = "noopener noreferrer";
+                        articleLink.textContent = "Read original story";
+                        actions.append(articleLink);
+                    }
+                    card.append(meta, title, actions);
+                    return card;
+                });
+
+                container.replaceChildren(...cards);
+                if (!cards.length) {
+                    const status = document.createElement("p");
+                    status.className = "video-feed-status";
+                    status.textContent = "No UK lead stories are available to search right now.";
+                    container.append(status);
+                }
+            } catch (error) {
+                console.error("Could not load UK stories for video search:", error);
+                const status = document.createElement("p");
+                status.className = "video-feed-status";
+                status.textContent = "UK story searches are temporarily unavailable.";
+                container.replaceChildren(status);
+            }
+        }
+
+        async function loadPublisherChannel(source, channelId) {
+            const feedUrl = `https://www.youtube.com/feeds/videos.xml?channel_id=${encodeURIComponent(channelId)}`;
+            const apiUrl = `https://api.rss2json.com/v1/api.json?rss_url=${encodeURIComponent(feedUrl)}`;
+            const controller = new AbortController();
+            const timeout = window.setTimeout(() => controller.abort(), 12000);
+            try {
+                const response = await fetch(apiUrl, { signal: controller.signal });
+                if (!response.ok) throw new Error(`${source}: HTTP ${response.status}`);
+                const data = await response.json();
+                if (data.status !== "ok" || !Array.isArray(data.items)) {
+                    throw new Error(`${source}: video feed unavailable`);
+                }
+                return data.items.slice(0, 2).map(item => ({
+                    source,
+                    title: textOnly(item.title),
+                    url: safeHttpUrl(item.link),
+                    id: youtubeVideoId(item.link),
+                    date: textOnly(item.pubDate).slice(0, 10)
+                })).filter(video => video.title && video.url && video.id);
+            } finally {
+                window.clearTimeout(timeout);
+            }
+        }
+
+        function renderPublisherVideo(video) {
+            const card = document.createElement("article");
+            card.className = "publisher-video-card";
+            const meta = document.createElement("div");
+            meta.className = "video-story-meta";
+            const source = document.createElement("span");
+            source.textContent = video.source;
+            const date = document.createElement("span");
+            date.textContent = video.date || "Recent";
+            meta.append(source, date);
+
+            const frame = document.createElement("iframe");
+            frame.className = "publisher-video-frame";
+            frame.src = `https://www.youtube-nocookie.com/embed/${video.id}`;
+            frame.title = video.title;
+            frame.loading = "lazy";
+            frame.referrerPolicy = "strict-origin-when-cross-origin";
+            frame.allow = "accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share";
+            frame.allowFullscreen = true;
+
+            const title = document.createElement("h3");
+            title.textContent = video.title;
+            const link = document.createElement("a");
+            link.className = "story-search-link";
+            link.href = video.url;
+            link.target = "_blank";
+            link.rel = "noopener noreferrer";
+            link.textContent = "Open on YouTube";
+            card.append(meta, frame, title, link);
+            return card;
+        }
+
+        async function loadPublisherVideos() {
+            const container = document.getElementById("publisher-video-grid");
+            const results = await Promise.allSettled(
+                PUBLISHER_VIDEO_CHANNELS.map(([source, channelId]) => loadPublisherChannel(source, channelId))
+            );
+            const videos = [];
+            const failures = [];
+            results.forEach((result, index) => {
+                if (result.status === "fulfilled") videos.push(...result.value);
+                else {
+                    failures.push(PUBLISHER_VIDEO_CHANNELS[index][0]);
+                    console.error(`Could not load ${PUBLISHER_VIDEO_CHANNELS[index][0]} videos:`, result.reason);
+                }
+            });
+
+            const uniqueVideos = [...new Map(videos.map(video => [video.id, video])).values()];
+            container.replaceChildren(...uniqueVideos.map(renderPublisherVideo));
+            if (failures.length || !uniqueVideos.length) {
+                const status = document.createElement("p");
+                status.className = "video-feed-status";
+                status.textContent = uniqueVideos.length
+                    ? `Some publisher video feeds could not be loaded: ${failures.join(", ")}.`
+                    : `Publisher video feeds are unavailable${failures.length ? `: ${failures.join(", ")}` : ""}. Use the story search links above instead.`;
+                container.append(status);
+            }
+        }
+
+        async function renderStoryVideoSearch() {
+            const params = new URLSearchParams(window.location.search);
+            const story = (params.get("story") || "").trim().slice(0, 300);
+            const source = (params.get("source") || "").trim().slice(0, 100);
+            if (!story) return;
+
+            const panel = document.getElementById("story-search-panel");
+            const resultContainer = document.getElementById("story-search-results");
+            panel.hidden = false;
+            document.getElementById("story-search-title").textContent = `Video coverage: ${story}`;
+            document.getElementById("story-search-note").textContent =
+                `${source ? `Story source: ${source}. ` : ""}Search matches are suggestions, not Olit-verified coverage.`;
+
+            const youtubeLink = document.createElement("a");
+            youtubeLink.className = "story-search-link";
+            youtubeLink.href = `https://www.youtube.com/results?search_query=${encodeURIComponent(`${story} ${source} news video`)}`;
+            youtubeLink.target = "_blank";
+            youtubeLink.rel = "noopener noreferrer";
+            youtubeLink.textContent = "Search YouTube for related video coverage";
+            resultContainer.append(youtubeLink);
+
+            try {
+                const response = await fetch("story_videos.json");
+                if (!response.ok) throw new Error(`HTTP ${response.status}`);
+                const data = await response.json();
+                const terms = new Set(normalizedTerms(story));
+                const matches = (Array.isArray(data.videos) ? data.videos : []).filter(video => {
+                    const videoTerms = new Set(normalizedTerms(`${video.title} ${(video.keywords || []).join(" ")}`));
+                    return [...videoTerms].filter(term => terms.has(term)).length >= 2;
+                });
+                matches.forEach(video => {
+                    if (typeof video.url !== "string" || !/^[a-z0-9._/-]+\.mp4$/i.test(video.url)) return;
+                    const heading = document.createElement("h3");
+                    heading.textContent = video.title || "Olit video";
+                    const link = document.createElement("a");
+                    link.className = "story-search-link";
+                    link.href = video.url;
+                    link.textContent = "Watch this Olit video";
+                    resultContainer.append(heading, link);
+                });
+            } catch (error) {
+                console.error("Could not load Olit video directory:", error);
+                const note = document.createElement("p");
+                note.textContent = "The Olit video directory could not be loaded.";
+                resultContainer.append(note);
+            }
+        }
+
+        document.addEventListener("DOMContentLoaded", () => {
+            renderStoryVideoSearch();
+            loadUKVideoSearches();
+            loadPublisherVideos();
+        });
+    </script>
 </body>
 </html>

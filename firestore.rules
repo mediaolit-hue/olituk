@@ -1,0 +1,58 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    function isModerator() {
+      return request.auth != null
+        && request.auth.uid == "REPLACE_WITH_MODERATOR_UID";
+    }
+
+    match /threads/{threadId} {
+      allow read: if true;
+      allow create: if request.resource.data.keys().hasAll([
+          "id", "subject", "name", "date", "comment", "image", "replies", "createdAt"
+        ])
+        && request.resource.data.keys().hasOnly([
+          "id", "subject", "name", "date", "comment", "image", "replies", "createdAt"
+        ])
+        && request.resource.data.id is int
+        && request.resource.data.subject is string
+        && request.resource.data.subject.size() <= 160
+        && request.resource.data.name == "Anonymous"
+        && request.resource.data.date is string
+        && request.resource.data.date.size() <= 50
+        && request.resource.data.comment is string
+        && request.resource.data.comment.size() > 0
+        && request.resource.data.comment.size() <= 4000
+        && (request.resource.data.image == null
+          || (request.resource.data.image is string && request.resource.data.image.size() <= 280000))
+        && request.resource.data.replies is list
+        && request.resource.data.replies.size() == 0
+        && request.resource.data.createdAt == request.time;
+      allow update: if isModerator()
+        && request.resource.data.diff(resource.data).affectedKeys().hasOnly(["replies"]);
+      allow delete: if isModerator();
+
+      match /replies/{replyId} {
+        allow read: if true;
+        allow create: if request.resource.data.keys().hasAll([
+            "id", "name", "date", "comment", "image", "createdAt"
+          ])
+          && request.resource.data.keys().hasOnly([
+            "id", "name", "date", "comment", "image", "createdAt"
+          ])
+          && request.resource.data.id is int
+          && request.resource.data.name == "Anonymous"
+          && request.resource.data.date is string
+          && request.resource.data.date.size() <= 50
+          && request.resource.data.comment is string
+          && request.resource.data.comment.size() <= 2000
+          && (request.resource.data.image == null
+            || (request.resource.data.image is string && request.resource.data.image.size() <= 280000))
+          && exists(/databases/$(database)/documents/threads/$(threadId))
+          && request.resource.data.createdAt == request.time;
+        allow update: if false;
+        allow delete: if isModerator();
+      }
+    }
+  }
+}

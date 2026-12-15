@@ -1075,7 +1075,7 @@
     }
   ],
   "ai_briefing": {
-    "source_mode": "Built-in Socio-Economic & National Summary (set GEMINI_API_KEY for AI prose)",
+    "source_mode": "Built-in socio-economic and national summary",
     "paragraphs": [
       "Compiled at **2026-12-15 18:54 UTC**. Reporting across the UK centres on household cost pressures, public-service strain, digital and physical security, and institutional accountability. Key figures in context include **£217m** (European governments have voted to reallocate €260m (£217m) of funds towards their own programme of human and...); **£3.85bn** (£3.85bn fighter jet contract will make war 'less likely', says Streeting); **£9bn** (More than £9bn of COVID fraud and errors still not recovered, MPs say); **£10.9bn** (More than £9bn of the estimated £10.9bn lost to fraud and error during the COVID pandemic has still not been...); **£109,000** (A \"complete drop off\" from the whisky trade has left Moray's marine services with a £109,000 budget black hole).",
       "National and Westminster coverage focuses on UK-wide statecraft, regulation, defence, and care oversight, while Scotland, Wales, Northern Ireland, and English regions show how devolved policy, local budgets, and regional infrastructure shape the same pressures differently on the ground."

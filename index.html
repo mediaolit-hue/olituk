@@ -3,7 +3,17 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>The Olit | Events. Stories. Perspectives.</title>
+    <title>UK News &amp; Regional Stories | The Olit</title>
+    <meta name="description" content="Follow UK news from across the regions, with leading stories, local reporting and perspectives from The Olit.">
+    <link rel="canonical" href="https://mediaolit-hue.github.io/olituk/">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://mediaolit-hue.github.io/olituk/">
+    <meta property="og:title" content="UK News &amp; Regional Stories | The Olit">
+    <meta property="og:description" content="Follow UK news from across the regions, with leading stories, local reporting and perspectives from The Olit.">
+    <meta property="og:image" content="https://mediaolit-hue.github.io/olituk/images/olituk.jpg">
+    <meta property="og:image:alt" content="Map of the United Kingdom">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:image" content="https://mediaolit-hue.github.io/olituk/images/olituk.jpg">
     <style>
         :root {
             --bg-cream: #fbf9f5;
@@ -22,6 +32,11 @@
             padding: 24px;
             min-height: 100vh;
             scroll-behavior: smooth;
+        }
+        a:focus-visible,
+        button:focus-visible {
+            outline: 3px solid var(--accent-red);
+            outline-offset: 3px;
         }
         .header-container {
             max-width: 1350px;
@@ -122,6 +137,38 @@
         .pdf-download-btn:hover {
             background-color: var(--text-main);
             color: var(--bg-cream);
+        }
+        .summary-editor {
+            margin: 18px 0;
+            padding: 18px;
+            border: 1px solid var(--border-sharp);
+            background: var(--bg-cream);
+        }
+        .summary-editor[hidden] {
+            display: none;
+        }
+        .summary-editor label {
+            display: block;
+            margin: 14px 0 6px;
+            font: 700 0.8rem -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+        }
+        .summary-editor textarea {
+            box-sizing: border-box;
+            width: 100%;
+            min-height: 120px;
+            padding: 10px;
+            border: 1px solid #777;
+            font: 0.95rem/1.5 Georgia, "Times New Roman", serif;
+        }
+        .summary-editor-help,
+        .summary-editor-status {
+            font: 0.82rem/1.5 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+        }
+        .summary-editor-actions {
+            display: flex;
+            gap: 10px;
+            flex-wrap: wrap;
+            margin-top: 12px;
         }
         .ai-summary-body {
             line-height: 1.65;
@@ -239,6 +286,10 @@
             color: inherit;
             display: flex;
         }
+        .olit-lead-card-wrap {
+            display: flex;
+            flex-direction: column;
+        }
         .olit-lead-card {
             background-color: transparent;
             border: 1px solid var(--border-sharp);
@@ -249,6 +300,25 @@
         }
         .olit-lead-card-link:hover .olit-lead-card {
             border-width: 2px;
+        }
+        .story-video-link {
+            align-self: flex-start;
+            margin-top: 8px;
+            color: var(--accent-red);
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+            font-size: 0.78rem;
+            font-weight: 700;
+        }
+        .editorial-disclaimer {
+            max-width: 1350px;
+            margin: 0 auto 24px;
+            padding: 10px 12px;
+            border-left: 3px solid var(--accent-red);
+            background: var(--bg-panel);
+            font: 0.85rem/1.5 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+        }
+        .editorial-disclaimer a {
+            color: inherit;
         }
         .olit-lead-img {
             width: 100%;
@@ -348,6 +418,9 @@
             body.printing-summary > *:not(#ai-briefing-panel) {
                 display: none !important;
             }
+            body.printing-summary .summary-editor {
+                display: none !important;
+            }
             body.printing-summary #ai-briefing-panel {
                 display: block !important;
                 border: none;
@@ -358,6 +431,15 @@
             }
             body.printing-summary .pdf-download-btn {
                 display: none !important;
+            }
+        }
+        @media (max-width: 640px) {
+            body {
+                padding: 14px;
+            }
+            .olit-leads-grid,
+            .stories-grid {
+                grid-template-columns: minmax(0, 1fr);
             }
         }
     </style>
@@ -378,11 +460,25 @@
             <h2 class="ai-briefing-heading">Olit UK A.I Summary</h2>
             <div class="ai-briefing-actions">
                 <span class="ai-briefing-badge" id="ai-briefing-mode">Loading summary...</span>
+                <button type="button" class="pdf-download-btn" id="edit-ai-briefing" aria-expanded="false" aria-controls="ai-briefing-editor" disabled>Edit Summary</button>
                 <button type="button" class="pdf-download-btn" id="download-summary-pdf">Download Summary as PDF</button>
             </div>
         </div>
+        <div class="summary-editor" id="ai-briefing-editor" hidden>
+            <p class="summary-editor-help">Edit paragraphs as blocks separated by a blank line. Put each bullet on its own line. Preview changes here, then download the updated JSON to publish through a pull request.</p>
+            <label for="ai-summary-paragraphs">Summary paragraphs</label>
+            <textarea id="ai-summary-paragraphs" spellcheck="true"></textarea>
+            <label for="ai-summary-bullets">Summary bullets</label>
+            <textarea id="ai-summary-bullets" spellcheck="true"></textarea>
+            <div class="summary-editor-actions">
+                <button type="button" class="pdf-download-btn" id="preview-ai-edits">Preview edits</button>
+                <button type="button" class="pdf-download-btn" id="download-ai-json">Download updated JSON</button>
+                <button type="button" class="pdf-download-btn" id="discard-ai-edits">Discard edits</button>
+            </div>
+            <p class="summary-editor-status" id="ai-editor-status" role="status" aria-live="polite"></p>
+        </div>
         <div class="ai-summary-body" id="ai-briefing-body">
-            <p>Run <code>python build_olit_uk.py</code> to generate the summary.</p>
+            <p>Loading summary...</p>
         </div>
     </section>
 
@@ -390,8 +486,11 @@
         <a href="index.html">Olit UK</a> &bull;
         <a href="world.html">Olit Globe</a> &bull;
         <a href="videos.html">Olit Video</a> &bull;
-        <a href="discussion.html">Olit Discussion</a>
+        <a href="discussion.html">Olit Discussion</a> &bull;
+        <a href="editorial-policy.html">Editorial Standards</a>
     </div>
+
+    <p class="editorial-disclaimer">AI summaries are assistive and may miss context. Check the linked original reporting; social posts and feed items are not independently verified by The Olit. <a href="editorial-policy.html">Editorial standards and corrections</a>.</p>
 
     <div class="sticky-nav">
         <a href="#uk-leads">Leading Stories</a> &bull;
@@ -408,13 +507,13 @@
         <div class="map-instruction">Click directly on any UK region to jump to its feeds</div>
         <div class="map-container">
             <img src="images/olituk.jpg" alt="UK Interactive Map">
-            <a href="#london-se" title="London & South East"><div class="continent-hotspot" style="top: 60%; left: 55%; width: 25%; height: 25%;"></div></a>
-            <a href="#scotland" title="Scotland"><div class="continent-hotspot" style="top: 10%; left: 35%; width: 35%; height: 28%;"></div></a>
-            <a href="#wales" title="Wales"><div class="continent-hotspot" style="top: 55%; left: 25%; width: 20%; height: 25%;"></div></a>
-            <a href="#northern-ireland" title="Northern Ireland"><div class="continent-hotspot" style="top: 35%; left: 15%; width: 18%; height: 20%;"></div></a>
-            <a href="#midlands" title="Midlands"><div class="continent-hotspot" style="top: 45%; left: 42%; width: 22%; height: 18%;"></div></a>
-            <a href="#north-england" title="North of England"><div class="continent-hotspot" style="top: 28%; left: 38%; width: 28%; height: 20%;"></div></a>
-            <a href="#uk-politics" title="UK Politics"><div class="continent-hotspot" style="top: 75%; left: 40%; width: 25%; height: 15%;"></div></a>
+            <a href="#london-se" title="London & South East" aria-label="Go to London and South East stories"><div class="continent-hotspot" style="top: 60%; left: 55%; width: 25%; height: 25%;"></div></a>
+            <a href="#scotland" title="Scotland" aria-label="Go to Scotland stories"><div class="continent-hotspot" style="top: 10%; left: 35%; width: 35%; height: 28%;"></div></a>
+            <a href="#wales" title="Wales" aria-label="Go to Wales stories"><div class="continent-hotspot" style="top: 55%; left: 25%; width: 20%; height: 25%;"></div></a>
+            <a href="#northern-ireland" title="Northern Ireland" aria-label="Go to Northern Ireland stories"><div class="continent-hotspot" style="top: 35%; left: 15%; width: 18%; height: 20%;"></div></a>
+            <a href="#midlands" title="Midlands" aria-label="Go to Midlands stories"><div class="continent-hotspot" style="top: 45%; left: 42%; width: 22%; height: 18%;"></div></a>
+            <a href="#north-england" title="North of England" aria-label="Go to North of England stories"><div class="continent-hotspot" style="top: 28%; left: 38%; width: 28%; height: 20%;"></div></a>
+            <a href="#uk-politics" title="UK Politics" aria-label="Go to UK politics stories"><div class="continent-hotspot" style="top: 75%; left: 40%; width: 25%; height: 15%;"></div></a>
         </div>
     </div>
 
@@ -486,6 +585,8 @@
     <script>
     (function () {
         const JSON_PATH = "uk_lead_stories.json";
+        let currentFeedData = null;
+        let originalBriefing = null;
 
         const REGION_GRID_MAP = {
             "london-se-grid": ["london", "south east", "london & south east"],
@@ -505,6 +606,16 @@
                 .replace(/"/g, "&quot;");
         }
 
+        function safeHttpUrl(value) {
+            if (typeof value !== "string" || !value.trim()) return "#";
+            try {
+                const url = new URL(value, window.location.href);
+                return ["https:", "http:"].includes(url.protocol) ? url.href : "#";
+            } catch {
+                return "#";
+            }
+        }
+
         function formatInlineBold(text) {
             return escapeHTML(text).replace(/\*\*(.+?)\*\*/g, "<strong>$1</strong>");
         }
@@ -513,6 +624,7 @@
             const toggleBtn = document.getElementById("toggle-ai-briefing");
             const panel = document.getElementById("ai-briefing-panel");
             const pdfBtn = document.getElementById("download-summary-pdf");
+            setupSummaryEditor();
 
             if (toggleBtn && panel) {
                 toggleBtn.addEventListener("click", () => {
@@ -542,6 +654,84 @@
             }
         }
 
+        function briefingList(value) {
+            if (Array.isArray(value)) return value.map(item => String(item || ""));
+            return value ? [String(value)] : [];
+        }
+
+        function populateSummaryEditor(briefing) {
+            document.getElementById("ai-summary-paragraphs").value =
+                briefingList(briefing && briefing.paragraphs).join("\n\n");
+            document.getElementById("ai-summary-bullets").value =
+                briefingList(briefing && briefing.bullets).join("\n");
+        }
+
+        function applySummaryEdits() {
+            if (!currentFeedData) throw new Error("The stories file has not loaded yet.");
+            const briefing = currentFeedData.ai_briefing || {};
+            briefing.paragraphs = document.getElementById("ai-summary-paragraphs").value
+                .split(/\r?\n\s*\r?\n/)
+                .map(item => item.trim())
+                .filter(Boolean);
+            briefing.bullets = document.getElementById("ai-summary-bullets").value
+                .split(/\r?\n/)
+                .map(item => item.trim())
+                .filter(Boolean);
+            currentFeedData.ai_briefing = briefing;
+            renderBriefing(briefing);
+        }
+
+        function setupSummaryEditor() {
+            const editor = document.getElementById("ai-briefing-editor");
+            const editButton = document.getElementById("edit-ai-briefing");
+            const status = document.getElementById("ai-editor-status");
+
+            editButton.addEventListener("click", () => {
+                const isOpen = editor.hidden;
+                editor.hidden = !isOpen;
+                editButton.setAttribute("aria-expanded", String(isOpen));
+                if (isOpen) populateSummaryEditor(currentFeedData && currentFeedData.ai_briefing);
+            });
+
+            document.getElementById("preview-ai-edits").addEventListener("click", () => {
+                try {
+                    applySummaryEdits();
+                    status.textContent = "Preview updated in this browser only. Download the JSON and publish it to update the site.";
+                } catch (error) {
+                    status.textContent = error.message;
+                }
+            });
+
+            document.getElementById("download-ai-json").addEventListener("click", () => {
+                try {
+                    applySummaryEdits();
+                    const file = new Blob(
+                        [`${JSON.stringify(currentFeedData, null, 2)}\n`],
+                        { type: "application/json" }
+                    );
+                    const url = URL.createObjectURL(file);
+                    const link = document.createElement("a");
+                    link.href = url;
+                    link.download = JSON_PATH;
+                    document.body.append(link);
+                    link.click();
+                    link.remove();
+                    window.setTimeout(() => URL.revokeObjectURL(url), 1000);
+                    status.textContent = "Updated JSON downloaded. Replace the repository file and publish it through a pull request.";
+                } catch (error) {
+                    status.textContent = error.message;
+                }
+            });
+
+            document.getElementById("discard-ai-edits").addEventListener("click", () => {
+                if (!currentFeedData) return;
+                currentFeedData.ai_briefing = JSON.parse(JSON.stringify(originalBriefing));
+                populateSummaryEditor(originalBriefing);
+                renderBriefing(originalBriefing);
+                status.textContent = "Edits discarded.";
+            });
+        }
+
         function renderBriefing(briefing) {
             const modeEl = document.getElementById("ai-briefing-mode");
             const bodyEl = document.getElementById("ai-briefing-body");
@@ -549,12 +739,12 @@
 
             if (!briefing) {
                 if (modeEl) modeEl.textContent = "Unavailable";
-                bodyEl.innerHTML = "<p>Run <code>python build_olit_uk.py</code> to generate the summary.</p>";
+                bodyEl.innerHTML = "<p>No briefing is currently available. An editor should review any briefing against the linked reports before publication.</p>";
                 return;
             }
 
             if (modeEl) {
-                modeEl.textContent = briefing.source_mode || "Generated";
+                modeEl.textContent = briefing.source_mode || "AI-assisted summary";
             }
 
             const paragraphs = Array.isArray(briefing.paragraphs)
@@ -582,7 +772,7 @@
                 section: item.section || "",
                 summary: item.summary || item.status || "",
                 published: item.published || item.status || "",
-                link: item.link || item.website || "#",
+                link: safeHttpUrl(item.link || item.website || ""),
                 image: item.image || ""
             };
         }
@@ -593,12 +783,14 @@
             const title = escapeHTML(story.title);
             const summary = escapeHTML(story.summary);
             const published = escapeHTML(story.published);
-            const link = escapeHTML(story.link || "#");
+            const link = escapeHTML(safeHttpUrl(story.link));
             const imageHtml = story.image
-                ? `<img class="olit-lead-img" src="${escapeHTML(story.image)}" alt="${title}" loading="lazy" onerror="this.style.display='none'">`
+                ? `<img class="olit-lead-img" src="${escapeHTML(safeHttpUrl(story.image))}" alt="${title}" loading="lazy" onerror="this.style.display='none'">`
                 : "";
 
+            const videoLink = `videos.html?story=${encodeURIComponent(story.title)}&source=${encodeURIComponent(story.outlet)}`;
             return `
+                <div class="olit-lead-card-wrap">
                 <a href="${link}" target="_blank" rel="noopener noreferrer" class="olit-lead-card-link">
                     <article class="olit-lead-card">
                         <div>
@@ -615,6 +807,8 @@
                         </div>
                     </article>
                 </a>
+                <a class="story-video-link" href="${videoLink}">Find related video coverage</a>
+                </div>
             `;
         }
 
@@ -662,7 +856,9 @@
                 const rawText = await response.text();
                 if (!response.ok) throw new Error(`HTTP ${response.status}`);
                 const data = JSON.parse(rawText);
-
+                currentFeedData = data;
+                originalBriefing = JSON.parse(JSON.stringify(data.ai_briefing || {}));
+                document.getElementById("edit-ai-briefing").disabled = false;
                 renderBriefing(data.ai_briefing);
 
                 const allStories = (Array.isArray(data.stories) ? data.stories : [])

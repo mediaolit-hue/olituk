@@ -1,0 +1,1422 @@
+[
+  {
+    "name": "101 Great Goals",
+    "website": "https://www.101greatgoals.com/",
+    "location": "United Kingdom"
+  },
+  {
+    "name": "Accrington Observer",
+    "website": "http://menmedia.co.uk/accringtonobserver/news/",
+    "location": "United Kingdom"
+  },
+  {
+    "name": "Al-Arab",
+    "website": "http://alarab.co.uk",
+    "location": "London"
+  },
+  {
+    "name": "Al-Arab",
+    "website": "http://www.alarabonline.org",
+    "location": "London"
+  },
+  {
+    "name": "Al-Quds Al-Arabi",
+    "website": "http://www.alquds.co.uk",
+    "location": "London"
+  },
+  {
+    "name": "An Phoblacht",
+    "website": "http://www.anphoblacht.com/",
+    "location": "Parnell Square"
+  },
+  {
+    "name": "Andover Advertiser",
+    "website": "https://andoveradvertiser.co.uk",
+    "location": "Andover"
+  },
+  {
+    "name": "Angus County Press",
+    "website": "https://www.anguscountyworld.co.uk/",
+    "location": "United Kingdom"
+  },
+  {
+    "name": "Ardrossan and Saltcoats Herald",
+    "website": "https://www.ardrossanherald.com/",
+    "location": "United Kingdom"
+  },
+  {
+    "name": "BBC",
+    "website": "https://bbc.co.uk",
+    "location": "London"
+  },
+  {
+    "name": "BBC",
+    "website": "https://bbc.com",
+    "location": "London"
+  },
+  {
+    "name": "BBC News",
+    "website": "https://www.bbc.co.uk/news",
+    "location": "London"
+  },
+  {
+    "name": "BBC News",
+    "website": "https://www.bbc.com/news",
+    "location": "London"
+  },
+  {
+    "name": "BBC News Russian",
+    "website": "https://www.bbc.com/russian",
+    "location": "Moscow"
+  },
+  {
+    "name": "BBC News Somali",
+    "website": "https://www.bbc.com/somali",
+    "location": "United Kingdom"
+  },
+  {
+    "name": "BBC Persian",
+    "website": "https://www.bbc.com/persian",
+    "location": "London"
+  },
+  {
+    "name": "Bangla Mirror",
+    "website": "http://www.banglamirrornews.com/",
+    "location": "United Kingdom"
+  },
+  {
+    "name": "Barking & Dagenham Post",
+    "website": "http://www.bdpost.co.uk",
+    "location": "Ilford"
+  },
+  {
+    "name": "Bath Chronicle",
+    "website": "http://www.bathchronicle.co.uk/",
+    "location": "Bath"
+  },
+  {
+    "name": "Bay Club",
+    "website": "https://bayclub.io/",
+    "location": "London"
+  },
+  {
+    "name": "Bedfordshire on Sunday",
+    "website": "http://www.bedfordshire-news.co.uk",
+    "location": "Bedford"
+  },
+  {
+    "name": "Belfast Telegraph",
+    "website": "http://www.belfasttelegraph.co.uk",
+    "location": "Belfast"
+  },
+  {
+    "name": "Birmingham Mail",
+    "website": "https://www.birminghammail.co.uk/",
+    "location": "United Kingdom"
+  },
+  {
+    "name": "Blackpool Gazette",
+    "website": "http://www.blackpoolgazette.co.uk/",
+    "location": "Blackpool"
+  },
+  {
+    "name": "BlueSci",
+    "website": "http://www.bluesci.org/",
+    "location": "United Kingdom"
+  },
+  {
+    "name": "Bridport News",
+    "website": "https://www.bridportnews.co.uk/",
+    "location": "United Kingdom"
+  },
+  {
+    "name": "Bristol Post",
+    "website": "http://www.bristolpost.co.uk/",
+    "location": "Bristol"
+  },
+  {
+    "name": "Burton Mail",
+    "website": "https://www.derbytelegraph.co.uk/all-about/burton",
+    "location": "Burton upon Trent"
+  },
+  {
+    "name": "Buxton Advertiser",
+    "website": "http://buxtonadvertiser.co.uk",
+    "location": "Buxton"
+  },
+  {
+    "name": "Byline Times",
+    "website": "https://bylinetimes.com/",
+    "location": "United Kingdom"
+  },
+  {
+    "name": "Chester Chronicle",
+    "website": "http://chesterchronicle.co.uk",
+    "location": "United Kingdom"
+  },
+  {
+    "name": "Christian Today",
+    "website": "http://www.christiantoday.com/",
+    "location": "London"
+  },
+  {
+    "name": "Church Times",
+    "website": "http://www.churchtimes.co.uk",
+    "location": "United Kingdom"
+  },
+  {
+    "name": "Clevedon Mercury",
+    "website": "http://www.thisissomerset.co.uk/displayNode.jsp?nodeId=150873&command=newPage",
+    "location": "United Kingdom"
+  },
+  {
+    "name": "Co-op News",
+    "website": "https://www.thenews.coop/",
+    "location": "Holyoake House"
+  },
+  {
+    "name": "CommonSpace",
+    "website": "https://www.commonspace.scot",
+    "location": "Glasgow"
+  },
+  {
+    "name": "Concrete",
+    "website": "https://www.concrete-online.co.uk/",
+    "location": "United Kingdom"
+  },
+  {
+    "name": "Cooltura",
+    "website": "http://www.cooltura.co.uk/",
+    "location": "Isleworth"
+  },
+  {
+    "name": "Cooltura",
+    "website": "https://www.cooltura24.co.uk/",
+    "location": "Isleworth"
+  },
+  {
+    "name": "CorpComms",
+    "website": "https://www.corpcommsmagazine.co.uk/",
+    "location": "United Kingdom"
+  },
+  {
+    "name": "Coventry Telegraph",
+    "website": "http://coventrytelegraph.net",
+    "location": "Coventry"
+  },
+  {
+    "name": "Craven Herald & Pioneer",
+    "website": "http://www.cravenherald.co.uk/",
+    "location": "Skipton"
+  },
+  {
+    "name": "Croydon Guardian",
+    "website": "http://www.croydonguardian.co.uk",
+    "location": "Croydon"
+  },
+  {
+    "name": "Daily Express",
+    "website": "https://www.express.co.uk/",
+    "location": "Daily Express Building, London"
+  },
+  {
+    "name": "Daily Mail",
+    "website": "https://www.dailymail.co.uk/",
+    "location": "London"
+  },
+  {
+    "name": "Daily Mirror",
+    "website": "http://www.mirror.co.uk",
+    "location": "London"
+  },
+  {
+    "name": "Daily Record",
+    "website": "https://www.dailyrecord.co.uk/",
+    "location": "Glasgow"
+  },
+  {
+    "name": "Daily Star",
+    "website": "http://dailystar.co.uk",
+    "location": "London"
+  },
+  {
+    "name": "Daily Star Sunday",
+    "website": "http://dailystar.co.uk/sunday",
+    "location": "London"
+  },
+  {
+    "name": "Darlington & Stockton Times",
+    "website": "http://www.darlingtonandstocktontimes.co.uk",
+    "location": "United Kingdom"
+  },
+  {
+    "name": "Daventry Express",
+    "website": "https://www.daventryexpress.co.uk/",
+    "location": "United Kingdom"
+  },
+  {
+    "name": "Disruption Banking",
+    "website": "https://www.disruptionbanking.com/",
+    "location": "London"
+  },
+  {
+    "name": "Docklands and East London Advertiser",
+    "website": "https://www.eastlondonadvertiser.co.uk/",
+    "location": "London"
+  },
+  {
+    "name": "Doncaster Free Press",
+    "website": "https://www.doncasterfreepress.co.uk/",
+    "location": "United Kingdom"
+  },
+  {
+    "name": "Dorset Echo",
+    "website": "https://www.dorsetecho.co.uk/",
+    "location": "Weymouth"
+  },
+  {
+    "name": "Dumfries & Galloway Standard",
+    "website": "http://www.dgstandard.co.uk/",
+    "location": "Dumfries"
+  },
+  {
+    "name": "Dunfermline Press",
+    "website": "http://www.dunfermlinepress.com",
+    "location": "Dunfermline"
+  },
+  {
+    "name": "Dunoon Observer and Argyllshire Standard",
+    "website": "http://www.dunoon-observer.com/",
+    "location": "United Kingdom"
+  },
+  {
+    "name": "East Kent Mercury and Dover Mercury",
+    "website": "http://www.kentonline.co.uk/east_kent_mercury/news.aspx",
+    "location": "Deal"
+  },
+  {
+    "name": "Eastbourne Gazette",
+    "website": "http://www.eastbournegazette.co.uk",
+    "location": "United Kingdom"
+  },
+  {
+    "name": "Eastbourne Herald",
+    "website": "http://www.eastbourneherald.co.uk",
+    "location": "United Kingdom"
+  },
+  {
+    "name": "Eastern Daily Press",
+    "website": "http://www.edp24.co.uk",
+    "location": "Norwich"
+  },
+  {
+    "name": "Eco'r Wyddfa",
+    "website": "http://www.ecorwyddfa.co.uk/index.html",
+    "location": "United Kingdom"
+  },
+  {
+    "name": "Eco'r Wyddfa",
+    "website": "https://ecorwyddfa.co.uk/",
+    "location": "United Kingdom"
+  },
+  {
+    "name": "Economic and Philosophic Science Review",
+    "website": "http://www.epsr-marx-lenin.co.uk/",
+    "location": "United Kingdom"
+  },
+  {
+    "name": "Elaph",
+    "website": "http://www.elaph.com/",
+    "location": "London"
+  },
+  {
+    "name": "Elaph",
+    "website": "https://elaphmorocco.com/",
+    "location": "London"
+  },
+  {
+    "name": "Emerging Travel News",
+    "website": "https://emergingtravel.news/",
+    "location": "London"
+  },
+  {
+    "name": "Epigram",
+    "website": "http://www.epigram.org.uk",
+    "location": "United Kingdom"
+  },
+  {
+    "name": "Epping Forest Guardian",
+    "website": "https://www.eppingforestguardian.co.uk/",
+    "location": "United Kingdom"
+  },
+  {
+    "name": "Essex Chronicle",
+    "website": "https://www.essexlive.news/",
+    "location": "United Kingdom"
+  },
+  {
+    "name": "Essex County Standard",
+    "website": "http://www.essexcountystandard.co.uk",
+    "location": "United Kingdom"
+  },
+  {
+    "name": "Evangelicals Now",
+    "website": "https://www.e-n.org.uk/",
+    "location": "United Kingdom"
+  },
+  {
+    "name": "Evening Gazette",
+    "website": "https://www.gazettelive.co.uk/",
+    "location": "United Kingdom"
+  },
+  {
+    "name": "Evening Standard",
+    "website": "http://www.standard.co.uk/",
+    "location": "London"
+  },
+  {
+    "name": "Evening Telegraph",
+    "website": "http://www.eveningtelegraph.co.uk/",
+    "location": "United Kingdom"
+  },
+  {
+    "name": "Express & Star",
+    "website": "http://www.expressandstar.com/",
+    "location": "Wolverhampton"
+  },
+  {
+    "name": "Falkirk Herald",
+    "website": "http://www.falkirktoday.co.uk/",
+    "location": "Falkirk"
+  },
+  {
+    "name": "Farnham Herald",
+    "website": "https://www.farnhamherald.com/",
+    "location": "United Kingdom"
+  },
+  {
+    "name": "Felix",
+    "website": "http://www.felixonline.co.uk/",
+    "location": "Beit Hall"
+  },
+  {
+    "name": "Fife Free Press",
+    "website": "http://www.fifetoday.co.uk/",
+    "location": "United Kingdom"
+  },
+  {
+    "name": "Financial Times",
+    "website": "https://www.ft.com",
+    "location": "Bracken House"
+  },
+  {
+    "name": "Financial Times",
+    "website": "https://www.ftchinese.com/",
+    "location": "Bracken House"
+  },
+  {
+    "name": "Fitzrovia News",
+    "website": "http://news.fitzrovia.org.uk/",
+    "location": "United Kingdom"
+  },
+  {
+    "name": "Fosse Way Magazine",
+    "website": "http://www.fosse-way.co.uk",
+    "location": "Street"
+  },
+  {
+    "name": "Freedom",
+    "website": "https://freedomnews.org.uk/",
+    "location": "London"
+  },
+  {
+    "name": "Freedom",
+    "website": "http://www.britishnewspaperarchive.co.uk/search/results?TitleId=BL/0003243",
+    "location": "London"
+  },
+  {
+    "name": "Gainsborough Standard",
+    "website": "https://gainsboroughstandard.co.uk",
+    "location": "United Kingdom"
+  },
+  {
+    "name": "Gaudie",
+    "website": "https://www.gaudie.co.uk",
+    "location": "United Kingdom"
+  },
+  {
+    "name": "Gay Star News",
+    "website": "http://gaystarnews.com",
+    "location": "London"
+  },
+  {
+    "name": "Glasgow Times",
+    "website": "http://www.eu-digest.com",
+    "location": "United Kingdom"
+  },
+  {
+    "name": "Glasgow Times",
+    "website": "http://www.eveningtimes.co.uk",
+    "location": "United Kingdom"
+  },
+  {
+    "name": "Glasgow Times",
+    "website": "https://www.glasgowtimes.co.uk/",
+    "location": "United Kingdom"
+  },
+  {
+    "name": "Gloucestershire Live",
+    "website": "http://www.gloucestershirelive.co.uk/",
+    "location": "United Kingdom"
+  },
+  {
+    "name": "Great Central Gazette",
+    "website": "https://www.leicester.news",
+    "location": "United Kingdom"
+  },
+  {
+    "name": "Hastings & St. Leonards Observer",
+    "website": "http://www.hastingsobserver.co.uk",
+    "location": "United Kingdom"
+  },
+  {
+    "name": "Hastings and St Leonards Observer",
+    "website": "https://www.hastingsobserver.co.uk/",
+    "location": "United Kingdom"
+  },
+  {
+    "name": "Hemel Hempstead Gazette",
+    "website": "http://www.hemeltoday.co.uk/",
+    "location": "Hemel Hempstead"
+  },
+  {
+    "name": "Henley Standard",
+    "website": "http://www.henleystandard.co.uk/",
+    "location": "United Kingdom"
+  },
+  {
+    "name": "Herald Express",
+    "website": "http://www.www.torquayheraldexpress.co.uk/",
+    "location": "United Kingdom"
+  },
+  {
+    "name": "Hereford Times",
+    "website": "http://www.herefordtimes.com",
+    "location": "Hereford"
+  },
+  {
+    "name": "Hertfordshire Mercury",
+    "website": "http://www.hertfordshiremercury.co.uk/",
+    "location": "United Kingdom"
+  },
+  {
+    "name": "Huddersfield Daily Examiner",
+    "website": "https://www.examinerlive.co.uk/",
+    "location": "Huddersfield"
+  },
+  {
+    "name": "Independent on Sunday",
+    "website": "https://www.independent.co.uk/",
+    "location": "United Kingdom"
+  },
+  {
+    "name": "Influencer Magazine UK",
+    "website": "https://influencermagazine.uk/",
+    "location": "London"
+  },
+  {
+    "name": "Irish Star",
+    "website": "https://www.irishstar.com/",
+    "location": "United Kingdom"
+  },
+  {
+    "name": "Isle of Wight Gazette",
+    "website": "http://www.iwgazette.co.uk",
+    "location": "United Kingdom"
+  },
+  {
+    "name": "Islington Gazette",
+    "website": "https://www.islingtongazette.co.uk/",
+    "location": "United Kingdom"
+  },
+  {
+    "name": "Islington Tribune",
+    "website": "http://islingtontribune.com/",
+    "location": "United Kingdom"
+  },
+  {
+    "name": "Ivybridge & South Brent Gazette",
+    "website": "https://www.ivybridge-today.co.uk",
+    "location": "United Kingdom"
+  },
+  {
+    "name": "Kayhan London",
+    "website": "https://kayhan.london/",
+    "location": "United Kingdom"
+  },
+  {
+    "name": "Keighley News",
+    "website": "http://www.keighleynews.co.uk",
+    "location": "Keighley"
+  },
+  {
+    "name": "Kent Messenger",
+    "website": "http://www.kentonline.co.uk/kent_messenger/news.aspx",
+    "location": "Maidstone"
+  },
+  {
+    "name": "Kent on Saturday",
+    "website": "http://www.KentNews.co.uk",
+    "location": "United Kingdom"
+  },
+  {
+    "name": "Kentish Express",
+    "website": "http://www.kentonline.co.uk/kentish_express/news.aspx",
+    "location": "Ashford"
+  },
+  {
+    "name": "Kingston Guardian",
+    "website": "http://www.kingstonguardian.co.uk",
+    "location": "United Kingdom"
+  },
+  {
+    "name": "Kirkintilloch Herald",
+    "website": "http://www.kirkintilloch-herald.co.uk",
+    "location": "United Kingdom"
+  },
+  {
+    "name": "LabourStart",
+    "website": "https://www.labourstart.org/",
+    "location": "London"
+  },
+  {
+    "name": "Lancashire Telegraph",
+    "website": "http://www.lancashiretelegraph.co.uk/",
+    "location": "United Kingdom"
+  },
+  {
+    "name": "Lancaster Guardian",
+    "website": "https://www.lancasterguardian.co.uk/",
+    "location": "United Kingdom"
+  },
+  {
+    "name": "Lancaster Post",
+    "website": "https://www.lep.co.uk/",
+    "location": "United Kingdom"
+  },
+  {
+    "name": "Larne Times",
+    "website": "http://www.larnetimes.co.uk",
+    "location": "United Kingdom"
+  },
+  {
+    "name": "Lesbian and Gay News",
+    "website": "https://lesbianandgaynews.com",
+    "location": "United Kingdom"
+  },
+  {
+    "name": "Llais Ogwan",
+    "website": "http://www.llaisogwan.com/",
+    "location": "United Kingdom"
+  },
+  {
+    "name": "Llanelli Star",
+    "website": "http://www.llanellistar.co.uk/",
+    "location": "United Kingdom"
+  },
+  {
+    "name": "Lurgan Mail",
+    "website": "http://www.lurganmail.co.uk/",
+    "location": "United Kingdom"
+  },
+  {
+    "name": "MK News",
+    "website": "http://www.onemk.co.uk",
+    "location": "United Kingdom"
+  },
+  {
+    "name": "Macclesfield Express",
+    "website": "http://www.macclesfield-express.co.uk/",
+    "location": "United Kingdom"
+  },
+  {
+    "name": "Maidenhead Advertiser",
+    "website": "http://maidenhead-advertiser.co.uk",
+    "location": "United Kingdom"
+  },
+  {
+    "name": "MailOnline",
+    "website": "http://www.dailymail.co.uk",
+    "location": "United Kingdom"
+  },
+  {
+    "name": "Manchester Evening News",
+    "website": "https://www.manchestereveningnews.co.uk/",
+    "location": "Chadderton"
+  },
+  {
+    "name": "Medical Student Newspaper",
+    "website": "http://www.themedicalstudent.co.uk",
+    "location": "United Kingdom"
+  },
+  {
+    "name": "Mendip Times",
+    "website": "http://www.mendiptimes.co.uk/",
+    "location": "Blagdon"
+  },
+  {
+    "name": "Meteored United Kingdom",
+    "website": "https://www.yourweather.co.uk/",
+    "location": "United Kingdom"
+  },
+  {
+    "name": "Metro",
+    "website": "https://metro.co.uk/",
+    "location": "United Kingdom"
+  },
+  {
+    "name": "Midsomer Norton, Radstock & District Journal",
+    "website": "http://www.tindlenews.co.uk",
+    "location": "United Kingdom"
+  },
+  {
+    "name": "Morning Star",
+    "website": "https://morningstaronline.co.uk",
+    "location": "London"
+  },
+  {
+    "name": "NME",
+    "website": "https://www.nme.com",
+    "location": "London"
+  },
+  {
+    "name": "Nation.Cymru",
+    "website": "https://nation.cymru/",
+    "location": "United Kingdom"
+  },
+  {
+    "name": "New Statesman",
+    "website": "http://www.exacteditions.com/browseEditions.do?titleId=935",
+    "location": "United Kingdom"
+  },
+  {
+    "name": "New Statesman",
+    "website": "http://www.newstatesman.com/",
+    "location": "United Kingdom"
+  },
+  {
+    "name": "New Statesman",
+    "website": "https://www.newstatesman.com/",
+    "location": "United Kingdom"
+  },
+  {
+    "name": "Newbury Weekly News",
+    "website": "http://www.newburytoday.co.uk/",
+    "location": "United Kingdom"
+  },
+  {
+    "name": "Newham Recorder",
+    "website": "http://www.newhamrecorder.co.uk",
+    "location": "United Kingdom"
+  },
+  {
+    "name": "News of the World",
+    "website": "http://www.newsoftheworld.co.uk/",
+    "location": "Wapping"
+  },
+  {
+    "name": "Newtownards Chronicle",
+    "website": "http://www.britishnewspaperarchive.co.uk/search/results?TitleId=BL/0002818",
+    "location": "Newtownards"
+  },
+  {
+    "name": "Newtownards Chronicle",
+    "website": "https://newtownardschronicle.co.uk",
+    "location": "Newtownards"
+  },
+  {
+    "name": "North Devon Journal",
+    "website": "http://www.northdevonjournal.co.uk/",
+    "location": "United Kingdom"
+  },
+  {
+    "name": "Northampton Chronicle & Echo",
+    "website": "http://www.northamptonchron.co.uk/",
+    "location": "United Kingdom"
+  },
+  {
+    "name": "Northampton Mercury",
+    "website": "https://northamptonmercury.com/",
+    "location": "United Kingdom"
+  },
+  {
+    "name": "Northamptonshire Evening Telegraph",
+    "website": "http://www.northantset.co.uk",
+    "location": "Kettering"
+  },
+  {
+    "name": "Northants Herald & Post",
+    "website": "http://www.northampton-news-hp.co.uk/Home/",
+    "location": "United Kingdom"
+  },
+  {
+    "name": "Norwich Evening News",
+    "website": "http://www.eveningnews24.co.uk",
+    "location": "Norwich"
+  },
+  {
+    "name": "Novini London",
+    "website": "https://www.novini.london/",
+    "location": "London"
+  },
+  {
+    "name": "Nub News",
+    "website": "https://nub.news/",
+    "location": "Crewe"
+  },
+  {
+    "name": "Palatinate",
+    "website": "http://www.palatinate.org.uk/",
+    "location": "United Kingdom"
+  },
+  {
+    "name": "Perthshire Advertiser",
+    "website": "http://www.perthshireadvertiser.co.uk",
+    "location": "Perth"
+  },
+  {
+    "name": "Peterborough Evening Telegraph",
+    "website": "http://www.peterboroughtoday.co.uk/",
+    "location": "United Kingdom"
+  },
+  {
+    "name": "Pink Paper",
+    "website": "http://www.pinkpaper.com/pinkpaper/",
+    "location": "United Kingdom"
+  },
+  {
+    "name": "PinkNews",
+    "website": "https://www.thepinknews.com/",
+    "location": "United Kingdom"
+  },
+  {
+    "name": "Plant Based News",
+    "website": "https://plantbasednews.org/",
+    "location": "United Kingdom"
+  },
+  {
+    "name": "Politics.co.uk",
+    "website": "http://politics.co.uk/",
+    "location": "United Kingdom"
+  },
+  {
+    "name": "Polski Obserwator UK",
+    "website": "https://polskiobserwator.uk",
+    "location": "United Kingdom"
+  },
+  {
+    "name": "Portishead Times",
+    "website": "https://www.thewestonmercury.co.uk/",
+    "location": "United Kingdom"
+  },
+  {
+    "name": "Redbrick",
+    "website": "http://www.redbrick.me",
+    "location": "United Kingdom"
+  },
+  {
+    "name": "Richmond and Twickenham Times",
+    "website": "http://www.richmondandtwickenhamtimes.co.uk",
+    "location": "Twickenham"
+  },
+  {
+    "name": "Romford Recorder",
+    "website": "https://www.romfordrecorder.co.uk/",
+    "location": "United Kingdom"
+  },
+  {
+    "name": "Scotcampus",
+    "website": "http://www.scotcampus.com/",
+    "location": "United Kingdom"
+  },
+  {
+    "name": "Sentiment",
+    "website": "http://www.sentimentmetrics.com",
+    "location": "Farnborough"
+  },
+  {
+    "name": "Sheerness Times Guardian",
+    "website": "http://www.kentonline.co.uk/times_guardian/news.aspx",
+    "location": "Sheerness"
+  },
+  {
+    "name": "Shrewsbury Chronicle",
+    "website": "http://shrewsburychronicle.com/",
+    "location": "United Kingdom"
+  },
+  {
+    "name": "Shropshire Star",
+    "website": "https://www.shropshirestar.com/",
+    "location": "Wolverhampton"
+  },
+  {
+    "name": "Southern Daily Echo",
+    "website": "http://dailyecho.co.uk",
+    "location": "United Kingdom"
+  },
+  {
+    "name": "Southwark News",
+    "website": "https://www.southwarknews.co.uk/",
+    "location": "United Kingdom"
+  },
+  {
+    "name": "Spark",
+    "website": "http://www.sparknewspaper.co.uk",
+    "location": "United Kingdom"
+  },
+  {
+    "name": "St Ives Times & Echo",
+    "website": "http://www.stivesnews.co.uk/site/",
+    "location": "United Kingdom"
+  },
+  {
+    "name": "Stockport Express",
+    "website": "http://www.stockportexpress.co.uk",
+    "location": "United Kingdom"
+  },
+  {
+    "name": "Stornoway Gazette",
+    "website": "https://www.stornowaygazette.co.uk/",
+    "location": "Stornoway"
+  },
+  {
+    "name": "Strathclyde Telegraph",
+    "website": "http://www.strathclydetelegraph.com/",
+    "location": "United Kingdom"
+  },
+  {
+    "name": "Strathclyde Telegraph",
+    "website": "https://strathclydetelegraph.com/",
+    "location": "United Kingdom"
+  },
+  {
+    "name": "Sunday Express",
+    "website": "http://www.sundayexpress.co.uk/",
+    "location": "United Kingdom"
+  },
+  {
+    "name": "Sunday Herald",
+    "website": "http://www.sundayherald.com/",
+    "location": "Glasgow"
+  },
+  {
+    "name": "Sunderland Echo",
+    "website": "https://www.sunderlandecho.com",
+    "location": "United Kingdom"
+  },
+  {
+    "name": "Surrey Comet",
+    "website": "http://www.surreycomet.co.uk",
+    "location": "United Kingdom"
+  },
+  {
+    "name": "Tameside Advertiser",
+    "website": "http://www.tamesideadvertiser.co.uk",
+    "location": "Manchester"
+  },
+  {
+    "name": "Tameside Reporter",
+    "website": "http://www.tamesidereporter.co.uk",
+    "location": "Ashton-under-Lyne"
+  },
+  {
+    "name": "Tameside Reporter",
+    "website": "https://insidetameside.com",
+    "location": "Ashton-under-Lyne"
+  },
+  {
+    "name": "Tamworth Herald",
+    "website": "http://www.tamworthherald.co.uk",
+    "location": "Tamworth"
+  },
+  {
+    "name": "Teesdale Mercury",
+    "website": "https://www.teesdalemercury.co.uk/",
+    "location": "United Kingdom"
+  },
+  {
+    "name": "Teesdale Mercury",
+    "website": "http://www.britishnewspaperarchive.co.uk/search/results?TitleId=BL/0001059",
+    "location": "United Kingdom"
+  },
+  {
+    "name": "Telegraph & Argus",
+    "website": "http://www.thetelegraphandargus.co.uk/",
+    "location": "Q22905"
+  },
+  {
+    "name": "The Argus",
+    "website": "https://www.theargus.co.uk/",
+    "location": "United Kingdom"
+  },
+  {
+    "name": "The Arran Banner",
+    "website": "https://www.arranbanner.co.uk/",
+    "location": "Brodick"
+  },
+  {
+    "name": "The Badger",
+    "website": "http://thebadgeronline.com/",
+    "location": "United Kingdom"
+  },
+  {
+    "name": "The Bell",
+    "website": "https://www.glasgowbell.co.uk/",
+    "location": "United Kingdom"
+  },
+  {
+    "name": "The Big Issue",
+    "website": "http://www.bigissue.com/",
+    "location": "United Kingdom"
+  },
+  {
+    "name": "The Boar",
+    "website": "https://theboar.org",
+    "location": "United Kingdom"
+  },
+  {
+    "name": "The Cambridge Student",
+    "website": "http://www.tcs.cam.ac.uk/",
+    "location": "United Kingdom"
+  },
+  {
+    "name": "The Campaign",
+    "website": "http://www.campaignlive.com/",
+    "location": "Teddington"
+  },
+  {
+    "name": "The Cornishman",
+    "website": "https://www.cornwalllive.com",
+    "location": "Penzance"
+  },
+  {
+    "name": "The Currency Analytics",
+    "website": "https://thecurrencyanalytics.com",
+    "location": "United Kingdom"
+  },
+  {
+    "name": "The Daily Telegraph",
+    "website": "https://telegraph.co.uk",
+    "location": "London"
+  },
+  {
+    "name": "The Dispatch",
+    "website": "https://www.birminghamdispatch.co.uk",
+    "location": "United Kingdom"
+  },
+  {
+    "name": "The Echo",
+    "website": "https://www.echo-news.co.uk/",
+    "location": "United Kingdom"
+  },
+  {
+    "name": "The Epinal",
+    "website": "http://www.theepinal.co.uk/",
+    "location": "United Kingdom"
+  },
+  {
+    "name": "The Gateway",
+    "website": "http://thegatewayonline.com",
+    "location": "London"
+  },
+  {
+    "name": "The Glasgow Guardian",
+    "website": "http://glasgowguardian.co.uk",
+    "location": "United Kingdom"
+  },
+  {
+    "name": "The Gown",
+    "website": "http://www.thegown.net",
+    "location": "United Kingdom"
+  },
+  {
+    "name": "The Gryphon",
+    "website": "https://www.thegryphon.co.uk",
+    "location": "Leeds University Union"
+  },
+  {
+    "name": "The Guardian",
+    "website": "https://www.theguardian.com",
+    "location": "London"
+  },
+  {
+    "name": "The Hartlepool Post",
+    "website": "http://www.hartlepoolpost.co.uk",
+    "location": "Hartlepool"
+  },
+  {
+    "name": "The Herald",
+    "website": "https://heraldscotland.com",
+    "location": "Glasgow"
+  },
+  {
+    "name": "The Idler",
+    "website": "http://www.idler.co.uk/",
+    "location": "United Kingdom"
+  },
+  {
+    "name": "The Illustrated London News",
+    "website": "https://iln.co.uk/",
+    "location": "London"
+  },
+  {
+    "name": "The Impartial Reporter",
+    "website": "http://www.impartialreporter.com/",
+    "location": "Enniskillen"
+  },
+  {
+    "name": "The Independent",
+    "website": "https://independent.co.uk",
+    "location": "London"
+  },
+  {
+    "name": "The Independent",
+    "website": "https://www.the-independent.com",
+    "location": "London"
+  },
+  {
+    "name": "The Inquirer",
+    "website": "https://www.inquirer.org.uk/",
+    "location": "United Kingdom"
+  },
+  {
+    "name": "The Inverness Courier",
+    "website": "http://www.inverness-courier.co.uk/",
+    "location": "Inverness"
+  },
+  {
+    "name": "The Irish News",
+    "website": "http://www.irishnews.com/",
+    "location": "United Kingdom"
+  },
+  {
+    "name": "The Irish Post",
+    "website": "http://www.irishpost.co.uk",
+    "location": "United Kingdom"
+  },
+  {
+    "name": "The Jewish Chronicle",
+    "website": "http://www.britishnewspaperarchive.co.uk/search/results?TitleId=BL/0001323",
+    "location": "London"
+  },
+  {
+    "name": "The Jewish Chronicle",
+    "website": "https://www.thejc.com/",
+    "location": "London"
+  },
+  {
+    "name": "The Journal",
+    "website": "http://www.journal-online.co.uk/",
+    "location": "United Kingdom"
+  },
+  {
+    "name": "The Law Society Gazette",
+    "website": "https://www.lawgazette.co.uk/",
+    "location": "United Kingdom"
+  },
+  {
+    "name": "The Light Paper",
+    "website": "https://www.thelightpaper.co.uk/",
+    "location": "United Kingdom"
+  },
+  {
+    "name": "The London Gazette",
+    "website": "https://www.thegazette.co.uk",
+    "location": "Oxford"
+  },
+  {
+    "name": "The Londoner",
+    "website": "https://www.the-londoner.co.uk",
+    "location": "United Kingdom"
+  },
+  {
+    "name": "The Mail on Sunday",
+    "website": "http://www.mailonsunday.co.uk",
+    "location": "United Kingdom"
+  },
+  {
+    "name": "The Mill",
+    "website": "https://manchestermill.co.uk",
+    "location": "Manchester"
+  },
+  {
+    "name": "The National",
+    "website": "http://www.thenational.scot",
+    "location": "Glasgow"
+  },
+  {
+    "name": "The New Arab",
+    "website": "http://www.alaraby.co.uk",
+    "location": "London"
+  },
+  {
+    "name": "The New Arab",
+    "website": "https://www.newarab.com/",
+    "location": "London"
+  },
+  {
+    "name": "The New Day",
+    "website": "http://thenewday.co.uk/",
+    "location": "United Kingdom"
+  },
+  {
+    "name": "The New World",
+    "website": "https://www.theneweuropean.co.uk/",
+    "location": "United Kingdom"
+  },
+  {
+    "name": "The New World",
+    "website": "http://www.theneweuropean.co.uk",
+    "location": "United Kingdom"
+  },
+  {
+    "name": "The North West Enquirer",
+    "website": "http://www.nw-enquirer.co.uk/",
+    "location": "United Kingdom"
+  },
+  {
+    "name": "The Northern Echo",
+    "website": "http://www.thenorthernecho.co.uk",
+    "location": "United Kingdom"
+  },
+  {
+    "name": "The Oxford Student",
+    "website": "http://www.oxfordstudent.com/",
+    "location": "United Kingdom"
+  },
+  {
+    "name": "The Oxymoron",
+    "website": "http://www.theoxymoron.co.uk/",
+    "location": "United Kingdom"
+  },
+  {
+    "name": "The Post",
+    "website": "https://www.livpost.co.uk/",
+    "location": "United Kingdom"
+  },
+  {
+    "name": "The Press",
+    "website": "http://www.yorkpress.co.uk/",
+    "location": "United Kingdom"
+  },
+  {
+    "name": "The Public Domain Review",
+    "website": "https://publicdomainreview.org/",
+    "location": "United Kingdom"
+  },
+  {
+    "name": "The Retail Bulletin",
+    "website": "https://www.theretailbulletin.com/",
+    "location": "Bagshot"
+  },
+  {
+    "name": "The Saint",
+    "website": "http://www.thesaint-online.com",
+    "location": "United Kingdom"
+  },
+  {
+    "name": "The Scarborough News",
+    "website": "https://www.thescarboroughnews.co.uk/",
+    "location": "Scarborough"
+  },
+  {
+    "name": "The Scotsman",
+    "website": "https://www.scotsman.com/",
+    "location": "Edinburgh"
+  },
+  {
+    "name": "The Stage",
+    "website": "https://www.thestage.co.uk",
+    "location": "London"
+  },
+  {
+    "name": "The Student",
+    "website": "https://thestudentnews.co.uk/",
+    "location": "The Pleasance"
+  },
+  {
+    "name": "The Sun",
+    "website": "https://thesun.co.uk",
+    "location": "London"
+  },
+  {
+    "name": "The Tab",
+    "website": "http://thetab.com/",
+    "location": "London"
+  },
+  {
+    "name": "The Tart",
+    "website": "http://www.thetartpaper.com",
+    "location": "United Kingdom"
+  },
+  {
+    "name": "The Times",
+    "website": "https://www.thetimes.com/",
+    "location": "London"
+  },
+  {
+    "name": "The Tribune",
+    "website": "https://www.sheffieldtribune.co.uk/",
+    "location": "United Kingdom"
+  },
+  {
+    "name": "The West Briton",
+    "website": "http://www.cornwalllive.com/",
+    "location": "Truro"
+  },
+  {
+    "name": "The Westmorland Gazette",
+    "website": "https://www.thewestmorlandgazette.co.uk/",
+    "location": "Kendal"
+  },
+  {
+    "name": "The Yorkshire Post",
+    "website": "http://www.britishnewspaperarchive.co.uk/search/results?TitleId=BL/0000687",
+    "location": "Leeds"
+  },
+  {
+    "name": "The Yorkshire Post",
+    "website": "https://www.yorkshirepost.co.uk/",
+    "location": "Leeds"
+  },
+  {
+    "name": "The i Paper",
+    "website": "https://inews.co.uk/",
+    "location": "London"
+  },
+  {
+    "name": "TheGuardian.com",
+    "website": "https://www.theguardian.com/international",
+    "location": "United Kingdom"
+  },
+  {
+    "name": "TheGuardian.com",
+    "website": "https://www.theguardian.com/au",
+    "location": "United Kingdom"
+  },
+  {
+    "name": "TheGuardian.com",
+    "website": "https://www.theguardian.com/uk",
+    "location": "United Kingdom"
+  },
+  {
+    "name": "TheGuardian.com",
+    "website": "https://www.theguardian.com/us",
+    "location": "United Kingdom"
+  },
+  {
+    "name": "This is Wiltshire",
+    "website": "https://www.thisiswiltshire.co.uk/",
+    "location": "United Kingdom"
+  },
+  {
+    "name": "Times Educational Supplement",
+    "website": "https://www.tes.com",
+    "location": "United Kingdom"
+  },
+  {
+    "name": "Times Educational Supplement",
+    "website": "https://shop.exacteditions.com/",
+    "location": "United Kingdom"
+  },
+  {
+    "name": "Tivyside Advertiser",
+    "website": "http://www.tivysideadvertiser.co.uk/",
+    "location": "United Kingdom"
+  },
+  {
+    "name": "Travel Trade Gazette",
+    "website": "http://ttgdigital.com",
+    "location": "London"
+  },
+  {
+    "name": "Tribune",
+    "website": "http://www.tribunemagazine.org",
+    "location": "United Kingdom"
+  },
+  {
+    "name": "Varsity",
+    "website": "https://www.varsity.co.uk/",
+    "location": "United Kingdom"
+  },
+  {
+    "name": "Wakefield Express",
+    "website": "http://wakefieldexpress.co.uk",
+    "location": "United Kingdom"
+  },
+  {
+    "name": "Wakefield Express",
+    "website": "http://www.wakefieldexpress.co.uk",
+    "location": "United Kingdom"
+  },
+  {
+    "name": "Waltham Forest Guardian",
+    "website": "http://www.guardian-series.co.uk",
+    "location": "United Kingdom"
+  },
+  {
+    "name": "Warminster Journal",
+    "website": "https://www.warminsterjournal.co.uk/",
+    "location": "Warminster"
+  },
+  {
+    "name": "Warrington Guardian",
+    "website": "http://warringtonguardian.co.uk",
+    "location": "United Kingdom"
+  },
+  {
+    "name": "Western Daily Press",
+    "website": "http://www.westerndailypress.co.uk/",
+    "location": "Bristol"
+  },
+  {
+    "name": "Western Telegraph",
+    "website": "https://www.westerntelegraph.co.uk/",
+    "location": "United Kingdom"
+  },
+  {
+    "name": "WikiTribune",
+    "website": "https://www.wikitribune.com/",
+    "location": "London"
+  },
+  {
+    "name": "Wiltshire Times",
+    "website": "https://www.wiltshiretimes.co.uk/",
+    "location": "Trowbridge"
+  },
+  {
+    "name": "Worcester News",
+    "website": "http://worcesternews.co.uk",
+    "location": "United Kingdom"
+  },
+  {
+    "name": "Worcester News",
+    "website": "http://www.worcesternews.co.uk",
+    "location": "United Kingdom"
+  },
+  {
+    "name": "YFarmX",
+    "website": "https://yfarmx.com",
+    "location": "London"
+  },
+  {
+    "name": "foot.mundo",
+    "website": "https://footmundo.co.uk",
+    "location": "United Kingdom"
+  },
+  {
+    "name": "the5krunner",
+    "website": "https://the5krunner.com",
+    "location": "United Kingdom"
+  }
+]

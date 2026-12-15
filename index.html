@@ -112,7 +112,7 @@
             border-color: #b22222;
         }
 
-        /* UK Leading Stories Embed Styles */
+        /* UK Leading Stories & Region Cards */
         .olit-leads-embed {
             max-width: 1350px;
             margin: 0 auto 45px auto;
@@ -139,7 +139,8 @@
             font-size: 0.8rem;
             color: var(--text-muted);
         }
-        .olit-leads-grid {
+        .olit-leads-grid,
+        .stories-grid {
             display: grid;
             grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
             gap: 25px;
@@ -210,7 +211,6 @@
             font-family: monospace;
         }
 
-        /* Photo Showcase & Region Sections */
         .photo-showcase-container {
             max-width: 1350px;
             margin: 0 auto 45px auto;
@@ -248,10 +248,11 @@
             padding-bottom: 6px;
             margin-bottom: 20px;
         }
-        .stories-grid {
-            display: grid;
-            grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
-            gap: 25px;
+        .empty-region-msg {
+            padding: 10px;
+            color: var(--text-muted);
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+            font-size: 0.9rem;
         }
     </style>
 </head>
@@ -264,20 +265,20 @@
     </div>
 
     <div class="sticky-nav">
-        <a href="index.html">Olit UK</a> •
-        <a href="world.html">Olit Globe</a> •
-        <a href="videos.html">Olit Video</a> •
+        <a href="index.html">Olit UK</a> &bull;
+        <a href="world.html">Olit Globe</a> &bull;
+        <a href="videos.html">Olit Video</a> &bull;
         <a href="discussion.html">Olit Discussion</a>
     </div>
 
     <div class="sticky-nav">
-        <a href="#uk-leads">Leading Stories</a> •
-        <a href="#london-se">London & SE</a> •
-        <a href="#scotland">Scotland</a> •
-        <a href="#wales">Wales</a> •
-        <a href="#northern-ireland">Northern Ireland</a> •
-        <a href="#midlands">Midlands</a> •
-        <a href="#north-england">North England</a> •
+        <a href="#uk-leads">Leading Stories</a> &bull;
+        <a href="#london-se">London &amp; SE</a> &bull;
+        <a href="#scotland">Scotland</a> &bull;
+        <a href="#wales">Wales</a> &bull;
+        <a href="#northern-ireland">Northern Ireland</a> &bull;
+        <a href="#midlands">Midlands</a> &bull;
+        <a href="#north-england">North England</a> &bull;
         <a href="#uk-politics">Politics</a>
     </div>
 
@@ -302,7 +303,7 @@
             <span class="olit-leads-meta" id="olit-leads-timestamp">Loading...</span>
         </div>
         <div class="olit-leads-grid" id="olit-leads-grid">
-            <p style="padding: 10px;">Loading regional lead stories...</p>
+            <p class="empty-region-msg">Loading regional lead stories...</p>
         </div>
     </section>
 
@@ -317,7 +318,7 @@
     </div>
 
     <div class="region-section" id="london-se">
-        <div class="region-header">London & South East</div>
+        <div class="region-header">London &amp; South East</div>
         <div class="stories-grid" id="london-se-grid"></div>
     </div>
 
@@ -333,7 +334,7 @@
 
     <div class="photo-showcase-container">
         <div class="photo-showcase-header">
-            <span>Photo: North Sea Energy & Infrastructure</span>
+            <span>Photo: North Sea Energy &amp; Infrastructure</span>
             <span style="font-family: monospace; font-weight: normal; color: var(--text-muted);">Archive</span>
         </div>
         <div class="photo-main-frame">
@@ -357,13 +358,23 @@
     </div>
 
     <div class="region-section" id="uk-politics">
-        <div class="region-header">UK Politics & National</div>
+        <div class="region-header">UK Politics &amp; National</div>
         <div class="stories-grid" id="uk-politics-grid"></div>
     </div>
 
     <script>
     (function () {
-        const JSON_PATH = "uk_lead_stories.json";
+        const JSON_SOURCES = ["uk_lead_stories.json", "all_uk_newspapers_live.json"];
+
+        const REGION_GRID_MAP = {
+            "london-se-grid": ["london", "south east", "london & south east"],
+            "scotland-grid": ["scotland"],
+            "wales-grid": ["wales"],
+            "northern-ireland-grid": ["northern ireland"],
+            "midlands-grid": ["midlands"],
+            "north-england-grid": ["north of england", "north england", "north west", "north east", "yorkshire"],
+            "uk-politics-grid": ["uk national lead", "uk politics", "national", "united kingdom"]
+        };
 
         function escapeHTML(str) {
             return String(str || "")
@@ -373,64 +384,139 @@
                 .replace(/"/g, "&quot;");
         }
 
+        function normalizeStory(item) {
+            const title = item.title || item.headline || "";
+            const outlet = item.outlet || item.name || "UK Source";
+            const region = item.region || item.location || "UK National Lead";
+            const summary = item.summary || item.status || "";
+            const published = item.published || item.status || "";
+            const link = item.link || item.website || "#";
+            const image = item.image || "";
+            return { title, outlet, region, summary, published, link, image };
+        }
+
+        function renderCard(story) {
+            const region = escapeHTML(story.region);
+            const outlet = escapeHTML(story.outlet);
+            const title = escapeHTML(story.title);
+            const summary = escapeHTML(story.summary);
+            const published = escapeHTML(story.published);
+            const link = escapeHTML(story.link || "#");
+            const imageHtml = story.image
+                ? `<img class="olit-lead-img" src="${escapeHTML(story.image)}" alt="${title}" loading="lazy" onerror="this.style.display='none'">`
+                : "";
+
+            return `
+                <a href="${link}" target="_blank" rel="noopener noreferrer" class="olit-lead-card-link">
+                    <article class="olit-lead-card">
+                        <div>
+                            ${imageHtml}
+                            <div class="olit-lead-body">
+                                <div class="olit-lead-region">${region}</div>
+                                <h3 class="olit-lead-headline">${title}</h3>
+                                <p class="olit-lead-summary">${summary}</p>
+                            </div>
+                        </div>
+                        <div class="olit-lead-footer">
+                            <span class="outlet-tag">${outlet}</span>
+                            <span class="date">${published}</span>
+                        </div>
+                    </article>
+                </a>
+            `;
+        }
+
+        function assignRegionGrid(story) {
+            const hay = `${story.region} ${story.outlet}`.toLowerCase();
+            for (const [gridId, keywords] of Object.entries(REGION_GRID_MAP)) {
+                if (keywords.some(k => hay.includes(k))) {
+                    return gridId;
+                }
+            }
+            return "uk-politics-grid";
+        }
+
+        async function fetchJsonSafely(url) {
+            const response = await fetch(`${url}?v=${Date.now()}`, { cache: "no-store" });
+            const rawText = await response.text();
+            if (!response.ok) {
+                throw new Error(`${url} -> HTTP ${response.status}`);
+            }
+            try {
+                return JSON.parse(rawText);
+            } catch (_) {
+                throw new Error(`${url} returned non-JSON (starts with: ${rawText.slice(0, 60).trim()})`);
+            }
+        }
+
         async function loadOlitLeadStories() {
             const grid = document.getElementById("olit-leads-grid");
             const stamp = document.getElementById("olit-leads-timestamp");
             if (!grid) return;
 
-            try {
-                const response = await fetch(`${JSON_PATH}?v=${Date.now()}`);
-                if (!response.ok) {
-                    throw new Error(`HTTP ${response.status}`);
+            let loadedData = null;
+            let lastErr = null;
+
+            for (const src of JSON_SOURCES) {
+                try {
+                    const candidate = await fetchJsonSafely(src);
+                    const list = Array.isArray(candidate?.stories)
+                        ? candidate.stories
+                        : (Array.isArray(candidate?.papers) ? candidate.papers : []);
+                    if (list.length > 0) {
+                        loadedData = { data: candidate, list, source: src };
+                        break;
+                    }
+                } catch (err) {
+                    lastErr = err;
                 }
-
-                const data = await response.json();
-                const stories = Array.isArray(data.stories) ? data.stories : [];
-
-                if (stamp) {
-                    stamp.textContent = data.updated_at ? `Updated: ${data.updated_at}` : "";
-                }
-
-                if (stories.length === 0) {
-                    grid.innerHTML = `<p style="padding: 10px;">No lead stories found in JSON.</p>`;
-                    return;
-                }
-
-                grid.innerHTML = stories.map(story => {
-                    const region = escapeHTML(story.region);
-                    const outlet = escapeHTML(story.outlet);
-                    const title = escapeHTML(story.title);
-                    const summary = escapeHTML(story.summary);
-                    const published = escapeHTML(story.published);
-                    const link = escapeHTML(story.link || "#");
-                    const imageHtml = story.image
-                        ? `<img class="olit-lead-img" src="${escapeHTML(story.image)}" alt="${title}" loading="lazy">`
-                        : "";
-
-                    return `
-                        <a href="${link}" target="_blank" rel="noopener noreferrer" class="olit-lead-card-link">
-                            <article class="olit-lead-card">
-                                <div>
-                                    ${imageHtml}
-                                    <div class="olit-lead-body">
-                                        <div class="olit-lead-region">${region}</div>
-                                        <h3 class="olit-lead-headline">${title}</h3>
-                                        <p class="olit-lead-summary">${summary}</p>
-                                    </div>
-                                </div>
-                                <div class="olit-lead-footer">
-                                    <span class="outlet-tag">${outlet}</span>
-                                    <span class="date">${published}</span>
-                                </div>
-                            </article>
-                        </a>
-                    `;
-                }).join("");
-            } catch (err) {
-                console.error("Failed to load UK lead stories:", err);
-                if (stamp) stamp.textContent = "JSON load error";
-                grid.innerHTML = `<p style="padding: 10px;">Could not load <code>${escapeHTML(JSON_PATH)}</code>. Run via a local web server and check the file path.</p>`;
             }
+
+            if (!loadedData) {
+                console.error("Failed to load UK stories:", lastErr);
+                if (stamp) stamp.textContent = "JSON load error";
+                grid.innerHTML = `<p class="empty-region-msg">Could not load story JSON (<code>uk_lead_stories.json</code>). Ensure the JSON file is present in the same directory as <code>index.html</code>.</p>`;
+                Object.keys(REGION_GRID_MAP).forEach(id => {
+                    const el = document.getElementById(id);
+                    if (el) el.innerHTML = `<p class="empty-region-msg">No stories available for this region.</p>`;
+                });
+                return;
+            }
+
+            const normalized = loadedData.list
+                .map(normalizeStory)
+                .filter(s => s.title);
+
+            if (stamp) {
+                stamp.textContent = loadedData.data.updated_at
+                    ? `Updated: ${loadedData.data.updated_at} (${loadedData.source})`
+                    : `Source: ${loadedData.source}`;
+            }
+
+            if (normalized.length === 0) {
+                grid.innerHTML = `<p class="empty-region-msg">No stories found in ${escapeHTML(loadedData.source)}.</p>`;
+                return;
+            }
+
+            grid.innerHTML = normalized.map(renderCard).join("");
+
+            const buckets = {};
+            Object.keys(REGION_GRID_MAP).forEach(id => {
+                buckets[id] = [];
+            });
+
+            normalized.forEach(story => {
+                const targetGrid = assignRegionGrid(story);
+                buckets[targetGrid].push(story);
+            });
+
+            Object.entries(buckets).forEach(([gridId, stories]) => {
+                const el = document.getElementById(gridId);
+                if (!el) return;
+                el.innerHTML = stories.length
+                    ? stories.map(renderCard).join("")
+                    : `<p class="empty-region-msg">No stories matched for this region in the current feed snapshot.</p>`;
+            });
         }
 
         if (document.readyState === "loading") {

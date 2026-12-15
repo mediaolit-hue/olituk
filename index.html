@@ -364,7 +364,7 @@
 
     <script>
     (function () {
-        const JSON_SOURCES = ["uk_lead_stories.json", "all_uk_newspapers_live.json"];
+        const JSON_PATH = "uk_lead_stories.json";
 
         const REGION_GRID_MAP = {
             "london-se-grid": ["london", "south east", "london & south east"],
@@ -373,7 +373,7 @@
             "northern-ireland-grid": ["northern ireland"],
             "midlands-grid": ["midlands"],
             "north-england-grid": ["north of england", "north england", "north west", "north east", "yorkshire"],
-            "uk-politics-grid": ["uk national lead", "uk politics", "national", "united kingdom"]
+            "uk-politics-grid": ["uk politics", "westminster", "national"]
         };
 
         function escapeHTML(str) {
@@ -385,14 +385,16 @@
         }
 
         function normalizeStory(item) {
-            const title = item.title || item.headline || "";
-            const outlet = item.outlet || item.name || "UK Source";
-            const region = item.region || item.location || "UK National Lead";
-            const summary = item.summary || item.status || "";
-            const published = item.published || item.status || "";
-            const link = item.link || item.website || "#";
-            const image = item.image || "";
-            return { title, outlet, region, summary, published, link, image };
+            return {
+                title: item.title || item.headline || "",
+                outlet: item.outlet || item.name || "UK Source",
+                region: item.region || item.location || "UK National Lead",
+                section: item.section || "",
+                summary: item.summary || item.status || "",
+                published: item.published || item.status || "",
+                link: item.link || item.website || "#",
+                image: item.image || ""
+            };
         }
 
         function renderCard(story) {
@@ -427,26 +429,36 @@
         }
 
         function assignRegionGrid(story) {
+            if (story.section && document.getElementById(`${story.section}-grid`)) {
+                return `${story.section}-grid`;
+            }
             const hay = `${story.region} ${story.outlet}`.toLowerCase();
             for (const [gridId, keywords] of Object.entries(REGION_GRID_MAP)) {
                 if (keywords.some(k => hay.includes(k))) {
                     return gridId;
                 }
             }
-            return "uk-politics-grid";
+            return null;
         }
 
-        async function fetchJsonSafely(url) {
-            const response = await fetch(`${url}?v=${Date.now()}`, { cache: "no-store" });
-            const rawText = await response.text();
-            if (!response.ok) {
-                throw new Error(`${url} -> HTTP ${response.status}`);
+        function interleaveByOutlet(stories) {
+            const byOutlet = new Map();
+            stories.forEach(s => {
+                if (!byOutlet.has(s.outlet)) byOutlet.set(s.outlet, []);
+                byOutlet.get(s.outlet).push(s);
+            });
+            const mixed = [];
+            let added = true;
+            while (added) {
+                added = false;
+                byOutlet.forEach(list => {
+                    if (list.length > 0) {
+                        mixed.push(list.shift());
+                        added = true;
+                    }
+                });
             }
-            try {
-                return JSON.parse(rawText);
-            } catch (_) {
-                throw new Error(`${url} returned non-JSON (starts with: ${rawText.slice(0, 60).trim()})`);
-            }
+            return mixed;
         }
 
         async function loadOlitLeadStories() {
@@ -454,69 +466,54 @@
             const stamp = document.getElementById("olit-leads-timestamp");
             if (!grid) return;
 
-            let loadedData = null;
-            let lastErr = null;
+            try {
+                const response = await fetch(`${JSON_PATH}?v=${Date.now()}`, { cache: "no-store" });
+                const rawText = await response.text();
+                if (!response.ok) throw new Error(`HTTP ${response.status}`);
+                const data = JSON.parse(rawText);
 
-            for (const src of JSON_SOURCES) {
-                try {
-                    const candidate = await fetchJsonSafely(src);
-                    const list = Array.isArray(candidate?.stories)
-                        ? candidate.stories
-                        : (Array.isArray(candidate?.papers) ? candidate.papers : []);
-                    if (list.length > 0) {
-                        loadedData = { data: candidate, list, source: src };
-                        break;
-                    }
-                } catch (err) {
-                    lastErr = err;
+                const allStories = (Array.isArray(data.stories) ? data.stories : [])
+                    .map(normalizeStory)
+                    .filter(s => s.title);
+
+                const leadList = (Array.isArray(data.lead_stories) && data.lead_stories.length > 0
+                    ? data.lead_stories.map(normalizeStory).filter(s => s.title)
+                    : allStories
+                ).slice(0, 8);
+
+                if (stamp) {
+                    stamp.textContent = data.updated_at ? `Updated: ${data.updated_at}` : "";
                 }
-            }
 
-            if (!loadedData) {
-                console.error("Failed to load UK stories:", lastErr);
-                if (stamp) stamp.textContent = "JSON load error";
-                grid.innerHTML = `<p class="empty-region-msg">Could not load story JSON (<code>uk_lead_stories.json</code>). Ensure the JSON file is present in the same directory as <code>index.html</code>.</p>`;
+                grid.innerHTML = leadList.length
+                    ? leadList.map(renderCard).join("")
+                    : `<p class="empty-region-msg">No lead stories found in JSON.</p>`;
+
+                const buckets = {};
                 Object.keys(REGION_GRID_MAP).forEach(id => {
-                    const el = document.getElementById(id);
-                    if (el) el.innerHTML = `<p class="empty-region-msg">No stories available for this region.</p>`;
+                    buckets[id] = [];
                 });
-                return;
+
+                allStories.forEach(story => {
+                    const targetGrid = assignRegionGrid(story);
+                    if (targetGrid && buckets[targetGrid]) {
+                        buckets[targetGrid].push(story);
+                    }
+                });
+
+                Object.entries(buckets).forEach(([gridId, stories]) => {
+                    const el = document.getElementById(gridId);
+                    if (!el) return;
+                    const varied = interleaveByOutlet(stories);
+                    el.innerHTML = varied.length
+                        ? varied.map(renderCard).join("")
+                        : `<p class="empty-region-msg">No stories available for this region yet.</p>`;
+                });
+            } catch (err) {
+                console.error("Failed to load UK stories:", err);
+                if (stamp) stamp.textContent = "JSON load error";
+                grid.innerHTML = `<p class="empty-region-msg">Could not load <code>${escapeHTML(JSON_PATH)}</code>.</p>`;
             }
-
-            const normalized = loadedData.list
-                .map(normalizeStory)
-                .filter(s => s.title);
-
-            if (stamp) {
-                stamp.textContent = loadedData.data.updated_at
-                    ? `Updated: ${loadedData.data.updated_at} (${loadedData.source})`
-                    : `Source: ${loadedData.source}`;
-            }
-
-            if (normalized.length === 0) {
-                grid.innerHTML = `<p class="empty-region-msg">No stories found in ${escapeHTML(loadedData.source)}.</p>`;
-                return;
-            }
-
-            grid.innerHTML = normalized.map(renderCard).join("");
-
-            const buckets = {};
-            Object.keys(REGION_GRID_MAP).forEach(id => {
-                buckets[id] = [];
-            });
-
-            normalized.forEach(story => {
-                const targetGrid = assignRegionGrid(story);
-                buckets[targetGrid].push(story);
-            });
-
-            Object.entries(buckets).forEach(([gridId, stories]) => {
-                const el = document.getElementById(gridId);
-                if (!el) return;
-                el.innerHTML = stories.length
-                    ? stories.map(renderCard).join("")
-                    : `<p class="empty-region-msg">No stories matched for this region in the current feed snapshot.</p>`;
-            });
         }
 
         if (document.readyState === "loading") {

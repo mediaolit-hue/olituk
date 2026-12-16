@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>CRIMEINDEX // THE OLIT JUSTICE, RESEARCH &amp; TESTIMONY</title>
+    <title>CRIMEINDEX // RAPE, SEXUAL OFFENCES &amp; HOMICIDE</title>
     <style>
         :root {
             --bg-void: #0b0c0e;
@@ -403,7 +403,7 @@
 <body>
     <header class="masthead">
         <div>
-            <div class="kicker">CrimeIndex &bull; Homicide &bull; Sexual Offences &bull; Research &amp; Courts</div>
+            <div class="kicker">CrimeIndex &bull; Murder &bull; Rape &amp; Sexual Offences &bull; Justice</div>
             <h1 class="title">The Olit // CrimeIndex</h1>
         </div>
         <button type="button" class="briefing-btn" id="toggle-briefing" aria-expanded="false" aria-controls="briefing-panel">
@@ -413,7 +413,7 @@
 
     <section class="briefing-panel" id="briefing-panel" aria-label="A.I Justice Briefing">
         <div class="briefing-top">
-            <h2 class="briefing-heading">A.I Justice, Research &amp; Court Briefing</h2>
+            <h2 class="briefing-heading">A.I Justice &amp; Court Briefing</h2>
             <div class="briefing-meta-row">
                 <span class="mono-tag" id="briefing-mode">Loading...</span>
                 <button type="button" class="pdf-btn" id="export-pdf">Download Briefing PDF</button>
@@ -425,25 +425,25 @@
     <nav class="control-bar" aria-label="Category Filters">
         <div class="filter-pills">
             <button type="button" class="pill active" data-filter="all">All</button>
-            <button type="button" class="pill" data-filter="homicide">Homicide &amp; Murder</button>
-            <button type="button" class="pill" data-filter="sexual-offences">Sexual Offences</button>
-            <button type="button" class="pill" data-filter="research">Research &amp; Courts</button>
+            <button type="button" class="pill" data-filter="homicide">Murder &amp; Homicide</button>
+            <button type="button" class="pill" data-filter="sexual-offences">Rape &amp; Sexual Offences</button>
+            <button type="button" class="pill" data-filter="research">Justice &amp; Courts</button>
             <button type="button" class="pill" data-filter="interviews">Survivor &amp; Witness Interviews</button>
         </div>
-        <input type="search" class="search-input" id="search-input" placeholder="Filter by court, study, interview, or keyword...">
+        <input type="search" class="search-input" id="search-input" placeholder="Filter by court, offence, or keyword...">
     </nav>
 
     <section class="stats-strip" aria-label="Index Metrics">
         <div class="stat-box">
-            <div class="stat-label">Homicide &amp; Murder</div>
+            <div class="stat-label">Murder &amp; Homicide</div>
             <div class="stat-value" id="stat-homicide">0</div>
         </div>
         <div class="stat-box">
-            <div class="stat-label">Sexual Offences</div>
+            <div class="stat-label">Rape &amp; Sexual Offences</div>
             <div class="stat-value" id="stat-sex">0</div>
         </div>
         <div class="stat-box">
-            <div class="stat-label">Research &amp; Courts</div>
+            <div class="stat-label">Justice &amp; Courts</div>
             <div class="stat-value" id="stat-research">0</div>
         </div>
         <div class="stat-box">
@@ -458,7 +458,7 @@
 
     <section class="section-block" id="wire-section">
         <div class="section-header">
-            <h2 class="section-title">Homicide &amp; Sexual Offences Wire</h2>
+            <h2 class="section-title">Murder, Rape &amp; Sexual Offences Wire</h2>
             <span class="mono-tag" id="wire-count">0 reports</span>
         </div>
         <div class="stories-grid" id="wire-grid"></div>
@@ -466,7 +466,7 @@
 
     <section class="section-block" id="research-section">
         <div class="section-header">
-            <h2 class="section-title">Research, Policy &amp; Courts</h2>
+            <h2 class="section-title">Related Government, Court &amp; Justice Releases</h2>
             <span class="mono-tag" id="research-count">0 items</span>
         </div>
         <div class="stories-grid" id="research-grid"></div>
@@ -481,7 +481,7 @@
     </section>
 
     <footer class="legal-footer">
-        <strong>Editorial, Research &amp; Statutory Notice:</strong> Links point to primary UK publishers, official justice/policy feeds, and consented interview records. Under the Sexual Offences (Amendment) Act 1992, complainants of sexual offences have lifelong statutory anonymity; publish only verified, anonymized, or explicitly consented accounts that protect participant identity and comply with the Contempt of Court Act 1981.
+        <strong>Editorial &amp; Statutory Notice:</strong> Links point to primary UK publishers, official justice/government feeds, and consented interview records. Under the Sexual Offences (Amendment) Act 1992, complainants of sexual offences have lifelong statutory anonymity; publish only verified, anonymized, or explicitly consented accounts that protect participant identity and comply with the Contempt of Court Act 1981.
     </footer>
 
     <script>
@@ -501,12 +501,12 @@
 
         function badgeMarkup(cat) {
             if (cat === "homicide") {
-                return '<span class="cat-badge cat-homicide">Homicide / Murder</span>';
+                return '<span class="cat-badge cat-homicide">Murder / Homicide</span>';
             }
             if (cat === "sexual-offences") {
-                return '<span class="cat-badge cat-sexual-offences">Sexual Offences</span>';
+                return '<span class="cat-badge cat-sexual-offences">Rape / Sexual Offences</span>';
             }
-            return '<span class="cat-badge cat-research">Research &amp; Courts</span>';
+            return '<span class="cat-badge cat-research">Justice &amp; Courts</span>';
         }
 
         function matchesSearch(fields) {

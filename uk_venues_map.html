@@ -24,7 +24,7 @@
     <div id="regionPills" style="display:flex;gap:4px;overflow-x:auto;padding-bottom:2px;white-space:nowrap;"></div>
   </div>
 
-  <div id="cardsPanel" style="position:fixed;z-index:1000;background:rgba(13,16,22,0.92);border:1px solid #2b3242;border-radius:3px;padding:7px;overflow-y:auto;box-sizing:border-box;"></div>
+  <div id="profileBox" style="display:none;position:fixed;z-index:1001;background:rgba(13,16,22,0.95);border:1px solid #d9826b;border-radius:3px;padding:8px 10px;box-sizing:border-box;box-shadow:0 10px 28px rgba(0,0,0,0.6);"></div>
 
   <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
   <script>
@@ -56,7 +56,7 @@
     const pillsEl = document.getElementById("regionPills");
     const qEl = document.getElementById("q");
     const cityEl = document.getElementById("citySel");
-    const panelEl = document.getElementById("cardsPanel");
+    const profileEl = document.getElementById("profileBox");
     const countEl = document.getElementById("countLabel");
 
     function applyResponsiveLayout() {
@@ -64,21 +64,23 @@
       if (mobile) {
         topHudEl.style.maxWidth = "none";
         topHudEl.style.width = "calc(100vw - 16px)";
-        panelEl.style.top = "auto";
-        panelEl.style.left = "8px";
-        panelEl.style.right = "8px";
-        panelEl.style.bottom = "8px";
-        panelEl.style.width = "calc(100vw - 16px)";
-        panelEl.style.height = "38vh";
+        profileEl.style.top = "auto";
+        profileEl.style.left = "8px";
+        profileEl.style.right = "8px";
+        profileEl.style.bottom = "8px";
+        profileEl.style.width = "calc(100vw - 16px)";
+        profileEl.style.maxHeight = "44vh";
+        profileEl.style.overflowY = "auto";
       } else {
         topHudEl.style.right = "auto";
         topHudEl.style.width = "430px";
-        panelEl.style.top = "8px";
-        panelEl.style.left = "auto";
-        panelEl.style.right = "8px";
-        panelEl.style.bottom = "8px";
-        panelEl.style.width = "350px";
-        panelEl.style.height = "calc(100vh - 16px)";
+        profileEl.style.top = "auto";
+        profileEl.style.left = "auto";
+        profileEl.style.right = "12px";
+        profileEl.style.bottom = "12px";
+        profileEl.style.width = "350px";
+        profileEl.style.maxHeight = "calc(100vh - 24px)";
+        profileEl.style.overflowY = "auto";
       }
     }
     applyResponsiveLayout();
@@ -155,16 +157,65 @@
       });
     }
 
-    function zoomToVenue(v) {
+    function selectVenue(v, shouldZoom) {
       selectedKey = venueKey(v);
-      map.setView([v.lat, v.lng], 15, { animate: true });
+      if (shouldZoom) {
+        map.setView([v.lat, v.lng], 14, { animate: true });
+      }
       render(false);
+    }
+
+    function renderProfileBox(items) {
+      const idx = items.findIndex(v => venueKey(v) === selectedKey);
+      if (idx === -1) {
+        selectedKey = "";
+        profileEl.style.display = "none";
+        profileEl.innerHTML = "";
+        return;
+      }
+
+      const v = items[idx];
+      profileEl.style.display = "block";
+
+      const linkEl = v.website
+        ? `<a href="${esc(v.website)}" target="_blank" rel="noopener noreferrer" style="color:#e88c72;text-decoration:underline;font-size:0.72rem;word-break:break-all;">${esc(v.website)}</a>`
+        : `<span style="font-size:0.7rem;color:#7f889c;">No website</span>`;
+
+      profileEl.innerHTML =
+        `<div style="display:flex;justify-content:space-between;align-items:flex-start;gap:8px;margin-bottom:4px;">` +
+          `<div><span style="font-weight:700;font-size:0.86rem;">${esc(v.name)}</span> <span style="font-size:0.72rem;color:#98a2b5;">(${esc(v.city)})</span></div>` +
+          `<button type="button" id="closeProfileBtn" style="background:#202634;color:#f2efe8;border:1px solid #384156;border-radius:2px;padding:1px 6px;font-size:0.72rem;cursor:pointer;">X</button>` +
+        `</div>` +
+        `<div style="font-size:0.73rem;line-height:1.35;margin:2px 0;color:#dedad2;"><span style="color:#8b95a8;font-weight:600;">Music liked:</span> ${esc(v.genres)}</div>` +
+        `<div style="font-size:0.73rem;line-height:1.35;margin:2px 0;color:#dedad2;"><span style="color:#8b95a8;font-weight:600;">Pay / Deal:</span> ${esc(v.deal_type)}</div>` +
+        `<div style="font-size:0.73rem;line-height:1.35;margin:2px 0;color:#dedad2;"><span style="color:#8b95a8;font-weight:600;">Exchange:</span> ${esc(v.exchange_offer)}</div>` +
+        `<div style="font-size:0.73rem;line-height:1.35;margin:2px 0;color:#dedad2;"><span style="color:#8b95a8;font-weight:600;">Accommodation:</span> ${esc(v.accommodation)}</div>` +
+        `<div style="margin-top:5px;display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;">` +
+          `<div>${linkEl}</div>` +
+          `<div style="display:flex;gap:6px;align-items:center;">` +
+            `<button type="button" id="prevVenueBtn" style="background:#1c2230;color:#cfd5e3;border:1px solid #343d52;border-radius:2px;padding:2px 6px;font-size:0.7rem;cursor:pointer;">Prev</button>` +
+            `<span style="font-size:0.68rem;color:#8b95a8;">${idx + 1}/${items.length}</span>` +
+            `<button type="button" id="nextVenueBtn" style="background:#1c2230;color:#cfd5e3;border:1px solid #343d52;border-radius:2px;padding:2px 6px;font-size:0.7rem;cursor:pointer;">Next</button>` +
+          `</div>` +
+        `</div>`;
+
+      document.getElementById("closeProfileBtn").addEventListener("click", () => {
+        selectedKey = "";
+        render(false);
+      });
+      document.getElementById("prevVenueBtn").addEventListener("click", () => {
+        const prevIdx = (idx - 1 + items.length) % items.length;
+        selectVenue(items[prevIdx], true);
+      });
+      document.getElementById("nextVenueBtn").addEventListener("click", () => {
+        const nextIdx = (idx + 1) % items.length;
+        selectVenue(items[nextIdx], true);
+      });
     }
 
     function render(shouldFitBounds) {
       const items = filtered();
       layerGroup.clearLayers();
-      panelEl.innerHTML = "";
       countEl.textContent = `${items.length}/${VENUES.length}`;
 
       const bounds = [];
@@ -173,46 +224,14 @@
         const isSel = key === selectedKey;
         const marker = L.marker([v.lat, v.lng], { icon: makeDiamondIcon(isSel) });
 
-        const webLine = v.website
-          ? `<br><a href="${esc(v.website)}" target="_blank" rel="noopener noreferrer" style="color:#e88c72;text-decoration:underline;">${esc(v.website)}</a>`
-          : "";
-
-        marker.bindPopup(
-          `<strong style="font-size:0.84rem;">${esc(v.name)}</strong> <span style="font-size:0.75rem;">(${esc(v.city)})</span><br>` +
-          `<span style="font-size:0.74rem;"><b>Music:</b> ${esc(v.genres)}<br>` +
-          `<b>Deal:</b> ${esc(v.deal_type)}<br>` +
-          `<b>Exchange:</b> ${esc(v.exchange_offer)}<br>` +
-          `<b>Stay:</b> ${esc(v.accommodation)}</span>` +
-          webLine
-        );
         marker.on("click", () => {
-          selectedKey = key;
-          render(false);
+          selectVenue(v, false);
         });
         marker.addTo(layerGroup);
         bounds.push([v.lat, v.lng]);
-
-        const card = document.createElement("div");
-        card.setAttribute(
-          "style",
-          `background:#151922;border:1px solid ${isSel ? "#d9826b" : "#283040"};border-radius:2px;padding:7px 9px;margin-bottom:6px;box-sizing:border-box;`
-        );
-
-        const linkEl = v.website
-          ? `<a href="${esc(v.website)}" target="_blank" rel="noopener noreferrer" style="color:#e88c72;text-decoration:underline;font-size:0.72rem;word-break:break-all;">${esc(v.website)}</a>`
-          : `<span style="font-size:0.7rem;color:#7f889c;">No website</span>`;
-
-        card.innerHTML =
-          `<div style="display:flex;justify-content:space-between;align-items:baseline;gap:6px;margin-bottom:3px;"><span style="font-weight:700;font-size:0.82rem;">${esc(v.name)}</span><span style="font-size:0.7rem;color:#98a2b5;">${esc(v.city)}</span></div>` +
-          `<div style="font-size:0.72rem;line-height:1.32;margin:1px 0;color:#dedad2;"><span style="color:#8b95a8;font-weight:600;">Music:</span> ${esc(v.genres)}</div>` +
-          `<div style="font-size:0.72rem;line-height:1.32;margin:1px 0;color:#dedad2;"><span style="color:#8b95a8;font-weight:600;">Deal:</span> ${esc(v.deal_type)}</div>` +
-          `<div style="font-size:0.72rem;line-height:1.32;margin:1px 0;color:#dedad2;"><span style="color:#8b95a8;font-weight:600;">Exchange:</span> ${esc(v.exchange_offer)}</div>` +
-          `<div style="font-size:0.72rem;line-height:1.32;margin:1px 0;color:#dedad2;"><span style="color:#8b95a8;font-weight:600;">Stay:</span> ${esc(v.accommodation)}</div>` +
-          `<div style="margin-top:4px;display:flex;gap:10px;align-items:center;flex-wrap:wrap;">${linkEl}<button type="button" style="background:none;border:none;color:#b899e8;padding:0;text-decoration:underline;font-size:0.72rem;cursor:pointer;">Pin</button></div>`;
-
-        card.querySelector("button").addEventListener("click", () => zoomToVenue(v));
-        panelEl.appendChild(card);
       });
+
+      renderProfileBox(items);
 
       if (shouldFitBounds && bounds.length > 0) {
         map.fitBounds(bounds, { padding: [40, 40], maxZoom: 13 });

@@ -1,44 +1,45 @@
 {
-  "updated_at": "2026-12-16 20:06 UTC",
-  "ai_briefing": {
-    "updated_at": "2026-12-16 20:06 UTC",
-    "source": "Digest Fallback (set GEMINI_API_KEY for AI prose)",
-    "paragraphs": [
-      "UK news digest for 2026-12-16 20:06 UTC covering 60 dispatches across national politics and UK regions (Evening Standard (3), The Guardian London (3), BBC London (3), BBC Scotland (3)).",
-      "Set GEMINI_API_KEY in your PowerShell environment before running script3.py to generate the Gemini AI summary."
-    ],
-    "bullets": [
-      "WalesOnline: Sainsbury's shoppers say new £7 Christmas log is 'delicious' or like 'chewing gum'",
-      "WalesOnline: Rapist Russell Brand 'angry' as family barred from Christmas prison visit",
-      "WalesOnline: Wales breaking news plus weather and traffic updates (Wednesday, December 16)",
-      "Manchester Evening News: M60 and M62 traffic LIVE as crashes cause delays on Greater Manchester motorways",
-      "Belfast Live: Your questions answered as the Government announce changes to the TV License"
-    ]
-  },
+  "updated_at": "2026-12-16 20:23 UTC",
   "lead_stories": [
     {
       "source": "WalesOnline",
-      "title": "Sainsbury's shoppers say new £7 Christmas log is 'delicious' or like 'chewing gum'",
-      "summary": "The supermarket giant has released a new Taste the Difference Christmas item",
+      "title": "Man's sick exploitation of teenage girls caught after sister raised alarm",
+      "summary": "Ryan Lane paid the girls hundreds of pounds in return for sexually explicit images of themselves",
       "date": "2026-12-16",
-      "url": "https://www.walesonline.co.uk/news/uk-news/sainsburys-shoppers-say-new-7-35062435",
-      "image": "https://i2-prod.walesonline.co.uk/incoming/article35066055.ece/ALTERNATES/s98/0_sainsburys11.jpg"
+      "url": "https://www.walesonline.co.uk/news/wales-news/mans-sick-exploitation-teenage-girls-35064912",
+      "image": "https://i2-prod.walesonline.co.uk/incoming/article35065622.ece/ALTERNATES/s98/0_SWEP_JE_RyanLaneSex.jpg"
     },
     {
       "source": "WalesOnline",
-      "title": "Rapist Russell Brand 'angry' as family barred from Christmas prison visit",
-      "summary": "The former TV presenter and actor, 51, is just a few weeks into his ten-and-a-half-year jail sentence after he was found guilty of one count of rape and three counts of sexual...",
+      "title": "National Lottery Lotto and Thunderball results live: Numbers for Wednesday, December 16",
+      "summary": "Get the winning numbers from Wednesday's £6.7m Lotto draw and Thunderball draw",
       "date": "2026-12-16",
-      "url": "https://www.walesonline.co.uk/news/uk-news/rapist-russell-brand-angry-family-35066577",
-      "image": "https://i2-prod.birminghammail.co.uk/incoming/article35066639.ece/ALTERNATES/s98/0_Russell-Brand-court-case.jpg"
+      "url": "https://www.walesonline.co.uk/news/uk-news/lotto-results-thunderball-tonight-numbers-35066326",
+      "image": "https://i2-prod.walesonline.co.uk/incoming/article33380567.ece/ALTERNATES/s98/8_Generic-image-The-National-Lottery.jpg"
+    },
+    {
+      "source": "Evening Standard",
+      "title": "Full scale of house price slump across London revealed - what’s happening in your borough?",
+      "summary": "In Inner London, £46,000 wiped off average property price in a year",
+      "date": "2026-12-16",
+      "url": "https://www.standard.co.uk/homesandproperty/house-prices-fall-london-flat-property-mortgages-b1309266.html",
+      "image": "https://static.standard.co.uk/2026/12/16/19/29/Map-Section-Border-Design-(14).png?width=1200&auto=webp&crop=3%3A2"
+    },
+    {
+      "source": "Manchester Evening News",
+      "title": "National Lottery Lotto results: Winning numbers for tonight's £6.7m draw - Wednesday, December 16",
+      "summary": "Live results checker for tonight's Lotto draw",
+      "date": "2026-12-16",
+      "url": "https://www.manchestereveningnews.co.uk/news/uk-news/national-lottery-lotto-results-winning-35065313",
+      "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article35032264.ece/ALTERNATES/s98/1_National-Lottery-report.jpg"
     },
     {
       "source": "WalesOnline",
-      "title": "Wales breaking news plus weather and traffic updates (Wednesday, December 16)",
-      "summary": "All of the latest news from across Wales and further afield",
+      "title": "Boy died with severe heart damage days after GP told him he had a sprained shoulder",
+      "summary": "Damage to Harrison Angell-Chapman's heart had been developing for a few days which went undetected, the third day of his inquest has heard",
       "date": "2026-12-16",
-      "url": "https://www.walesonline.co.uk/news/wales-news/wales-breaking-news-plus-weather-35061294",
-      "image": "https://i2-prod.walesonline.co.uk/incoming/article27776660.ece/ALTERNATES/s98/1_LIVE-blog.jpg"
+      "url": "https://www.walesonline.co.uk/news/wales-news/boy-died-severe-heart-damage-35066026",
+      "image": "https://i2-prod.walesonline.co.uk/incoming/article32322825.ece/ALTERNATES/s98/2_210825harrisonangellchapman_04.jpg"
     },
     {
       "source": "Manchester Evening News",
@@ -63,34 +64,10 @@
       "date": "2026-12-16",
       "url": "https://www.manchestereveningnews.co.uk/news/uk-news/dementia-taken-much-gran-entire-35063032",
       "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article35063212.ece/ALTERNATES/s98/0_Emily-and-Glenda-3.png"
-    },
-    {
-      "source": "The Guardian Politics",
-      "title": "Burnham to bring in laws to increase lobbying transparency after Mandelson scandal",
-      "summary": "Exclusive: Government promises overhaul of system that currently requires only limited disclosure of activity Andy Burnham’s government is to bring in laws to shine more light...",
-      "date": "2026-12-16",
-      "url": "https://www.theguardian.com/politics/2026/dec/16/andy-burnham-to-bring-in-laws-to-shine-light-on-lobbying-after-mandelson-scandal",
-      "image": "https://i.guim.co.uk/img/media/682d5bca18ad7a7cca23db3cc0f513c8587e1701/0_93_1305_1043/master/1305.jpg?width=140&quality=85&auto=format&fit=max&s=f0bc8836810629e1d218fb30beca1f4c"
-    },
-    {
-      "source": "The Guardian UK",
-      "title": "Burnham to bring in laws for openness about lobbying after Mandelson scandal",
-      "summary": "Exclusive: Government promises overhaul of system that currently requires only limited disclosure of activity Andy Burnham’s government is to bring in laws to shine more light...",
-      "date": "2026-12-16",
-      "url": "https://www.theguardian.com/politics/2026/dec/16/andy-burnham-to-bring-in-laws-to-shine-light-on-lobbying-after-mandelson-scandal",
-      "image": "https://i.guim.co.uk/img/media/682d5bca18ad7a7cca23db3cc0f513c8587e1701/0_93_1305_1043/master/1305.jpg?width=140&quality=85&auto=format&fit=max&s=f0bc8836810629e1d218fb30beca1f4c"
     }
   ],
   "regions": {
     "london-se-grid": [
-      {
-        "source": "Evening Standard",
-        "title": "Tower Hill station evacuated after snack bar catches fire outside entrance",
-        "summary": "Thick smoke drifted towards neighbouring Fenchurch Street station after the blaze broke out around 4pm on Wednesday",
-        "date": "2026-12-16",
-        "url": "https://www.standard.co.uk/news/london/tower-hill-station-evacuated-snack-bar-fire-b1309307.html",
-        "image": "https://static.standard.co.uk/2026/12/16/17/25/tower-hill-fire-8eed5ce2.png?width=1200&auto=webp&crop=3%3A2"
-      },
       {
         "source": "Evening Standard",
         "title": "Full scale of house price slump across London revealed - what’s happening in your borough?",
@@ -98,6 +75,14 @@
         "date": "2026-12-16",
         "url": "https://www.standard.co.uk/homesandproperty/house-prices-fall-london-flat-property-mortgages-b1309266.html",
         "image": "https://static.standard.co.uk/2026/12/16/19/29/Map-Section-Border-Design-(14).png?width=1200&auto=webp&crop=3%3A2"
+      },
+      {
+        "source": "Evening Standard",
+        "title": "Tower Hill station evacuated after snack bar catches fire outside entrance",
+        "summary": "Thick smoke drifted towards neighbouring Fenchurch Street station after the blaze broke out around 4pm on Wednesday",
+        "date": "2026-12-16",
+        "url": "https://www.standard.co.uk/news/london/tower-hill-station-evacuated-snack-bar-fire-b1309307.html",
+        "image": "https://static.standard.co.uk/2026/12/16/17/25/tower-hill-fire-8eed5ce2.png?width=1200&auto=webp&crop=3%3A2"
       },
       {
         "source": "The Guardian London",
@@ -233,27 +218,27 @@
     "wales-grid": [
       {
         "source": "WalesOnline",
-        "title": "Sainsbury's shoppers say new £7 Christmas log is 'delicious' or like 'chewing gum'",
-        "summary": "The supermarket giant has released a new Taste the Difference Christmas item",
+        "title": "Man's sick exploitation of teenage girls caught after sister raised alarm",
+        "summary": "Ryan Lane paid the girls hundreds of pounds in return for sexually explicit images of themselves",
         "date": "2026-12-16",
-        "url": "https://www.walesonline.co.uk/news/uk-news/sainsburys-shoppers-say-new-7-35062435",
-        "image": "https://i2-prod.walesonline.co.uk/incoming/article35066055.ece/ALTERNATES/s98/0_sainsburys11.jpg"
+        "url": "https://www.walesonline.co.uk/news/wales-news/mans-sick-exploitation-teenage-girls-35064912",
+        "image": "https://i2-prod.walesonline.co.uk/incoming/article35065622.ece/ALTERNATES/s98/0_SWEP_JE_RyanLaneSex.jpg"
       },
       {
         "source": "WalesOnline",
-        "title": "Rapist Russell Brand 'angry' as family barred from Christmas prison visit",
-        "summary": "The former TV presenter and actor, 51, is just a few weeks into his ten-and-a-half-year jail sentence after he was found guilty of one count of rape and three counts of sexual...",
+        "title": "National Lottery Lotto and Thunderball results live: Numbers for Wednesday, December 16",
+        "summary": "Get the winning numbers from Wednesday's £6.7m Lotto draw and Thunderball draw",
         "date": "2026-12-16",
-        "url": "https://www.walesonline.co.uk/news/uk-news/rapist-russell-brand-angry-family-35066577",
-        "image": "https://i2-prod.birminghammail.co.uk/incoming/article35066639.ece/ALTERNATES/s98/0_Russell-Brand-court-case.jpg"
+        "url": "https://www.walesonline.co.uk/news/uk-news/lotto-results-thunderball-tonight-numbers-35066326",
+        "image": "https://i2-prod.walesonline.co.uk/incoming/article33380567.ece/ALTERNATES/s98/8_Generic-image-The-National-Lottery.jpg"
       },
       {
         "source": "WalesOnline",
-        "title": "Wales breaking news plus weather and traffic updates (Wednesday, December 16)",
-        "summary": "All of the latest news from across Wales and further afield",
+        "title": "Boy died with severe heart damage days after GP told him he had a sprained shoulder",
+        "summary": "Damage to Harrison Angell-Chapman's heart had been developing for a few days which went undetected, the third day of his inquest has heard",
         "date": "2026-12-16",
-        "url": "https://www.walesonline.co.uk/news/wales-news/wales-breaking-news-plus-weather-35061294",
-        "image": "https://i2-prod.walesonline.co.uk/incoming/article27776660.ece/ALTERNATES/s98/1_LIVE-blog.jpg"
+        "url": "https://www.walesonline.co.uk/news/wales-news/boy-died-severe-heart-damage-35066026",
+        "image": "https://i2-prod.walesonline.co.uk/incoming/article32322825.ece/ALTERNATES/s98/2_210825harrisonangellchapman_04.jpg"
       },
       {
         "source": "The Guardian Wales",
@@ -431,6 +416,14 @@
     "north-england-grid": [
       {
         "source": "Manchester Evening News",
+        "title": "National Lottery Lotto results: Winning numbers for tonight's £6.7m draw - Wednesday, December 16",
+        "summary": "Live results checker for tonight's Lotto draw",
+        "date": "2026-12-16",
+        "url": "https://www.manchestereveningnews.co.uk/news/uk-news/national-lottery-lotto-results-winning-35065313",
+        "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article35032264.ece/ALTERNATES/s98/1_National-Lottery-report.jpg"
+      },
+      {
+        "source": "Manchester Evening News",
         "title": "M60 and M62 traffic LIVE as crashes cause delays on Greater Manchester motorways",
         "summary": "There is disruption on both motorways tonight",
         "date": "2026-12-16",
@@ -444,14 +437,6 @@
         "date": "2026-12-16",
         "url": "https://www.manchestereveningnews.co.uk/news/uk-news/dementia-taken-much-gran-entire-35063032",
         "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article35063212.ece/ALTERNATES/s98/0_Emily-and-Glenda-3.png"
-      },
-      {
-        "source": "Manchester Evening News",
-        "title": "Those in power 'ran a mile' from grooming gang cases due to 'fear of race riots', ex-GMP detective Maggie Oliver tells inquiry",
-        "summary": "The ex-GMP cop turned whistleblower gave evidence at the public inquiry into grooming gangs",
-        "date": "2026-12-16",
-        "url": "https://www.manchestereveningnews.co.uk/news/greater-manchester-news/those-power-ran-mile-grooming-35066493",
-        "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article35066497.ece/ALTERNATES/s98/0_Statutory-Independent-Inquiry-into-Grooming-Gangs.jpg"
       },
       {
         "source": "BBC Manchester",
@@ -505,7 +490,7 @@
     "uk-politics-grid": [
       {
         "source": "The Guardian Politics",
-        "title": "Burnham to bring in laws to increase lobbying transparency after Mandelson scandal",
+        "title": "Burnham to bring in laws for openness about lobbying after Mandelson scandal",
         "summary": "Exclusive: Government promises overhaul of system that currently requires only limited disclosure of activity Andy Burnham’s government is to bring in laws to shine more light...",
         "date": "2026-12-16",
         "url": "https://www.theguardian.com/politics/2026/dec/16/andy-burnham-to-bring-in-laws-to-shine-light-on-lobbying-after-mandelson-scandal",

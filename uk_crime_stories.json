@@ -1,11 +1,12 @@
 {
-  "updated_at": "2026-12-15 23:59 UTC",
-  "briefing_mode": "Automated Wire Digest",
-  "briefing_html": "<p>Automated court and crime wire monitoring identified <strong>10</strong> relevant dispatches across UK national and regional outlets (4 homicide/murder reports; 6 sexual offence proceedings).</p><ul><li><strong>BBC News UK (National &amp; Law):</strong> West Ham co-owner David Sullivan faces new sexual misconduct claims from 12 women</li>\n<li><strong>The Yorkshire Post (Midlands &amp; North):</strong> ‘I was abused by 50 people in a grooming gang - police treated me like a child prostitute’</li>\n<li><strong>BBC Midlands (Midlands &amp; North):</strong> Murderer jailed after victim&#x27;s cry heard on 999 call</li>\n<li><strong>BBC News UK (National &amp; Law):</strong> Grooming gang victim &#x27;prosecuted rather than protected&#x27;, inquiry hears</li>\n<li><strong>BirminghamLive (Midlands &amp; North):</strong> Man who tried to murder wife with metal pole jailed for 27 years</li>\n<li><strong>MyLondon (London &amp; South East):</strong> &#x27;Sleazy&#x27; man, 40, confronted by mum after groping girl he groomed from &#x27;moment she turned 16&#x27;</li></ul>",
+  "updated_at": "2026-12-16 00:04 UTC",
+  "briefing_mode": "Automated Index Digest",
+  "briefing_html": "<p>Index compiled <strong>12</strong> items across UK wire and research feeds (6 homicide/murder; 8 sexual offences; 2 research &amp; policy dispatches).</p><ul><li><strong>BBC News UK [News Wire]:</strong> West Ham co-owner David Sullivan faces new sexual misconduct claims from 12 women</li>\n<li><strong>The Yorkshire Post [News Wire]:</strong> ‘I was abused by 50 people in a grooming gang - police treated me like a child prostitute’</li>\n<li><strong>BBC Midlands [News Wire]:</strong> Murderer jailed after victim&#x27;s cry heard on 999 call</li>\n<li><strong>BBC News UK [News Wire]:</strong> Grooming gang victim &#x27;prosecuted rather than protected&#x27;, inquiry hears</li>\n<li><strong>BirminghamLive [News Wire]:</strong> Man who tried to murder wife with metal pole jailed for 27 years</li>\n<li><strong>MyLondon [News Wire]:</strong> &#x27;Sleazy&#x27; man, 40, confronted by mum after groping girl he groomed from &#x27;moment she turned 16&#x27;</li></ul>",
   "counts": {
-    "total": 10,
-    "homicide": 4,
-    "sexual_offences": 6
+    "total": 12,
+    "homicide": 6,
+    "sexual_offences": 8,
+    "interviews": 2
   },
   "stories": [
     {
@@ -14,6 +15,7 @@
       "url": "https://www.bbc.co.uk/news/articles/cqdjvv8zgrzdo?at_medium=RSS&at_campaign=rss",
       "outlet": "BBC News UK",
       "region": "National & Law",
+      "source_type": "News Wire",
       "category": "sexual-offences",
       "published": "15 Dec 2026 · 22:00",
       "timestamp": 1797372003.0,
@@ -25,6 +27,7 @@
       "url": "https://www.yorkshirepost.co.uk/news/crime/grooming-gang-inquiry-west-yorkshire-9508751",
       "outlet": "The Yorkshire Post",
       "region": "Midlands & North",
+      "source_type": "News Wire",
       "category": "sexual-offences",
       "published": "15 Dec 2026 · 18:08",
       "timestamp": 1797358138.0,
@@ -36,6 +39,7 @@
       "url": "https://www.bbc.co.uk/news/articles/cq99ez13l0jvo?at_medium=RSS&at_campaign=rss",
       "outlet": "BBC Midlands",
       "region": "Midlands & North",
+      "source_type": "News Wire",
       "category": "homicide",
       "published": "15 Dec 2026 · 17:45",
       "timestamp": 1797356751.0,
@@ -47,6 +51,7 @@
       "url": "https://www.bbc.co.uk/news/articles/cm0rkl178540o?at_medium=RSS&at_campaign=rss",
       "outlet": "BBC News UK",
       "region": "National & Law",
+      "source_type": "News Wire",
       "category": "sexual-offences",
       "published": "15 Dec 2026 · 17:24",
       "timestamp": 1797355447.0,
@@ -58,6 +63,7 @@
       "url": "https://www.birminghammail.co.uk/news/uk-news/man-jailed-27-years-after-35060112",
       "outlet": "BirminghamLive",
       "region": "Midlands & North",
+      "source_type": "News Wire",
       "category": "homicide",
       "published": "15 Dec 2026 · 17:02",
       "timestamp": 1797354162.0,
@@ -69,6 +75,7 @@
       "url": "https://www.mylondon.news/news/north-london-news/sleazy-man-40-confronted-mum-35059717",
       "outlet": "MyLondon",
       "region": "London & South East",
+      "source_type": "News Wire",
       "category": "sexual-offences",
       "published": "15 Dec 2026 · 17:01",
       "timestamp": 1797354070.0,
@@ -80,6 +87,7 @@
       "url": "https://www.bbc.co.uk/news/articles/cm0jx0z9d5w2o?at_medium=RSS&at_campaign=rss",
       "outlet": "BBC Midlands",
       "region": "Midlands & North",
+      "source_type": "News Wire",
       "category": "homicide",
       "published": "15 Dec 2026 · 15:54",
       "timestamp": 1797350055.0,
@@ -91,6 +99,7 @@
       "url": "https://www.bbc.co.uk/news/articles/cm62pywek7lzo?at_medium=RSS&at_campaign=rss",
       "outlet": "BBC London",
       "region": "London & South East",
+      "source_type": "News Wire",
       "category": "homicide",
       "published": "15 Dec 2026 · 10:17",
       "timestamp": 1797329858.0,
@@ -102,6 +111,7 @@
       "url": "https://www.bbc.co.uk/news/articles/cqvg25yvrlyyo?at_medium=RSS&at_campaign=rss",
       "outlet": "BBC Midlands",
       "region": "Midlands & North",
+      "source_type": "News Wire",
       "category": "sexual-offences",
       "published": "14 Dec 2026 · 16:37",
       "timestamp": 1797266266.0,
@@ -109,14 +119,63 @@
     },
     {
       "title": "Joanne Young says drug-rape campaign by husband and men ‘could happen to anyone’",
-      "summary": "Woman abused for years without knowledge says evidence makes her think she could have died if Philip Young had not been caught Joanne Young, whose husband orchestrated a years-long campaign of rape and sexual abuse against her along...",
+      "summary": "Woman abused for years without knowledge says evidence makes her think she could have died if Philip Young had not been caught Joanne Young, whose husband orchestrated a years-long campaign of rape and sexual abuse against her along with a group of other...",
       "url": "https://www.theguardian.com/society/2026/dec/14/joanne-young-drug-rape-husband-philip",
       "outlet": "The Guardian Law",
       "region": "National & Law",
+      "source_type": "News Wire",
       "category": "sexual-offences",
       "published": "14 Dec 2026 · 08:41",
       "timestamp": 1797237678.0,
       "image": "https://i.guim.co.uk/img/media/372bbab8eb0f9c3c387704a6a9088eb1a8bc910c/444_0_3992_3193/master/3992.jpg?width=140&quality=85&auto=format&fit=max&s=dc1b45376e1545a0e3ea37992c7de14d"
+    },
+    {
+      "title": "Transparency data: Ministry of Justice gender pay gap report: 2026",
+      "summary": "Full reporting and research available via the source outlet.",
+      "url": "https://www.gov.uk/government/publications/ministry-of-justice-gender-pay-gap-report-2026",
+      "outlet": "Ministry of Justice",
+      "region": "Official & Judiciary",
+      "source_type": "Research & Advocacy",
+      "category": "both",
+      "published": "Recent",
+      "timestamp": 0.0,
+      "image": ""
+    },
+    {
+      "title": "Transparency data: Ministry of Justice spend control data: July 2026 to September 2026",
+      "summary": "Full reporting and research available via the source outlet.",
+      "url": "https://www.gov.uk/government/publications/ministry-of-justice-spend-control-data-july-2026-to-september-2026",
+      "outlet": "Ministry of Justice",
+      "region": "Official & Judiciary",
+      "source_type": "Research & Advocacy",
+      "category": "both",
+      "published": "Recent",
+      "timestamp": 0.0,
+      "image": ""
+    }
+  ],
+  "interviews": [
+    {
+      "id": "sample-court-delays",
+      "pseudonym": "Interviewee A (Anonymized)",
+      "role": "Sexual Offence Survivor / Court Witness",
+      "category": "sexual-offences",
+      "date": "2026",
+      "title": "Navigating Multi-Year Crown Court Delays and Pre-Trial Support",
+      "quote": "Waiting month after month for trial dates kept my recovery on hold; clear updates from an independent court advocate made the biggest practical difference.",
+      "context": "Add your own consented, anonymized interview notes or links to published survivor/bereaved family testimonies in victim_interviews.json.",
+      "source_url": ""
+    },
+    {
+      "id": "sample-bereaved-family",
+      "pseudonym": "Interviewee B (Anonymized)",
+      "role": "Bereaved Family Member",
+      "category": "homicide",
+      "date": "2026",
+      "title": "What Families Need Between Charge, Trial, and Sentencing",
+      "quote": "Legal terminology in court can feel overwhelming during acute grief; plain-language briefings before each hearing helped our family prepare.",
+      "context": "Replace or expand this template with your own vetted interview records before publishing.",
+      "source_url": ""
     }
   ]
 }

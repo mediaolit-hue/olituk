@@ -1,12 +1,26 @@
 {
-  "updated_at": "2026-12-16 19:05 UTC",
+  "updated_at": "2026-12-16 19:13 UTC",
   "lead_stories": [
+    {
+      "source": "Evening Standard",
+      "title": "Full scale of house price slump across London revealed - what’s happening in your borough?",
+      "summary": "In Inner London, £46,000 wiped off average property price in a year",
+      "date": "2026-12-16",
+      "url": "https://www.standard.co.uk/homesandproperty/house-prices-fall-london-flat-property-mortgages-b1309266.html"
+    },
     {
       "source": "Manchester Evening News",
       "title": "Andy Burnham sees Manchester City chairman at G20 summit for first time since charges decision",
       "summary": "A Downing Street source said they merely greeted one another and there was no conversation between them",
       "date": "2026-12-16",
       "url": "https://www.manchestereveningnews.co.uk/news/greater-manchester-news/andy-burnham-sees-manchester-city-35066354"
+    },
+    {
+      "source": "Birmingham Live",
+      "title": "Face of knifeman who stabbed victim multiple times in Brierley Hill flat",
+      "summary": "He stabbed a 24-year-old man in the chest inside a flat near Merry Hill shopping centre",
+      "date": "2026-12-16",
+      "url": "https://www.birminghammail.co.uk/news/midlands-news/knifeman-who-stabbed-victim-multiple-35066420"
     },
     {
       "source": "WalesOnline",
@@ -32,7 +46,7 @@
     {
       "source": "The Guardian UK",
       "title": "Albanian fisher jailed for trying to smuggle 17 migrants into UK",
-      "summary": "Eno Gajda claimed he had been blackmailed by people-smuggling gang that offered him £10,000 to make Channel crossing An Albanian fisher caught trying to smuggle 17 migrants...",
+      "summary": "Eno Gajda claimed he had been blackmailed by people-smuggling gang that offered him £10,000 to make Channel crossing An Albanian fisher caught trying to smuggle 17 people into...",
       "date": "2026-12-16",
       "url": "https://www.theguardian.com/uk-news/2026/dec/16/albanian-fisher-jailed-migrant-smuggling-channel-uk"
     },
@@ -42,24 +56,17 @@
       "summary": "Ilyas Akhtar planted a fake bomb outside Asda and had set several fires while building up his 'confidence' for a mass casualty attack when he was arrested",
       "date": "2026-12-16",
       "url": "https://www.manchestereveningnews.co.uk/news/uk-news/blood-thirsty-jihadist-plans-behead-35066281"
-    },
-    {
-      "source": "WalesOnline",
-      "title": "Man denies murder of teenagers in Newport",
-      "summary": "Joshua Williams, 35, along with Terrell Case, 19, is charged with the murders of Jaydon Bowyer, 19, and Ta-Shay Canoville, 16, who died after being hit by a BMW while riding a...",
-      "date": "2026-12-16",
-      "url": "https://www.walesonline.co.uk/news/wales-news/man-denies-murder-teenagers-newport-35064848"
-    },
-    {
-      "source": "WalesOnline",
-      "title": "Wales breaking news plus weather and traffic updates (Wednesday, December 16)",
-      "summary": "All of the latest news from across Wales and further afield",
-      "date": "2026-12-16",
-      "url": "https://www.walesonline.co.uk/news/wales-news/wales-breaking-news-plus-weather-35061294"
     }
   ],
   "regions": {
     "london-se-grid": [
+      {
+        "source": "Evening Standard",
+        "title": "Full scale of house price slump across London revealed - what’s happening in your borough?",
+        "summary": "In Inner London, £46,000 wiped off average property price in a year",
+        "date": "2026-12-16",
+        "url": "https://www.standard.co.uk/homesandproperty/house-prices-fall-london-flat-property-mortgages-b1309266.html"
+      },
       {
         "source": "Evening Standard",
         "title": "Tower Hill station evacuated after snack bar catches fire outside entrance",
@@ -101,13 +108,6 @@
         "summary": "Parents oppose plan to build 300 homes next to Triangle playground in Kennington One of the oldest and smallest adventure playgrounds in the country is set to lose its football...",
         "date": "2026-12-16",
         "url": "https://www.theguardian.com/uk-news/2026/dec/16/triangle-playground-kennington-south-london-football-pitch-loss"
-      },
-      {
-        "source": "Evening Standard",
-        "title": "England rugby star Maro Itoje honoured with Freedom of City of London",
-        "summary": "Maro Itoje, who is one of the most decorated players in Saracens history, said he was a ‘deeply proud’ Londoner",
-        "date": "2026-12-16",
-        "url": "https://www.standard.co.uk/news/london/england-rugby-captain-maro-itoje-freedom-city-london-b1309283.html"
       },
       {
         "source": "BBC London",
@@ -321,6 +321,13 @@
     ],
     "midlands-grid": [
       {
+        "source": "Birmingham Live",
+        "title": "Face of knifeman who stabbed victim multiple times in Brierley Hill flat",
+        "summary": "He stabbed a 24-year-old man in the chest inside a flat near Merry Hill shopping centre",
+        "date": "2026-12-16",
+        "url": "https://www.birminghammail.co.uk/news/midlands-news/knifeman-who-stabbed-victim-multiple-35066420"
+      },
+      {
         "source": "BBC England",
         "title": "Man who plotted terror attacks jailed for 20 years",
         "summary": "Ilyas Akhtar's preparations had \"reached an advanced stage and were near completion\", a court hears.",
@@ -347,13 +354,6 @@
         "summary": "Prince William has praised the roles played by John McGinn and Tyrone Mings in Aston Villa’s rise",
         "date": "2026-12-16",
         "url": "https://www.birminghammail.co.uk/sport/football/football-news/fabric-villa-prince-william-evolution-35056971"
-      },
-      {
-        "source": "Birmingham Live",
-        "title": "M5 arrests as police helicopter pursues Volkswagen Golf in dramatic chase",
-        "summary": "Police said the vehicle failed to stop for officers",
-        "date": "2026-12-16",
-        "url": "https://www.birminghammail.co.uk/news/midlands-news/m5-arrests-police-helicopter-pursues-35065401"
       },
       {
         "source": "BBC England",
@@ -432,7 +432,7 @@
       {
         "source": "The Guardian UK",
         "title": "Albanian fisher jailed for trying to smuggle 17 migrants into UK",
-        "summary": "Eno Gajda claimed he had been blackmailed by people-smuggling gang that offered him £10,000 to make Channel crossing An Albanian fisher caught trying to smuggle 17 migrants...",
+        "summary": "Eno Gajda claimed he had been blackmailed by people-smuggling gang that offered him £10,000 to make Channel crossing An Albanian fisher caught trying to smuggle 17 people into...",
         "date": "2026-12-16",
         "url": "https://www.theguardian.com/uk-news/2026/dec/16/albanian-fisher-jailed-migrant-smuggling-channel-uk"
       },

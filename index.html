@@ -49,6 +49,58 @@
             text-transform: uppercase;
             font-weight: 700;
         }
+        .sticky-nav-dark {
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            max-width: 1350px;
+            margin: 0 auto 18px auto;
+            background-color: #111111;
+            padding: 10px 14px;
+            display: flex;
+            flex-wrap: wrap;
+            gap: 18px;
+            align-items: center;
+        }
+        .sticky-nav-dark a {
+            color: #fbf9f5;
+            text-decoration: none;
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+            font-size: 0.78rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+        .sticky-nav-dark a:hover {
+            color: #ff6b6b;
+        }
+        .sticky-nav {
+            position: sticky;
+            top: 38px;
+            z-index: 999;
+            max-width: 1350px;
+            margin: 0 auto 30px auto;
+            background-color: var(--bg-cream);
+            border-top: 1px solid var(--border-sharp);
+            border-bottom: 2px solid var(--border-sharp);
+            padding: 10px 6px;
+            display: flex;
+            flex-wrap: wrap;
+            gap: 16px;
+            align-items: center;
+        }
+        .sticky-nav a {
+            color: var(--text-main);
+            text-decoration: none;
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+            font-size: 0.78rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 0.8px;
+        }
+        .sticky-nav a:hover {
+            color: #b22222;
+        }
         .interactive-map-wrapper {
             max-width: 1350px;
             margin: 0 auto 40px auto;
@@ -115,6 +167,7 @@
         .region-section {
             max-width: 1350px;
             margin: 0 auto 40px auto;
+            scroll-margin-top: 90px;
         }
         .region-header {
             font-size: 1.5rem;
@@ -219,7 +272,7 @@
         <a href="editorial-policy.html">Editorial Standards</a>
     </nav>
 
-    <p class="feed-status" style="max-width: 1350px; margin: 0 auto 20px;">Updated 2026-12-16 19:05 UTC. Feed summaries link to their original publishers. Aggregated RSS content may be incomplete or out of date; verify important claims with the source.</p>
+    <p class="feed-status" style="max-width: 1350px; margin: 0 auto 20px;">Updated 2026-12-16 19:13 UTC. Feed summaries link to their original publishers. Aggregated RSS content may be incomplete or out of date; verify important claims with the source.</p>
 
     <div class="interactive-map-wrapper">
         <div class="map-instruction">Click directly on any UK region to jump to its feeds</div>
@@ -250,6 +303,21 @@
         <div class="region-header">Leading Stories</div>
         <div class="stories-grid" id="uk-leads-grid">
             <div class="story-card-wrap">
+                <a class="card-link" href="https://www.standard.co.uk/homesandproperty/house-prices-fall-london-flat-property-mortgages-b1309266.html" target="_blank" rel="noopener noreferrer">
+                    <article class="card">
+                        <div>
+                            <div class="meta-row">
+                                <span class="outlet-tag">Evening Standard</span>
+                                <span class="date">2026-12-16</span>
+                            </div>
+                            <h3 class="headline-title">Full scale of house price slump across London revealed - what’s happening in your borough?</h3>
+                        <p>In Inner London, £46,000 wiped off average property price in a year</p>
+                        </div>
+                    </article>
+                </a>
+                <a class="story-video-link" href="videos.html?story=Full%20scale%20of%20house%20price%20slump%20across%20London%20revealed%20-%20what%E2%80%99s%20happening%20in%20your%20borough%3F&amp;source=Evening%20Standard">Find related video coverage</a>
+            </div>
+            <div class="story-card-wrap">
                 <a class="card-link" href="https://www.manchestereveningnews.co.uk/news/greater-manchester-news/andy-burnham-sees-manchester-city-35066354" target="_blank" rel="noopener noreferrer">
                     <article class="card">
                         <div>
@@ -263,6 +331,21 @@
                     </article>
                 </a>
                 <a class="story-video-link" href="videos.html?story=Andy%20Burnham%20sees%20Manchester%20City%20chairman%20at%20G20%20summit%20for%20first%20time%20since%20charges%20decision&amp;source=Manchester%20Evening%20News">Find related video coverage</a>
+            </div>
+            <div class="story-card-wrap">
+                <a class="card-link" href="https://www.birminghammail.co.uk/news/midlands-news/knifeman-who-stabbed-victim-multiple-35066420" target="_blank" rel="noopener noreferrer">
+                    <article class="card">
+                        <div>
+                            <div class="meta-row">
+                                <span class="outlet-tag">Birmingham Live</span>
+                                <span class="date">2026-12-16</span>
+                            </div>
+                            <h3 class="headline-title">Face of knifeman who stabbed victim multiple times in Brierley Hill flat</h3>
+                        <p>He stabbed a 24-year-old man in the chest inside a flat near Merry Hill shopping centre</p>
+                        </div>
+                    </article>
+                </a>
+                <a class="story-video-link" href="videos.html?story=Face%20of%20knifeman%20who%20stabbed%20victim%20multiple%20times%20in%20Brierley%20Hill%20flat&amp;source=Birmingham%20Live">Find related video coverage</a>
             </div>
             <div class="story-card-wrap">
                 <a class="card-link" href="https://www.walesonline.co.uk/news/politics/controversial-holiday-homes-rule-relaxed-35064981" target="_blank" rel="noopener noreferrer">
@@ -318,7 +401,7 @@
                                 <span class="date">2026-12-16</span>
                             </div>
                             <h3 class="headline-title">Albanian fisher jailed for trying to smuggle 17 migrants into UK</h3>
-                        <p>Eno Gajda claimed he had been blackmailed by people-smuggling gang that offered him £10,000 to make Channel crossing An Albanian fisher caught trying to smuggle 17 migrants...</p>
+                        <p>Eno Gajda claimed he had been blackmailed by people-smuggling gang that offered him £10,000 to make Channel crossing An Albanian fisher caught trying to smuggle 17 people into...</p>
                         </div>
                     </article>
                 </a>
@@ -339,36 +422,6 @@
                 </a>
                 <a class="story-video-link" href="videos.html?story=%27Blood%20thirsty%20jihadist%27%20with%20plans%20to%20behead%20Royal%20Family%20and%20carry%20our%20school%20massacre%20is%20jailed&amp;source=Manchester%20Evening%20News">Find related video coverage</a>
             </div>
-            <div class="story-card-wrap">
-                <a class="card-link" href="https://www.walesonline.co.uk/news/wales-news/man-denies-murder-teenagers-newport-35064848" target="_blank" rel="noopener noreferrer">
-                    <article class="card">
-                        <div>
-                            <div class="meta-row">
-                                <span class="outlet-tag">WalesOnline</span>
-                                <span class="date">2026-12-16</span>
-                            </div>
-                            <h3 class="headline-title">Man denies murder of teenagers in Newport</h3>
-                        <p>Joshua Williams, 35, along with Terrell Case, 19, is charged with the murders of Jaydon Bowyer, 19, and Ta-Shay Canoville, 16, who died after being hit by a BMW while riding a...</p>
-                        </div>
-                    </article>
-                </a>
-                <a class="story-video-link" href="videos.html?story=Man%20denies%20murder%20of%20teenagers%20in%20Newport&amp;source=WalesOnline">Find related video coverage</a>
-            </div>
-            <div class="story-card-wrap">
-                <a class="card-link" href="https://www.walesonline.co.uk/news/wales-news/wales-breaking-news-plus-weather-35061294" target="_blank" rel="noopener noreferrer">
-                    <article class="card">
-                        <div>
-                            <div class="meta-row">
-                                <span class="outlet-tag">WalesOnline</span>
-                                <span class="date">2026-12-16</span>
-                            </div>
-                            <h3 class="headline-title">Wales breaking news plus weather and traffic updates (Wednesday, December 16)</h3>
-                        <p>All of the latest news from across Wales and further afield</p>
-                        </div>
-                    </article>
-                </a>
-                <a class="story-video-link" href="videos.html?story=Wales%20breaking%20news%20plus%20weather%20and%20traffic%20updates%20%28Wednesday%2C%20December%2016%29&amp;source=WalesOnline">Find related video coverage</a>
-            </div>
         </div>
     </div>
 
@@ -385,6 +438,21 @@
     <div class="region-section" id="london-se">
         <div class="region-header">London &amp; South East</div>
         <div class="stories-grid" id="london-se-grid">
+            <div class="story-card-wrap">
+                <a class="card-link" href="https://www.standard.co.uk/homesandproperty/house-prices-fall-london-flat-property-mortgages-b1309266.html" target="_blank" rel="noopener noreferrer">
+                    <article class="card">
+                        <div>
+                            <div class="meta-row">
+                                <span class="outlet-tag">Evening Standard</span>
+                                <span class="date">2026-12-16</span>
+                            </div>
+                            <h3 class="headline-title">Full scale of house price slump across London revealed - what’s happening in your borough?</h3>
+                        <p>In Inner London, £46,000 wiped off average property price in a year</p>
+                        </div>
+                    </article>
+                </a>
+                <a class="story-video-link" href="videos.html?story=Full%20scale%20of%20house%20price%20slump%20across%20London%20revealed%20-%20what%E2%80%99s%20happening%20in%20your%20borough%3F&amp;source=Evening%20Standard">Find related video coverage</a>
+            </div>
             <div class="story-card-wrap">
                 <a class="card-link" href="https://www.standard.co.uk/news/london/tower-hill-station-evacuated-snack-bar-fire-b1309307.html" target="_blank" rel="noopener noreferrer">
                     <article class="card">
@@ -474,21 +542,6 @@
                     </article>
                 </a>
                 <a class="story-video-link" href="videos.html?story=%E2%80%98It%E2%80%99s%20a%20support%20system%E2%80%99%3A%20Duchy%20of%20Cornwall%20housing%20plans%20leave%20families%20fearing%20for%20south%20London%20football%20pitch&amp;source=The%20Guardian%20London">Find related video coverage</a>
-            </div>
-            <div class="story-card-wrap">
-                <a class="card-link" href="https://www.standard.co.uk/news/london/england-rugby-captain-maro-itoje-freedom-city-london-b1309283.html" target="_blank" rel="noopener noreferrer">
-                    <article class="card">
-                        <div>
-                            <div class="meta-row">
-                                <span class="outlet-tag">Evening Standard</span>
-                                <span class="date">2026-12-16</span>
-                            </div>
-                            <h3 class="headline-title">England rugby star Maro Itoje honoured with Freedom of City of London</h3>
-                        <p>Maro Itoje, who is one of the most decorated players in Saracens history, said he was a ‘deeply proud’ Londoner</p>
-                        </div>
-                    </article>
-                </a>
-                <a class="story-video-link" href="videos.html?story=England%20rugby%20star%20Maro%20Itoje%20honoured%20with%20Freedom%20of%20City%20of%20London&amp;source=Evening%20Standard">Find related video coverage</a>
             </div>
             <div class="story-card-wrap">
                 <a class="card-link" href="https://www.bbc.co.uk/news/articles/cmy5xqq79yq2o?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener noreferrer">
@@ -960,6 +1013,21 @@
         <div class="region-header">Midlands</div>
         <div class="stories-grid" id="midlands-grid">
             <div class="story-card-wrap">
+                <a class="card-link" href="https://www.birminghammail.co.uk/news/midlands-news/knifeman-who-stabbed-victim-multiple-35066420" target="_blank" rel="noopener noreferrer">
+                    <article class="card">
+                        <div>
+                            <div class="meta-row">
+                                <span class="outlet-tag">Birmingham Live</span>
+                                <span class="date">2026-12-16</span>
+                            </div>
+                            <h3 class="headline-title">Face of knifeman who stabbed victim multiple times in Brierley Hill flat</h3>
+                        <p>He stabbed a 24-year-old man in the chest inside a flat near Merry Hill shopping centre</p>
+                        </div>
+                    </article>
+                </a>
+                <a class="story-video-link" href="videos.html?story=Face%20of%20knifeman%20who%20stabbed%20victim%20multiple%20times%20in%20Brierley%20Hill%20flat&amp;source=Birmingham%20Live">Find related video coverage</a>
+            </div>
+            <div class="story-card-wrap">
                 <a class="card-link" href="https://www.bbc.co.uk/news/articles/cmzx9l2w4920o?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener noreferrer">
                     <article class="card">
                         <div>
@@ -1018,21 +1086,6 @@
                     </article>
                 </a>
                 <a class="story-video-link" href="videos.html?story=%27Fabric%20of%20Villa%27%20-%20Prince%20William%20on%20the%20evolution%20of%20%27shy%27%20captain%20John%20McGinn&amp;source=Birmingham%20Live">Find related video coverage</a>
-            </div>
-            <div class="story-card-wrap">
-                <a class="card-link" href="https://www.birminghammail.co.uk/news/midlands-news/m5-arrests-police-helicopter-pursues-35065401" target="_blank" rel="noopener noreferrer">
-                    <article class="card">
-                        <div>
-                            <div class="meta-row">
-                                <span class="outlet-tag">Birmingham Live</span>
-                                <span class="date">2026-12-16</span>
-                            </div>
-                            <h3 class="headline-title">M5 arrests as police helicopter pursues Volkswagen Golf in dramatic chase</h3>
-                        <p>Police said the vehicle failed to stop for officers</p>
-                        </div>
-                    </article>
-                </a>
-                <a class="story-video-link" href="videos.html?story=M5%20arrests%20as%20police%20helicopter%20pursues%20Volkswagen%20Golf%20in%20dramatic%20chase&amp;source=Birmingham%20Live">Find related video coverage</a>
             </div>
             <div class="story-card-wrap">
                 <a class="card-link" href="https://www.bbc.co.uk/news/articles/c6n4kejj4kkko?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener noreferrer">
@@ -1205,7 +1258,7 @@
                                 <span class="date">2026-12-16</span>
                             </div>
                             <h3 class="headline-title">Albanian fisher jailed for trying to smuggle 17 migrants into UK</h3>
-                        <p>Eno Gajda claimed he had been blackmailed by people-smuggling gang that offered him £10,000 to make Channel crossing An Albanian fisher caught trying to smuggle 17 migrants...</p>
+                        <p>Eno Gajda claimed he had been blackmailed by people-smuggling gang that offered him £10,000 to make Channel crossing An Albanian fisher caught trying to smuggle 17 people into...</p>
                         </div>
                     </article>
                 </a>

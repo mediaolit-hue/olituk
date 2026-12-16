@@ -101,6 +101,47 @@
         .sticky-nav a:hover {
             color: #b22222;
         }
+        .ai-summary-box {
+            max-width: 1350px;
+            margin: 0 auto 32px auto;
+            border: 2px solid var(--border-sharp);
+            background-color: #f4f0e8;
+            padding: 18px 22px;
+        }
+        .ai-summary-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: baseline;
+            gap: 12px;
+            border-bottom: 1px solid var(--border-sharp);
+            padding-bottom: 8px;
+            margin-bottom: 12px;
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+            font-size: 0.85rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+        .ai-summary-meta {
+            font-family: monospace;
+            font-weight: normal;
+            font-size: 0.78rem;
+            color: var(--text-muted);
+        }
+        .ai-summary-body p {
+            margin-bottom: 10px;
+            color: var(--text-main);
+        }
+        .ai-summary-body ul {
+            margin: 8px 0 0 20px;
+            padding: 0;
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+            font-size: 0.88rem;
+            line-height: 1.5;
+        }
+        .ai-summary-body li {
+            margin-bottom: 4px;
+        }
         .interactive-map-wrapper {
             max-width: 1350px;
             margin: 0 auto 40px auto;
@@ -280,7 +321,18 @@
         <a href="editorial-policy.html">Editorial Standards</a>
     </nav>
 
-    <p class="feed-status" style="max-width: 1350px; margin: 0 auto 20px;">Updated 2026-12-16 19:22 UTC. Feed summaries link to their original publishers. Aggregated RSS content may be incomplete or out of date; verify important claims with the source.</p>
+    <p class="feed-status" style="max-width: 1350px; margin: 0 auto 20px;">Updated 2026-12-16 19:32 UTC. Feed summaries link to their original publishers. Aggregated RSS content may be incomplete or out of date; verify important claims with the source.</p>
+
+    <section class="ai-summary-box" id="olit-ai-summary" aria-label="Olit UK A.I Summary">
+        <div class="ai-summary-header">
+            <span>Olit UK A.I Summary</span>
+            <span class="ai-summary-meta">2026-12-16 19:32 UTC</span>
+        </div>
+        <div class="ai-summary-body">
+            <p>Compiled on 2026-12-16 19:32 UTC from 0 UK regional and national dispatches across London &amp; South East, Scotland, Wales, Northern Ireland, Midlands, North of England, and UK Politics.</p>
+            <p>Leading Stories exclude BBC feeds to highlight non-BBC UK reporting. Most active feeds: UK regional feeds.</p>
+        </div>
+    </section>
 
     <div class="interactive-map-wrapper">
         <div class="map-instruction">Click directly on any UK region to jump to its feeds</div>
@@ -310,134 +362,7 @@
     <div class="region-section" id="uk-leads">
         <div class="region-header">Leading Stories</div>
         <div class="stories-grid" id="uk-leads-grid">
-            <div class="story-card-wrap">
-                <a class="card-link" href="https://www.belfastlive.co.uk/news/bomb-transported-lurgan-police-station-35065966" target="_blank" rel="noopener noreferrer">
-                    <article class="card">
-                        <div>
-                        <img class="story-card-img" src="https://i2-prod.belfastlive.co.uk/incoming/article34263188.ece/ALTERNATES/s98/0_Lurgan-Alert-008.jpg" alt="Bomb transported to Lurgan Police Station in hijacked pizza delivery car intended to kill" loading="lazy" onerror="this.style.display='none'">
-                            <div class="meta-row">
-                                <span class="outlet-tag">Belfast Live</span>
-                                <span class="date">2026-12-16</span>
-                            </div>
-                            <h3 class="headline-title">Bomb transported to Lurgan Police Station in hijacked pizza delivery car intended to kill</h3>
-                        <p>A court was told DNA allegedly links failed plot to 48-year-old man</p>
-                        </div>
-                    </article>
-                </a>
-                <a class="story-video-link" href="videos.html?story=Bomb%20transported%20to%20Lurgan%20Police%20Station%20in%20hijacked%20pizza%20delivery%20car%20intended%20to%20kill&amp;source=Belfast%20Live">Find related video coverage</a>
-            </div>
-            <div class="story-card-wrap">
-                <a class="card-link" href="https://www.belfastlive.co.uk/news/uk-world-news/russell-brand-angry-wife-children-35066435" target="_blank" rel="noopener noreferrer">
-                    <article class="card">
-                        <div>
-                        <img class="story-card-img" src="https://i2-prod.birminghammail.co.uk/incoming/article35066470.ece/ALTERNATES/s98/0_Russell-Brand-court-case.jpg" alt="Russell Brand ‘angry’ as wife and children barred from Christmas prison visit" loading="lazy" onerror="this.style.display='none'">
-                            <div class="meta-row">
-                                <span class="outlet-tag">Belfast Live</span>
-                                <span class="date">2026-12-16</span>
-                            </div>
-                            <h3 class="headline-title">Russell Brand ‘angry’ as wife and children barred from Christmas prison visit</h3>
-                        <p>The disgraced former TV presenter is just a few weeks into his ten-and-a-half-year sentence at HMP Littlehey in Cambridgeshire after he was convicted of one count of rape and...</p>
-                        </div>
-                    </article>
-                </a>
-                <a class="story-video-link" href="videos.html?story=Russell%20Brand%20%E2%80%98angry%E2%80%99%20as%20wife%20and%20children%20barred%20from%20Christmas%20prison%20visit&amp;source=Belfast%20Live">Find related video coverage</a>
-            </div>
-            <div class="story-card-wrap">
-                <a class="card-link" href="https://www.standard.co.uk/homesandproperty/house-prices-fall-london-flat-property-mortgages-b1309266.html" target="_blank" rel="noopener noreferrer">
-                    <article class="card">
-                        <div>
-                        <img class="story-card-img" src="https://static.standard.co.uk/2026/12/16/19/29/Map-Section-Border-Design-(14).png?width=1200&amp;auto=webp&amp;crop=3%3A2" alt="Full scale of house price slump across London revealed - what’s happening in your borough?" loading="lazy" onerror="this.style.display='none'">
-                            <div class="meta-row">
-                                <span class="outlet-tag">Evening Standard</span>
-                                <span class="date">2026-12-16</span>
-                            </div>
-                            <h3 class="headline-title">Full scale of house price slump across London revealed - what’s happening in your borough?</h3>
-                        <p>In Inner London, £46,000 wiped off average property price in a year</p>
-                        </div>
-                    </article>
-                </a>
-                <a class="story-video-link" href="videos.html?story=Full%20scale%20of%20house%20price%20slump%20across%20London%20revealed%20-%20what%E2%80%99s%20happening%20in%20your%20borough%3F&amp;source=Evening%20Standard">Find related video coverage</a>
-            </div>
-            <div class="story-card-wrap">
-                <a class="card-link" href="https://www.manchestereveningnews.co.uk/news/greater-manchester-news/andy-burnham-sees-manchester-city-35066354" target="_blank" rel="noopener noreferrer">
-                    <article class="card">
-                        <div>
-                        <img class="story-card-img" src="https://i2-prod.manchestereveningnews.co.uk/incoming/article35066356.ece/ALTERNATES/s98/0_The-US-Hosts-The-G20-Leaders-Summit-In-Doral-Florida.jpg" alt="Andy Burnham sees Manchester City chairman at G20 summit for first time since charges decision" loading="lazy" onerror="this.style.display='none'">
-                            <div class="meta-row">
-                                <span class="outlet-tag">Manchester Evening News</span>
-                                <span class="date">2026-12-16</span>
-                            </div>
-                            <h3 class="headline-title">Andy Burnham sees Manchester City chairman at G20 summit for first time since charges decision</h3>
-                        <p>A Downing Street source said they merely greeted one another and there was no conversation between them</p>
-                        </div>
-                    </article>
-                </a>
-                <a class="story-video-link" href="videos.html?story=Andy%20Burnham%20sees%20Manchester%20City%20chairman%20at%20G20%20summit%20for%20first%20time%20since%20charges%20decision&amp;source=Manchester%20Evening%20News">Find related video coverage</a>
-            </div>
-            <div class="story-card-wrap">
-                <a class="card-link" href="https://www.birminghammail.co.uk/news/midlands-news/knifeman-who-stabbed-victim-multiple-35066420" target="_blank" rel="noopener noreferrer">
-                    <article class="card">
-                        <div>
-                        <img class="story-card-img" src="https://i2-prod.birminghammail.co.uk/incoming/article35066444.ece/ALTERNATES/s98/0_Taylor-Warr.jpg" alt="Face of knifeman who stabbed victim multiple times in Brierley Hill flat" loading="lazy" onerror="this.style.display='none'">
-                            <div class="meta-row">
-                                <span class="outlet-tag">Birmingham Live</span>
-                                <span class="date">2026-12-16</span>
-                            </div>
-                            <h3 class="headline-title">Face of knifeman who stabbed victim multiple times in Brierley Hill flat</h3>
-                        <p>He stabbed a 24-year-old man in the chest inside a flat near Merry Hill shopping centre</p>
-                        </div>
-                    </article>
-                </a>
-                <a class="story-video-link" href="videos.html?story=Face%20of%20knifeman%20who%20stabbed%20victim%20multiple%20times%20in%20Brierley%20Hill%20flat&amp;source=Birmingham%20Live">Find related video coverage</a>
-            </div>
-            <div class="story-card-wrap">
-                <a class="card-link" href="https://www.walesonline.co.uk/news/politics/controversial-holiday-homes-rule-relaxed-35064981" target="_blank" rel="noopener noreferrer">
-                    <article class="card">
-                        <div>
-                        <img class="story-card-img" src="https://i2-prod.dailypost.co.uk/whats-on/article34867307.ece/ALTERNATES/s98/0_JS423470575.jpg" alt="Controversial holiday homes rule to be relaxed by Welsh Government" loading="lazy" onerror="this.style.display='none'">
-                            <div class="meta-row">
-                                <span class="outlet-tag">WalesOnline</span>
-                                <span class="date">2026-12-16</span>
-                            </div>
-                            <h3 class="headline-title">Controversial holiday homes rule to be relaxed by Welsh Government</h3>
-                        <p>Tourism businesses had said the 182-day occupancy rule was devastating their industry</p>
-                        </div>
-                    </article>
-                </a>
-                <a class="story-video-link" href="videos.html?story=Controversial%20holiday%20homes%20rule%20to%20be%20relaxed%20by%20Welsh%20Government&amp;source=WalesOnline">Find related video coverage</a>
-            </div>
-            <div class="story-card-wrap">
-                <a class="card-link" href="https://www.manchestereveningnews.co.uk/news/uk-news/national-lottery-lotto-results-winning-35065313" target="_blank" rel="noopener noreferrer">
-                    <article class="card">
-                        <div>
-                        <img class="story-card-img" src="https://i2-prod.manchestereveningnews.co.uk/incoming/article35032264.ece/ALTERNATES/s98/1_National-Lottery-report.jpg" alt="National Lottery Lotto results: Winning numbers for tonight&#x27;s £6.7m draw - Wednesday, December 16" loading="lazy" onerror="this.style.display='none'">
-                            <div class="meta-row">
-                                <span class="outlet-tag">Manchester Evening News</span>
-                                <span class="date">2026-12-16</span>
-                            </div>
-                            <h3 class="headline-title">National Lottery Lotto results: Winning numbers for tonight&#x27;s £6.7m draw - Wednesday, December 16</h3>
-                        <p>Live results checker for tonight&#x27;s Lotto draw</p>
-                        </div>
-                    </article>
-                </a>
-                <a class="story-video-link" href="videos.html?story=National%20Lottery%20Lotto%20results%3A%20Winning%20numbers%20for%20tonight%27s%20%C2%A36.7m%20draw%20-%20Wednesday%2C%20December%2016&amp;source=Manchester%20Evening%20News">Find related video coverage</a>
-            </div>
-            <div class="story-card-wrap">
-                <a class="card-link" href="https://www.belfastlive.co.uk/news/northern-ireland/northern-ireland-doctors-flu-vaccine-35063352" target="_blank" rel="noopener noreferrer">
-                    <article class="card">
-                        <div>
-                        <img class="story-card-img" src="https://i2-prod.belfastlive.co.uk/incoming/article35064070.ece/ALTERNATES/s98/0_GettyImages-1285926226.jpg" alt="Northern Ireland doctor&#x27;s flu vaccine plea as children hit hardest in pre-Christmas surge" loading="lazy" onerror="this.style.display='none'">
-                            <div class="meta-row">
-                                <span class="outlet-tag">Belfast Live</span>
-                                <span class="date">2026-12-16</span>
-                            </div>
-                            <h3 class="headline-title">Northern Ireland doctor&#x27;s flu vaccine plea as children hit hardest in pre-Christmas surge</h3>
-                        <p>It comes amid a 40% increase in emergency flu hospitalisations in the past week</p>
-                        </div>
-                    </article>
-                </a>
-                <a class="story-video-link" href="videos.html?story=Northern%20Ireland%20doctor%27s%20flu%20vaccine%20plea%20as%20children%20hit%20hardest%20in%20pre-Christmas%20surge&amp;source=Belfast%20Live">Find related video coverage</a>
-            </div>
+            <p class="feed-status">No non-BBC leading stories available right now.</p>
         </div>
     </div>
 
@@ -454,449 +379,21 @@
     <div class="region-section" id="london-se">
         <div class="region-header">London &amp; South East</div>
         <div class="stories-grid" id="london-se-grid">
-            <div class="story-card-wrap">
-                <a class="card-link" href="https://www.standard.co.uk/homesandproperty/house-prices-fall-london-flat-property-mortgages-b1309266.html" target="_blank" rel="noopener noreferrer">
-                    <article class="card">
-                        <div>
-                        <img class="story-card-img" src="https://static.standard.co.uk/2026/12/16/19/29/Map-Section-Border-Design-(14).png?width=1200&amp;auto=webp&amp;crop=3%3A2" alt="Full scale of house price slump across London revealed - what’s happening in your borough?" loading="lazy" onerror="this.style.display='none'">
-                            <div class="meta-row">
-                                <span class="outlet-tag">Evening Standard</span>
-                                <span class="date">2026-12-16</span>
-                            </div>
-                            <h3 class="headline-title">Full scale of house price slump across London revealed - what’s happening in your borough?</h3>
-                        <p>In Inner London, £46,000 wiped off average property price in a year</p>
-                        </div>
-                    </article>
-                </a>
-                <a class="story-video-link" href="videos.html?story=Full%20scale%20of%20house%20price%20slump%20across%20London%20revealed%20-%20what%E2%80%99s%20happening%20in%20your%20borough%3F&amp;source=Evening%20Standard">Find related video coverage</a>
-            </div>
-            <div class="story-card-wrap">
-                <a class="card-link" href="https://www.standard.co.uk/news/london/tower-hill-station-evacuated-snack-bar-fire-b1309307.html" target="_blank" rel="noopener noreferrer">
-                    <article class="card">
-                        <div>
-                        <img class="story-card-img" src="https://static.standard.co.uk/2026/12/16/17/25/tower-hill-fire-8eed5ce2.png?width=1200&amp;auto=webp&amp;crop=3%3A2" alt="Tower Hill station evacuated after snack bar catches fire outside entrance" loading="lazy" onerror="this.style.display='none'">
-                            <div class="meta-row">
-                                <span class="outlet-tag">Evening Standard</span>
-                                <span class="date">2026-12-16</span>
-                            </div>
-                            <h3 class="headline-title">Tower Hill station evacuated after snack bar catches fire outside entrance</h3>
-                        <p>Thick smoke drifted towards neighbouring Fenchurch Street station after the blaze broke out around 4pm on Wednesday</p>
-                        </div>
-                    </article>
-                </a>
-                <a class="story-video-link" href="videos.html?story=Tower%20Hill%20station%20evacuated%20after%20snack%20bar%20catches%20fire%20outside%20entrance&amp;source=Evening%20Standard">Find related video coverage</a>
-            </div>
-            <div class="story-card-wrap">
-                <a class="card-link" href="https://www.theguardian.com/environment/2026/dec/16/how-londons-foxes-learned-to-outfox-their-country-cousins-and-urban-rivals" target="_blank" rel="noopener noreferrer">
-                    <article class="card">
-                        <div>
-                        <img class="story-card-img" src="https://i.guim.co.uk/img/media/713058a493eaf4eedeceb9e18ddc29ff68d9c88c/534_0_3330_2664/master/3330.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=847b3d43c3791ee4923f082d9a472c44" alt="How London’s foxes learned to outfox their country cousins and urban rivals" loading="lazy" onerror="this.style.display='none'">
-                            <div class="meta-row">
-                                <span class="outlet-tag">The Guardian London</span>
-                                <span class="date">2026-12-16</span>
-                            </div>
-                            <h3 class="headline-title">How London’s foxes learned to outfox their country cousins and urban rivals</h3>
-                        <p>City residents are familiar with confident urban colonies – and now a study proves their resourcefulness and ingenuity Foxes are no newcomers to London, having colonised the...</p>
-                        </div>
-                    </article>
-                </a>
-                <a class="story-video-link" href="videos.html?story=How%20London%E2%80%99s%20foxes%20learned%20to%20outfox%20their%20country%20cousins%20and%20urban%20rivals&amp;source=The%20Guardian%20London">Find related video coverage</a>
-            </div>
-            <div class="story-card-wrap">
-                <a class="card-link" href="https://www.theguardian.com/uk-news/2026/dec/16/far-flung-myths-of-sharia-law-in-london" target="_blank" rel="noopener noreferrer">
-                    <article class="card">
-                        <div>
-                        <img class="story-card-img" src="https://i.guim.co.uk/img/media/7d4d6ce5e67c26ba7aa0332a3ece56c37958f138/903_386_3974_3179/master/3974.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=f767c8d48c13e92d1ed945eb3fdcfcec" alt="Far-flung myths of sharia law in London | Brief letters" loading="lazy" onerror="this.style.display='none'">
-                            <div class="meta-row">
-                                <span class="outlet-tag">The Guardian London</span>
-                                <span class="date">2026-12-16</span>
-                            </div>
-                            <h3 class="headline-title">Far-flung myths of sharia law in London | Brief letters</h3>
-                        <p>Capital campaign | Two Burnhams? | Private v public | Made in China patriotism | Postcode lottery Sadiq Khan’s campaign has much to do to dispel these ridiculous myths about...</p>
-                        </div>
-                    </article>
-                </a>
-                <a class="story-video-link" href="videos.html?story=Far-flung%20myths%20of%20sharia%20law%20in%20London%20%7C%20Brief%20letters&amp;source=The%20Guardian%20London">Find related video coverage</a>
-            </div>
-            <div class="story-card-wrap">
-                <a class="card-link" href="https://www.standard.co.uk/news/london/tube-strikes-rmt-transport-for-london-business-chiefs-b1309282.html" target="_blank" rel="noopener noreferrer">
-                    <article class="card">
-                        <div>
-                            <div class="meta-row">
-                                <span class="outlet-tag">Evening Standard</span>
-                                <span class="date">2026-12-16</span>
-                            </div>
-                            <h3 class="headline-title">Tube strikes called off but ‘damage already done’ say London business chiefs</h3>
-                        <p>Hospitality and retail chiefs say the uncertainty around the strike action has already cost businesses in the lead-up to Christmas</p>
-                        </div>
-                    </article>
-                </a>
-                <a class="story-video-link" href="videos.html?story=Tube%20strikes%20called%20off%20but%20%E2%80%98damage%20already%20done%E2%80%99%20say%20London%20business%20chiefs&amp;source=Evening%20Standard">Find related video coverage</a>
-            </div>
-            <div class="story-card-wrap">
-                <a class="card-link" href="https://www.bbc.co.uk/news/articles/cq702ppk28x2o?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener noreferrer">
-                    <article class="card">
-                        <div>
-                        <img class="story-card-img" src="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5673/live/d4b1e140-f960-11f1-9ec6-e95abe20823b.jpg" alt="Man with dementia killed wife with stick, jury finds" loading="lazy" onerror="this.style.display='none'">
-                            <div class="meta-row">
-                                <span class="outlet-tag">BBC London</span>
-                                <span class="date">2026-12-16</span>
-                            </div>
-                            <h3 class="headline-title">Man with dementia killed wife with stick, jury finds</h3>
-                        <p>Michael Murphy was convicted following a two-day trial of facts at the Old Bailey.</p>
-                        </div>
-                    </article>
-                </a>
-                <a class="story-video-link" href="videos.html?story=Man%20with%20dementia%20killed%20wife%20with%20stick%2C%20jury%20finds&amp;source=BBC%20London">Find related video coverage</a>
-            </div>
-            <div class="story-card-wrap">
-                <a class="card-link" href="https://www.theguardian.com/uk-news/2026/dec/16/triangle-playground-kennington-south-london-football-pitch-loss" target="_blank" rel="noopener noreferrer">
-                    <article class="card">
-                        <div>
-                        <img class="story-card-img" src="https://i.guim.co.uk/img/media/a73d6cb16af52d5d1e5973d92d2b9c73ad3d8d90/650_0_6355_5083/master/6355.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=f0dcdb9e584baa71187142bb47006290" alt="‘It’s a support system’: Duchy of Cornwall housing plans leave families fearing for south London football pitch" loading="lazy" onerror="this.style.display='none'">
-                            <div class="meta-row">
-                                <span class="outlet-tag">The Guardian London</span>
-                                <span class="date">2026-12-16</span>
-                            </div>
-                            <h3 class="headline-title">‘It’s a support system’: Duchy of Cornwall housing plans leave families fearing for south London football pitch</h3>
-                        <p>Parents oppose plan to build 300 homes next to Triangle playground in Kennington One of the oldest and smallest adventure playgrounds in the country is set to lose its football...</p>
-                        </div>
-                    </article>
-                </a>
-                <a class="story-video-link" href="videos.html?story=%E2%80%98It%E2%80%99s%20a%20support%20system%E2%80%99%3A%20Duchy%20of%20Cornwall%20housing%20plans%20leave%20families%20fearing%20for%20south%20London%20football%20pitch&amp;source=The%20Guardian%20London">Find related video coverage</a>
-            </div>
-            <div class="story-card-wrap">
-                <a class="card-link" href="https://www.bbc.co.uk/news/articles/cmy5xqq79yq2o?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener noreferrer">
-                    <article class="card">
-                        <div>
-                        <img class="story-card-img" src="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3c03/live/586ca070-ecd1-11f1-a094-5fdc692f3e33.jpg" alt="London&#x27;s miners: Drilling HS2 tunnels beneath the capital" loading="lazy" onerror="this.style.display='none'">
-                            <div class="meta-row">
-                                <span class="outlet-tag">BBC London</span>
-                                <span class="date">2026-12-16</span>
-                            </div>
-                            <h3 class="headline-title">London&#x27;s miners: Drilling HS2 tunnels beneath the capital</h3>
-                        <p>Meet the workers building the tunnels between Old Oak Common and Euston.</p>
-                        </div>
-                    </article>
-                </a>
-                <a class="story-video-link" href="videos.html?story=London%27s%20miners%3A%20Drilling%20HS2%20tunnels%20beneath%20the%20capital&amp;source=BBC%20London">Find related video coverage</a>
-            </div>
-            <div class="story-card-wrap">
-                <a class="card-link" href="https://www.bbc.co.uk/news/articles/cqdjvv8zgrzdo?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener noreferrer">
-                    <article class="card">
-                        <div>
-                        <img class="story-card-img" src="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e22f/live/9d26c050-f7e5-11f1-a11e-7d1d67700488.jpg" alt="West Ham co-owner Sullivan faces new sexual misconduct claims" loading="lazy" onerror="this.style.display='none'">
-                            <div class="meta-row">
-                                <span class="outlet-tag">BBC London</span>
-                                <span class="date">2026-12-15</span>
-                            </div>
-                            <h3 class="headline-title">West Ham co-owner Sullivan faces new sexual misconduct claims</h3>
-                        <p>The women accuse the billionaire businessman of sexual abuse and predatory behaviour - claims he denies.</p>
-                        </div>
-                    </article>
-                </a>
-                <a class="story-video-link" href="videos.html?story=West%20Ham%20co-owner%20Sullivan%20faces%20new%20sexual%20misconduct%20claims&amp;source=BBC%20London">Find related video coverage</a>
-            </div>
+            <p class="feed-status">No stories loaded for London &amp; South East.</p>
         </div>
     </div>
 
     <div class="region-section" id="scotland">
         <div class="region-header">Scotland</div>
         <div class="stories-grid" id="scotland-grid">
-            <div class="story-card-wrap">
-                <a class="card-link" href="https://www.bbc.co.uk/news/articles/cm62pyx06pg1o?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener noreferrer">
-                    <article class="card">
-                        <div>
-                        <img class="story-card-img" src="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/fffa/live/0d2a39c0-f95a-11f1-b36e-f5b06db2f034.png" alt="&#x27;Tragic&#x27; deaths took place at NHS Grampian despite warnings, MSPs told" loading="lazy" onerror="this.style.display='none'">
-                            <div class="meta-row">
-                                <span class="outlet-tag">BBC Scotland</span>
-                                <span class="date">2026-12-16</span>
-                            </div>
-                            <h3 class="headline-title">&#x27;Tragic&#x27; deaths took place at NHS Grampian despite warnings, MSPs told</h3>
-                        <p>A senior surgeon says it was common knowledge that a unit at the Aberdeen Royal Infirmary was dysfunctional.</p>
-                        </div>
-                    </article>
-                </a>
-                <a class="story-video-link" href="videos.html?story=%27Tragic%27%20deaths%20took%20place%20at%20NHS%20Grampian%20despite%20warnings%2C%20MSPs%20told&amp;source=BBC%20Scotland">Find related video coverage</a>
-            </div>
-            <div class="story-card-wrap">
-                <a class="card-link" href="https://www.bbc.co.uk/news/articles/cx7v2p2zj851o?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener noreferrer">
-                    <article class="card">
-                        <div>
-                        <img class="story-card-img" src="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f354/live/0ddac640-f974-11f1-b462-6bbda1ac84cb.jpg" alt="Clubs set to agree £220m Scottish Premiership TV rights deal" loading="lazy" onerror="this.style.display='none'">
-                            <div class="meta-row">
-                                <span class="outlet-tag">BBC Scotland</span>
-                                <span class="date">2026-12-16</span>
-                            </div>
-                            <h3 class="headline-title">Clubs set to agree £220m Scottish Premiership TV rights deal</h3>
-                        <p>Clubs could agree to the proposed six-year agreement with Sky Sports and Premier Sports in the coming days.</p>
-                        </div>
-                    </article>
-                </a>
-                <a class="story-video-link" href="videos.html?story=Clubs%20set%20to%20agree%20%C2%A3220m%20Scottish%20Premiership%20TV%20rights%20deal&amp;source=BBC%20Scotland">Find related video coverage</a>
-            </div>
-            <div class="story-card-wrap">
-                <a class="card-link" href="https://www.theguardian.com/politics/live/2026/dec/16/kemi-badenoch-conservatives-andy-burnham-bbc-licence-fee-uk-labour-pmqs-politics-latest-news" target="_blank" rel="noopener noreferrer">
-                    <article class="card">
-                        <div>
-                        <img class="story-card-img" src="https://i.guim.co.uk/img/media/a0fd76d99354071a2608c1b4eff13550d86946c6/817_635_3556_2844/master/3556.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=a5eebfca24da0ff50b52a538c68df280" alt="UK politics: New BBC licence fee will be £100 for poorer households and HQ should move out of London, Nandy says – as it happened" loading="lazy" onerror="this.style.display='none'">
-                            <div class="meta-row">
-                                <span class="outlet-tag">The Guardian Scotland</span>
-                                <span class="date">2026-12-16</span>
-                            </div>
-                            <h3 class="headline-title">UK politics: New BBC licence fee will be £100 for poorer households and HQ should move out of London, Nandy says – as it happened</h3>
-                        <p>The culture secretary says, with the exception of the chair who is appointed by the government, the BBC will no longer have political appointees on its board Andy Burnham’s...</p>
-                        </div>
-                    </article>
-                </a>
-                <a class="story-video-link" href="videos.html?story=UK%20politics%3A%20New%20BBC%20licence%20fee%20will%20be%20%C2%A3100%20for%20poorer%20households%20and%20HQ%20should%20move%20out%20of%20London%2C%20Nandy%20says%20%E2%80%93%20as%20it%20happened&amp;source=The%20Guardian%20Scotland">Find related video coverage</a>
-            </div>
-            <div class="story-card-wrap">
-                <a class="card-link" href="https://www.scotsman.com/news/politics/scots-labour-mps-urged-to-stop-720k-households-being-hit-by-bbc-poll-tax-9510911" target="_blank" rel="noopener noreferrer">
-                    <article class="card">
-                        <div>
-                        <img class="story-card-img" src="https://www.scotsman.com/jpim-static/image/2026/12/08/08/cs-8ec71dfb-3cae-4bfd-a654-afd16e96608d.jpg?width=1200&amp;auto=webp&amp;crop=3%3A2" alt="Scots Labour MPs urged to stop 720k households being hit by BBC ‘poll tax’" loading="lazy" onerror="this.style.display='none'">
-                            <div class="meta-row">
-                                <span class="outlet-tag">The Scotsman</span>
-                                <span class="date">2026-12-16</span>
-                            </div>
-                            <h3 class="headline-title">Scots Labour MPs urged to stop 720k households being hit by BBC ‘poll tax’</h3>
-                        <p>The SNP has urged Scots Labour leader Michael Marra to whip his 37 MPs to vote against the mandatory £150 payment for every household when it comes to the Commons.</p>
-                        </div>
-                    </article>
-                </a>
-                <a class="story-video-link" href="videos.html?story=Scots%20Labour%20MPs%20urged%20to%20stop%20720k%20households%20being%20hit%20by%20BBC%20%E2%80%98poll%20tax%E2%80%99&amp;source=The%20Scotsman">Find related video coverage</a>
-            </div>
-            <div class="story-card-wrap">
-                <a class="card-link" href="https://www.bbc.co.uk/news/articles/cr15ej1v993po?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener noreferrer">
-                    <article class="card">
-                        <div>
-                        <img class="story-card-img" src="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/822d/live/fa73e3d0-f968-11f1-a177-cdd300155b36.jpg" alt="Two arrested over hit-and-run death of social media influencer" loading="lazy" onerror="this.style.display='none'">
-                            <div class="meta-row">
-                                <span class="outlet-tag">BBC Scotland</span>
-                                <span class="date">2026-12-16</span>
-                            </div>
-                            <h3 class="headline-title">Two arrested over hit-and-run death of social media influencer</h3>
-                        <p>Peter Yuill was a self-styled survivalist who posted videos on social media under the name Scottish Survival Expert.</p>
-                        </div>
-                    </article>
-                </a>
-                <a class="story-video-link" href="videos.html?story=Two%20arrested%20over%20hit-and-run%20death%20of%20social%20media%20influencer&amp;source=BBC%20Scotland">Find related video coverage</a>
-            </div>
-            <div class="story-card-wrap">
-                <a class="card-link" href="https://www.scotsman.com/news/transport/future-of-north-coast-500-promoters-in-doubt-after-entire-staff-face-redundancy-9510755" target="_blank" rel="noopener noreferrer">
-                    <article class="card">
-                        <div>
-                        <img class="story-card-img" src="https://www.scotsman.com/jpim-static/image/2026/06/02/7/30/The-Kylesku-bridge-on-the-North-Coast-500-north-of-Lochinver.jpeg?width=1200&amp;auto=webp&amp;trim=0%2C0%2C0%2C0" alt="Future of North Coast 500 promoters in doubt after entire staff face redundancy" loading="lazy" onerror="this.style.display='none'">
-                            <div class="meta-row">
-                                <span class="outlet-tag">The Scotsman</span>
-                                <span class="date">2026-12-16</span>
-                            </div>
-                            <h3 class="headline-title">Future of North Coast 500 promoters in doubt after entire staff face redundancy</h3>
-                        <p>Firm to be ”consolidated” into parent company</p>
-                        </div>
-                    </article>
-                </a>
-                <a class="story-video-link" href="videos.html?story=Future%20of%20North%20Coast%20500%20promoters%20in%20doubt%20after%20entire%20staff%20face%20redundancy&amp;source=The%20Scotsman">Find related video coverage</a>
-            </div>
-            <div class="story-card-wrap">
-                <a class="card-link" href="https://www.theguardian.com/business/2026/dec/16/great-britain-grid-operator-neseo-to-scrap-bosses-bonuses" target="_blank" rel="noopener noreferrer">
-                    <article class="card">
-                        <div>
-                        <img class="story-card-img" src="https://i.guim.co.uk/img/media/4f9eab1c1f81050e4c4568005f7892ac4a5ac7c9/0_29_2348_1878/master/2348.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=7548463111d8096dc63738cb623cb9b9" alt="Great Britain’s crisis-hit grid operator to scrap bonuses for bosses" loading="lazy" onerror="this.style.display='none'">
-                            <div class="meta-row">
-                                <span class="outlet-tag">The Guardian Scotland</span>
-                                <span class="date">2026-12-16</span>
-                            </div>
-                            <h3 class="headline-title">Great Britain’s crisis-hit grid operator to scrap bonuses for bosses</h3>
-                        <p>Neso chair says top executives will not get payouts for this year after damning investigation into control room claims The executives in charge of keeping Great Britain’s...</p>
-                        </div>
-                    </article>
-                </a>
-                <a class="story-video-link" href="videos.html?story=Great%20Britain%E2%80%99s%20crisis-hit%20grid%20operator%20to%20scrap%20bonuses%20for%20bosses&amp;source=The%20Guardian%20Scotland">Find related video coverage</a>
-            </div>
-            <div class="story-card-wrap">
-                <a class="card-link" href="https://www.scotsman.com/news/crime/two-arrested-after-outdoor-influencer-peter-yuill-killed-in-crash-9510092" target="_blank" rel="noopener noreferrer">
-                    <article class="card">
-                        <div>
-                        <img class="story-card-img" src="https://www.scotsman.com/jpim-static/image/2026/12/16/15/39/01M9ZMTH5C4GEHSFNAD2PQJ75V.jpeg?width=1200&amp;auto=webp&amp;trim=0%2C527%2C0%2C70" alt="Two arrested after outdoor influencer Peter Yuill killed in crash" loading="lazy" onerror="this.style.display='none'">
-                            <div class="meta-row">
-                                <span class="outlet-tag">The Scotsman</span>
-                                <span class="date">2026-12-16</span>
-                            </div>
-                            <h3 class="headline-title">Two arrested after outdoor influencer Peter Yuill killed in crash</h3>
-                        <p>The 39-year-old was pronounced dead at the scene following the incident in Lindsay Drive in Kilmarnock, East Ayrshire, at around 9.40pm on Tuesday. His relatives are aware.</p>
-                        </div>
-                    </article>
-                </a>
-                <a class="story-video-link" href="videos.html?story=Two%20arrested%20after%20outdoor%20influencer%20Peter%20Yuill%20killed%20in%20crash&amp;source=The%20Scotsman">Find related video coverage</a>
-            </div>
-            <div class="story-card-wrap">
-                <a class="card-link" href="https://www.theguardian.com/society/2026/dec/16/deepfake-ai-slop-new-terms-british-sign-language" target="_blank" rel="noopener noreferrer">
-                    <article class="card">
-                        <div>
-                        <img class="story-card-img" src="https://i.guim.co.uk/img/media/675d5abdec6b3c036e504e7b9fec32795c22ccf4/53_0_425_340/master/425.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=b1c1ea9c07b98d477d9e971a2c3d758a" alt="‘Deepfake’ and ‘AI slop’ among new terms added to British Sign Language" loading="lazy" onerror="this.style.display='none'">
-                            <div class="meta-row">
-                                <span class="outlet-tag">The Guardian Scotland</span>
-                                <span class="date">2026-12-16</span>
-                            </div>
-                            <h3 class="headline-title">‘Deepfake’ and ‘AI slop’ among new terms added to British Sign Language</h3>
-                        <p>Team behind 100 new AI-related signs hope they will give deaf people greater ability to discuss the technology “Deepfake”, “AI slop” and “machine learning” have been added as...</p>
-                        </div>
-                    </article>
-                </a>
-                <a class="story-video-link" href="videos.html?story=%E2%80%98Deepfake%E2%80%99%20and%20%E2%80%98AI%20slop%E2%80%99%20among%20new%20terms%20added%20to%20British%20Sign%20Language&amp;source=The%20Guardian%20Scotland">Find related video coverage</a>
-            </div>
+            <p class="feed-status">No stories loaded for Scotland.</p>
         </div>
     </div>
 
     <div class="region-section" id="wales">
         <div class="region-header">Wales</div>
         <div class="stories-grid" id="wales-grid">
-            <div class="story-card-wrap">
-                <a class="card-link" href="https://www.walesonline.co.uk/news/politics/controversial-holiday-homes-rule-relaxed-35064981" target="_blank" rel="noopener noreferrer">
-                    <article class="card">
-                        <div>
-                        <img class="story-card-img" src="https://i2-prod.dailypost.co.uk/whats-on/article34867307.ece/ALTERNATES/s98/0_JS423470575.jpg" alt="Controversial holiday homes rule to be relaxed by Welsh Government" loading="lazy" onerror="this.style.display='none'">
-                            <div class="meta-row">
-                                <span class="outlet-tag">WalesOnline</span>
-                                <span class="date">2026-12-16</span>
-                            </div>
-                            <h3 class="headline-title">Controversial holiday homes rule to be relaxed by Welsh Government</h3>
-                        <p>Tourism businesses had said the 182-day occupancy rule was devastating their industry</p>
-                        </div>
-                    </article>
-                </a>
-                <a class="story-video-link" href="videos.html?story=Controversial%20holiday%20homes%20rule%20to%20be%20relaxed%20by%20Welsh%20Government&amp;source=WalesOnline">Find related video coverage</a>
-            </div>
-            <div class="story-card-wrap">
-                <a class="card-link" href="https://www.walesonline.co.uk/news/wales-news/man-denies-murder-teenagers-newport-35064848" target="_blank" rel="noopener noreferrer">
-                    <article class="card">
-                        <div>
-                        <img class="story-card-img" src="https://i2-prod.walesonline.co.uk/incoming/article34330282.ece/ALTERNATES/s98/1_BFR_110526_JoshuaWilliams.jpg" alt="Man denies murder of teenagers in Newport" loading="lazy" onerror="this.style.display='none'">
-                            <div class="meta-row">
-                                <span class="outlet-tag">WalesOnline</span>
-                                <span class="date">2026-12-16</span>
-                            </div>
-                            <h3 class="headline-title">Man denies murder of teenagers in Newport</h3>
-                        <p>Joshua Williams, 35, along with Terrell Case, 19, is charged with the murders of Jaydon Bowyer, 19, and Ta-Shay Canoville, 16, who died after being hit by a BMW while riding a...</p>
-                        </div>
-                    </article>
-                </a>
-                <a class="story-video-link" href="videos.html?story=Man%20denies%20murder%20of%20teenagers%20in%20Newport&amp;source=WalesOnline">Find related video coverage</a>
-            </div>
-            <div class="story-card-wrap">
-                <a class="card-link" href="https://www.walesonline.co.uk/news/wales-news/wales-breaking-news-plus-weather-35061294" target="_blank" rel="noopener noreferrer">
-                    <article class="card">
-                        <div>
-                        <img class="story-card-img" src="https://i2-prod.walesonline.co.uk/incoming/article27776660.ece/ALTERNATES/s98/1_LIVE-blog.jpg" alt="Wales breaking news plus weather and traffic updates (Wednesday, December 16)" loading="lazy" onerror="this.style.display='none'">
-                            <div class="meta-row">
-                                <span class="outlet-tag">WalesOnline</span>
-                                <span class="date">2026-12-16</span>
-                            </div>
-                            <h3 class="headline-title">Wales breaking news plus weather and traffic updates (Wednesday, December 16)</h3>
-                        <p>All of the latest news from across Wales and further afield</p>
-                        </div>
-                    </article>
-                </a>
-                <a class="story-video-link" href="videos.html?story=Wales%20breaking%20news%20plus%20weather%20and%20traffic%20updates%20%28Wednesday%2C%20December%2016%29&amp;source=WalesOnline">Find related video coverage</a>
-            </div>
-            <div class="story-card-wrap">
-                <a class="card-link" href="https://www.theguardian.com/politics/live/2026/dec/16/kemi-badenoch-conservatives-andy-burnham-bbc-licence-fee-uk-labour-pmqs-politics-latest-news" target="_blank" rel="noopener noreferrer">
-                    <article class="card">
-                        <div>
-                        <img class="story-card-img" src="https://i.guim.co.uk/img/media/a0fd76d99354071a2608c1b4eff13550d86946c6/817_635_3556_2844/master/3556.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=a5eebfca24da0ff50b52a538c68df280" alt="UK politics: New BBC licence fee will be £100 for poorer households and HQ should move out of London, Nandy says – as it happened" loading="lazy" onerror="this.style.display='none'">
-                            <div class="meta-row">
-                                <span class="outlet-tag">The Guardian Wales</span>
-                                <span class="date">2026-12-16</span>
-                            </div>
-                            <h3 class="headline-title">UK politics: New BBC licence fee will be £100 for poorer households and HQ should move out of London, Nandy says – as it happened</h3>
-                        <p>The culture secretary says, with the exception of the chair who is appointed by the government, the BBC will no longer have political appointees on its board Andy Burnham’s...</p>
-                        </div>
-                    </article>
-                </a>
-                <a class="story-video-link" href="videos.html?story=UK%20politics%3A%20New%20BBC%20licence%20fee%20will%20be%20%C2%A3100%20for%20poorer%20households%20and%20HQ%20should%20move%20out%20of%20London%2C%20Nandy%20says%20%E2%80%93%20as%20it%20happened&amp;source=The%20Guardian%20Wales">Find related video coverage</a>
-            </div>
-            <div class="story-card-wrap">
-                <a class="card-link" href="https://www.bbc.co.uk/news/articles/cwdr184zpe7no?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener noreferrer">
-                    <article class="card">
-                        <div>
-                        <img class="story-card-img" src="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/92ab/live/8db0ede0-f93d-11f1-a11e-7d1d67700488.png" alt="Plaid Cymru agrees £200m deal with Labour to get Welsh budget through Senedd" loading="lazy" onerror="this.style.display='none'">
-                            <div class="meta-row">
-                                <span class="outlet-tag">BBC Wales</span>
-                                <span class="date">2026-12-16</span>
-                            </div>
-                            <h3 class="headline-title">Plaid Cymru agrees £200m deal with Labour to get Welsh budget through Senedd</h3>
-                        <p>Welsh Labour&#x27;s leader said his party&#x27;s agreement with the government would put &quot;money in people&#x27;s pockets&quot;.</p>
-                        </div>
-                    </article>
-                </a>
-                <a class="story-video-link" href="videos.html?story=Plaid%20Cymru%20agrees%20%C2%A3200m%20deal%20with%20Labour%20to%20get%20Welsh%20budget%20through%20Senedd&amp;source=BBC%20Wales">Find related video coverage</a>
-            </div>
-            <div class="story-card-wrap">
-                <a class="card-link" href="https://www.bbc.co.uk/news/articles/c5pv9ge3lkm8o?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener noreferrer">
-                    <article class="card">
-                        <div>
-                        <img class="story-card-img" src="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ee01/live/a99b1eb0-f963-11f1-86f1-6bc2a33d8627.jpg" alt="Tax rules for holiday homes in Wales to be relaxed" loading="lazy" onerror="this.style.display='none'">
-                            <div class="meta-row">
-                                <span class="outlet-tag">BBC Wales</span>
-                                <span class="date">2026-12-16</span>
-                            </div>
-                            <h3 class="headline-title">Tax rules for holiday homes in Wales to be relaxed</h3>
-                        <p>Threshold for self-catering properties to pay for business rates, rather than council tax, is cut.</p>
-                        </div>
-                    </article>
-                </a>
-                <a class="story-video-link" href="videos.html?story=Tax%20rules%20for%20holiday%20homes%20in%20Wales%20to%20be%20relaxed&amp;source=BBC%20Wales">Find related video coverage</a>
-            </div>
-            <div class="story-card-wrap">
-                <a class="card-link" href="https://www.bbc.co.uk/news/articles/cw8dvznpd19yo?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener noreferrer">
-                    <article class="card">
-                        <div>
-                        <img class="story-card-img" src="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d13b/live/50361540-f969-11f1-8195-9b194497d3ab.jpg" alt="Banksy reveals he&#x27;s behind smiley yellow balloon artwork in Wales" loading="lazy" onerror="this.style.display='none'">
-                            <div class="meta-row">
-                                <span class="outlet-tag">BBC Wales</span>
-                                <span class="date">2026-12-16</span>
-                            </div>
-                            <h3 class="headline-title">Banksy reveals he&#x27;s behind smiley yellow balloon artwork in Wales</h3>
-                        <p>The artwork, which Banksy has named &quot;the office party&quot;, has appeared in Skinner Street in Newport.</p>
-                        </div>
-                    </article>
-                </a>
-                <a class="story-video-link" href="videos.html?story=Banksy%20reveals%20he%27s%20behind%20smiley%20yellow%20balloon%20artwork%20in%20Wales&amp;source=BBC%20Wales">Find related video coverage</a>
-            </div>
-            <div class="story-card-wrap">
-                <a class="card-link" href="https://www.theguardian.com/business/2026/dec/16/great-britain-grid-operator-neseo-to-scrap-bosses-bonuses" target="_blank" rel="noopener noreferrer">
-                    <article class="card">
-                        <div>
-                        <img class="story-card-img" src="https://i.guim.co.uk/img/media/4f9eab1c1f81050e4c4568005f7892ac4a5ac7c9/0_29_2348_1878/master/2348.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=7548463111d8096dc63738cb623cb9b9" alt="Great Britain’s crisis-hit grid operator to scrap bonuses for bosses" loading="lazy" onerror="this.style.display='none'">
-                            <div class="meta-row">
-                                <span class="outlet-tag">The Guardian Wales</span>
-                                <span class="date">2026-12-16</span>
-                            </div>
-                            <h3 class="headline-title">Great Britain’s crisis-hit grid operator to scrap bonuses for bosses</h3>
-                        <p>Neso chair says top executives will not get payouts for this year after damning investigation into control room claims The executives in charge of keeping Great Britain’s...</p>
-                        </div>
-                    </article>
-                </a>
-                <a class="story-video-link" href="videos.html?story=Great%20Britain%E2%80%99s%20crisis-hit%20grid%20operator%20to%20scrap%20bonuses%20for%20bosses&amp;source=The%20Guardian%20Wales">Find related video coverage</a>
-            </div>
-            <div class="story-card-wrap">
-                <a class="card-link" href="https://www.theguardian.com/uk-news/2026/dec/16/welsh-health-board-criticised-over-serious-failings-contributed-to-two-deaths" target="_blank" rel="noopener noreferrer">
-                    <article class="card">
-                        <div>
-                        <img class="story-card-img" src="https://i.guim.co.uk/img/media/34d8d37fdb32e4283b85e9c4337c34706d35681a/13_0_1255_1004/master/1255.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=28e1c8de17a3d4fe99f7c304910ffb8f" alt="Welsh health board criticised over ‘serious failings’ that contributed to two deaths" loading="lazy" onerror="this.style.display='none'">
-                            <div class="meta-row">
-                                <span class="outlet-tag">The Guardian Wales</span>
-                                <span class="date">2026-12-16</span>
-                            </div>
-                            <h3 class="headline-title">Welsh health board criticised over ‘serious failings’ that contributed to two deaths</h3>
-                        <p>Public services ombudsman report raises concerns over patient care at Betsi Cadwaladr University health board A Welsh health board, one of the most troubled in the UK, has been...</p>
-                        </div>
-                    </article>
-                </a>
-                <a class="story-video-link" href="videos.html?story=Welsh%20health%20board%20criticised%20over%20%E2%80%98serious%20failings%E2%80%99%20that%20contributed%20to%20two%20deaths&amp;source=The%20Guardian%20Wales">Find related video coverage</a>
-            </div>
+            <p class="feed-status">No stories loaded for Wales.</p>
         </div>
     </div>
 
@@ -913,520 +410,28 @@
     <div class="region-section" id="northern-ireland">
         <div class="region-header">Northern Ireland</div>
         <div class="stories-grid" id="northern-ireland-grid">
-            <div class="story-card-wrap">
-                <a class="card-link" href="https://www.belfastlive.co.uk/news/bomb-transported-lurgan-police-station-35065966" target="_blank" rel="noopener noreferrer">
-                    <article class="card">
-                        <div>
-                        <img class="story-card-img" src="https://i2-prod.belfastlive.co.uk/incoming/article34263188.ece/ALTERNATES/s98/0_Lurgan-Alert-008.jpg" alt="Bomb transported to Lurgan Police Station in hijacked pizza delivery car intended to kill" loading="lazy" onerror="this.style.display='none'">
-                            <div class="meta-row">
-                                <span class="outlet-tag">Belfast Live</span>
-                                <span class="date">2026-12-16</span>
-                            </div>
-                            <h3 class="headline-title">Bomb transported to Lurgan Police Station in hijacked pizza delivery car intended to kill</h3>
-                        <p>A court was told DNA allegedly links failed plot to 48-year-old man</p>
-                        </div>
-                    </article>
-                </a>
-                <a class="story-video-link" href="videos.html?story=Bomb%20transported%20to%20Lurgan%20Police%20Station%20in%20hijacked%20pizza%20delivery%20car%20intended%20to%20kill&amp;source=Belfast%20Live">Find related video coverage</a>
-            </div>
-            <div class="story-card-wrap">
-                <a class="card-link" href="https://www.belfastlive.co.uk/news/uk-world-news/russell-brand-angry-wife-children-35066435" target="_blank" rel="noopener noreferrer">
-                    <article class="card">
-                        <div>
-                        <img class="story-card-img" src="https://i2-prod.birminghammail.co.uk/incoming/article35066470.ece/ALTERNATES/s98/0_Russell-Brand-court-case.jpg" alt="Russell Brand ‘angry’ as wife and children barred from Christmas prison visit" loading="lazy" onerror="this.style.display='none'">
-                            <div class="meta-row">
-                                <span class="outlet-tag">Belfast Live</span>
-                                <span class="date">2026-12-16</span>
-                            </div>
-                            <h3 class="headline-title">Russell Brand ‘angry’ as wife and children barred from Christmas prison visit</h3>
-                        <p>The disgraced former TV presenter is just a few weeks into his ten-and-a-half-year sentence at HMP Littlehey in Cambridgeshire after he was convicted of one count of rape and...</p>
-                        </div>
-                    </article>
-                </a>
-                <a class="story-video-link" href="videos.html?story=Russell%20Brand%20%E2%80%98angry%E2%80%99%20as%20wife%20and%20children%20barred%20from%20Christmas%20prison%20visit&amp;source=Belfast%20Live">Find related video coverage</a>
-            </div>
-            <div class="story-card-wrap">
-                <a class="card-link" href="https://www.belfastlive.co.uk/news/northern-ireland/northern-ireland-doctors-flu-vaccine-35063352" target="_blank" rel="noopener noreferrer">
-                    <article class="card">
-                        <div>
-                        <img class="story-card-img" src="https://i2-prod.belfastlive.co.uk/incoming/article35064070.ece/ALTERNATES/s98/0_GettyImages-1285926226.jpg" alt="Northern Ireland doctor&#x27;s flu vaccine plea as children hit hardest in pre-Christmas surge" loading="lazy" onerror="this.style.display='none'">
-                            <div class="meta-row">
-                                <span class="outlet-tag">Belfast Live</span>
-                                <span class="date">2026-12-16</span>
-                            </div>
-                            <h3 class="headline-title">Northern Ireland doctor&#x27;s flu vaccine plea as children hit hardest in pre-Christmas surge</h3>
-                        <p>It comes amid a 40% increase in emergency flu hospitalisations in the past week</p>
-                        </div>
-                    </article>
-                </a>
-                <a class="story-video-link" href="videos.html?story=Northern%20Ireland%20doctor%27s%20flu%20vaccine%20plea%20as%20children%20hit%20hardest%20in%20pre-Christmas%20surge&amp;source=Belfast%20Live">Find related video coverage</a>
-            </div>
-            <div class="story-card-wrap">
-                <a class="card-link" href="https://www.bbc.co.uk/news/articles/cw4gn1nlz717o?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener noreferrer">
-                    <article class="card">
-                        <div>
-                        <img class="story-card-img" src="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8f64/live/1dca0f20-f974-11f1-be5f-ddde268a644a.jpg" alt="NI-born former MP guilty of sexually assaulting staff member" loading="lazy" onerror="this.style.display='none'">
-                            <div class="meta-row">
-                                <span class="outlet-tag">BBC Northern Ireland</span>
-                                <span class="date">2026-12-16</span>
-                            </div>
-                            <h3 class="headline-title">NI-born former MP guilty of sexually assaulting staff member</h3>
-                        <p>Conor McGinn, 42, kissed and groped the woman at the Arts Theatre Club in Soho, London in 2022.</p>
-                        </div>
-                    </article>
-                </a>
-                <a class="story-video-link" href="videos.html?story=NI-born%20former%20MP%20guilty%20of%20sexually%20assaulting%20staff%20member&amp;source=BBC%20Northern%20Ireland">Find related video coverage</a>
-            </div>
-            <div class="story-card-wrap">
-                <a class="card-link" href="https://www.bbc.co.uk/news/articles/cmewveqw9zzzo?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener noreferrer">
-                    <article class="card">
-                        <div>
-                        <img class="story-card-img" src="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6e7d/live/3015e100-ba7b-11f1-a3ac-8dea81155b31.jpg" alt="Drumcree protest suspects identified by police rises to almost 100" loading="lazy" onerror="this.style.display='none'">
-                            <div class="meta-row">
-                                <span class="outlet-tag">BBC Northern Ireland</span>
-                                <span class="date">2026-12-16</span>
-                            </div>
-                            <h3 class="headline-title">Drumcree protest suspects identified by police rises to almost 100</h3>
-                        <p>The PSNI chief constable told the Northern Ireland Affairs Committee the policing bill for Drumcree was now calculated at £6m.</p>
-                        </div>
-                    </article>
-                </a>
-                <a class="story-video-link" href="videos.html?story=Drumcree%20protest%20suspects%20identified%20by%20police%20rises%20to%20almost%20100&amp;source=BBC%20Northern%20Ireland">Find related video coverage</a>
-            </div>
-            <div class="story-card-wrap">
-                <a class="card-link" href="https://www.bbc.co.uk/news/articles/ck1wrv1zd15vo?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener noreferrer">
-                    <article class="card">
-                        <div>
-                        <img class="story-card-img" src="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/92a5/live/80f093b0-68b7-11f1-8546-8f19e4fe30f4.jpg" alt="Stormont budget deal before Christmas remains uncertain, says O&#x27;Neill" loading="lazy" onerror="this.style.display='none'">
-                            <div class="meta-row">
-                                <span class="outlet-tag">BBC Northern Ireland</span>
-                                <span class="date">2026-12-16</span>
-                            </div>
-                            <h3 class="headline-title">Stormont budget deal before Christmas remains uncertain, says O&#x27;Neill</h3>
-                        <p>Talks have been taking place for months after Northern Ireland&#x27;s power-sharing executive failed to agree a budget, saying more help from London is needed.</p>
-                        </div>
-                    </article>
-                </a>
-                <a class="story-video-link" href="videos.html?story=Stormont%20budget%20deal%20before%20Christmas%20remains%20uncertain%2C%20says%20O%27Neill&amp;source=BBC%20Northern%20Ireland">Find related video coverage</a>
-            </div>
-            <div class="story-card-wrap">
-                <a class="card-link" href="https://www.theguardian.com/uk-news/2026/dec/08/the-men-behind-the-wire-is-a-song-that-now-seems-prophetic" target="_blank" rel="noopener noreferrer">
-                    <article class="card">
-                        <div>
-                        <img class="story-card-img" src="https://i.guim.co.uk/img/media/7395607cfea98dba1f72b0721c71ffedbada5842/37_0_2635_2108/master/2635.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=b5d07e60849a9da234d8bb687209d0fa" alt="The Men Behind the Wire is a song that now seems prophetic | Letters" loading="lazy" onerror="this.style.display='none'">
-                            <div class="meta-row">
-                                <span class="outlet-tag">The Guardian NI</span>
-                                <span class="date">2026-12-08</span>
-                            </div>
-                            <h3 class="headline-title">The Men Behind the Wire is a song that now seems prophetic | Letters</h3>
-                        <p>Readers respond to the news that an A-level student has been referred to the counter-terrorism programme Prevent after singing an Irish protest song I read with concern your...</p>
-                        </div>
-                    </article>
-                </a>
-                <a class="story-video-link" href="videos.html?story=The%20Men%20Behind%20the%20Wire%20is%20a%20song%20that%20now%20seems%20prophetic%20%7C%20Letters&amp;source=The%20Guardian%20NI">Find related video coverage</a>
-            </div>
-            <div class="story-card-wrap">
-                <a class="card-link" href="https://www.theguardian.com/uk-news/2026/dec/07/bomb-disposal-team-called-after-suspicious-package-sent-to-oxfordshire-barracks" target="_blank" rel="noopener noreferrer">
-                    <article class="card">
-                        <div>
-                        <img class="story-card-img" src="https://i.guim.co.uk/img/media/1443c139c4d16b4fbb0aacc579ebf2f0ec49bb9f/0_1_2907_2326/master/2907.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=3ef48f17ed62c59362fb7e9636b143a6" alt="Counter-terrorism police return to Oxfordshire barracks after more suspicious packages found" loading="lazy" onerror="this.style.display='none'">
-                            <div class="meta-row">
-                                <span class="outlet-tag">The Guardian NI</span>
-                                <span class="date">2026-12-07</span>
-                            </div>
-                            <h3 class="headline-title">Counter-terrorism police return to Oxfordshire barracks after more suspicious packages found</h3>
-                        <p>First package being investigated understood to be similar to explosive devices recently posted in Northern Ireland Two “suspicious” items are being examined after being found...</p>
-                        </div>
-                    </article>
-                </a>
-                <a class="story-video-link" href="videos.html?story=Counter-terrorism%20police%20return%20to%20Oxfordshire%20barracks%20after%20more%20suspicious%20packages%20found&amp;source=The%20Guardian%20NI">Find related video coverage</a>
-            </div>
-            <div class="story-card-wrap">
-                <a class="card-link" href="https://www.theguardian.com/world/2026/dec/06/tories-eu-european-convention-on-human-rights-labour" target="_blank" rel="noopener noreferrer">
-                    <article class="card">
-                        <div>
-                        <img class="story-card-img" src="https://i.guim.co.uk/img/media/d860df48a2a926f83c72d3e5787e99521fbc4807/1225_0_6112_4891/master/6112.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=e4ee8f5d1053c330c5acba32cf89287f" alt="Tories risk throwing grenade at UK-EU relations with plan to leave ECHR, says Labour" loading="lazy" onerror="this.style.display='none'">
-                            <div class="meta-row">
-                                <span class="outlet-tag">The Guardian NI</span>
-                                <span class="date">2026-12-06</span>
-                            </div>
-                            <h3 class="headline-title">Tories risk throwing grenade at UK-EU relations with plan to leave ECHR, says Labour</h3>
-                        <p>Exclusive: EU minister to say Badenoch’s plan could undermine Good Friday agreement as MPs vote on EU deal Kemi Badenoch risks undermining the Good Friday agreement with her...</p>
-                        </div>
-                    </article>
-                </a>
-                <a class="story-video-link" href="videos.html?story=Tories%20risk%20throwing%20grenade%20at%20UK-EU%20relations%20with%20plan%20to%20leave%20ECHR%2C%20says%20Labour&amp;source=The%20Guardian%20NI">Find related video coverage</a>
-            </div>
+            <p class="feed-status">No stories loaded for Northern Ireland.</p>
         </div>
     </div>
 
     <div class="region-section" id="midlands">
         <div class="region-header">Midlands</div>
         <div class="stories-grid" id="midlands-grid">
-            <div class="story-card-wrap">
-                <a class="card-link" href="https://www.birminghammail.co.uk/news/midlands-news/knifeman-who-stabbed-victim-multiple-35066420" target="_blank" rel="noopener noreferrer">
-                    <article class="card">
-                        <div>
-                        <img class="story-card-img" src="https://i2-prod.birminghammail.co.uk/incoming/article35066444.ece/ALTERNATES/s98/0_Taylor-Warr.jpg" alt="Face of knifeman who stabbed victim multiple times in Brierley Hill flat" loading="lazy" onerror="this.style.display='none'">
-                            <div class="meta-row">
-                                <span class="outlet-tag">Birmingham Live</span>
-                                <span class="date">2026-12-16</span>
-                            </div>
-                            <h3 class="headline-title">Face of knifeman who stabbed victim multiple times in Brierley Hill flat</h3>
-                        <p>He stabbed a 24-year-old man in the chest inside a flat near Merry Hill shopping centre</p>
-                        </div>
-                    </article>
-                </a>
-                <a class="story-video-link" href="videos.html?story=Face%20of%20knifeman%20who%20stabbed%20victim%20multiple%20times%20in%20Brierley%20Hill%20flat&amp;source=Birmingham%20Live">Find related video coverage</a>
-            </div>
-            <div class="story-card-wrap">
-                <a class="card-link" href="https://www.bbc.co.uk/news/articles/cmzx9l2w4920o?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener noreferrer">
-                    <article class="card">
-                        <div>
-                        <img class="story-card-img" src="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/871e/live/df66ba40-f8fa-11f1-adb8-0dd6a3164cbe.jpg" alt="Man who plotted terror attacks jailed for 20 years" loading="lazy" onerror="this.style.display='none'">
-                            <div class="meta-row">
-                                <span class="outlet-tag">BBC England</span>
-                                <span class="date">2026-12-16</span>
-                            </div>
-                            <h3 class="headline-title">Man who plotted terror attacks jailed for 20 years</h3>
-                        <p>Ilyas Akhtar&#x27;s preparations had &quot;reached an advanced stage and were near completion&quot;, a court hears.</p>
-                        </div>
-                    </article>
-                </a>
-                <a class="story-video-link" href="videos.html?story=Man%20who%20plotted%20terror%20attacks%20jailed%20for%2020%20years&amp;source=BBC%20England">Find related video coverage</a>
-            </div>
-            <div class="story-card-wrap">
-                <a class="card-link" href="https://www.bbc.co.uk/news/articles/cw4gn1nlz717o?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener noreferrer">
-                    <article class="card">
-                        <div>
-                        <img class="story-card-img" src="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8f64/live/1dca0f20-f974-11f1-be5f-ddde268a644a.jpg" alt="Ex-MP guilty of sexually assaulting woman" loading="lazy" onerror="this.style.display='none'">
-                            <div class="meta-row">
-                                <span class="outlet-tag">BBC England</span>
-                                <span class="date">2026-12-16</span>
-                            </div>
-                            <h3 class="headline-title">Ex-MP guilty of sexually assaulting woman</h3>
-                        <p>Conor McGinn, 42, kissed and groped the woman at the Arts Theatre Club in Soho, London in 2022.</p>
-                        </div>
-                    </article>
-                </a>
-                <a class="story-video-link" href="videos.html?story=Ex-MP%20guilty%20of%20sexually%20assaulting%20woman&amp;source=BBC%20England">Find related video coverage</a>
-            </div>
-            <div class="story-card-wrap">
-                <a class="card-link" href="https://www.birminghammail.co.uk/black-country/walsall-pair-forced-girl-16-35065968" target="_blank" rel="noopener noreferrer">
-                    <article class="card">
-                        <div>
-                        <img class="story-card-img" src="https://i2-prod.birminghammail.co.uk/incoming/article35066118.ece/ALTERNATES/s98/0_HannenAbdul.jpg" alt="Walsall pair forced girl, 16, into Bangladesh marriage after tricking her with fake &#x27;holiday&#x27;" loading="lazy" onerror="this.style.display='none'">
-                            <div class="meta-row">
-                                <span class="outlet-tag">Birmingham Live</span>
-                                <span class="date">2026-12-16</span>
-                            </div>
-                            <h3 class="headline-title">Walsall pair forced girl, 16, into Bangladesh marriage after tricking her with fake &#x27;holiday&#x27;</h3>
-                        <p>Hannen Abdul and Shirin Akhtar have been convicted after forcing a child into marriage with a man she barley knew</p>
-                        </div>
-                    </article>
-                </a>
-                <a class="story-video-link" href="videos.html?story=Walsall%20pair%20forced%20girl%2C%2016%2C%20into%20Bangladesh%20marriage%20after%20tricking%20her%20with%20fake%20%27holiday%27&amp;source=Birmingham%20Live">Find related video coverage</a>
-            </div>
-            <div class="story-card-wrap">
-                <a class="card-link" href="https://www.birminghammail.co.uk/sport/football/football-news/fabric-villa-prince-william-evolution-35056971" target="_blank" rel="noopener noreferrer">
-                    <article class="card">
-                        <div>
-                        <img class="story-card-img" src="https://i2-prod.birminghammail.co.uk/incoming/article35059376.ece/ALTERNATES/s98/0_GettyImages-2275029437-1.jpg" alt="&#x27;Fabric of Villa&#x27; - Prince William on the evolution of &#x27;shy&#x27; captain John McGinn" loading="lazy" onerror="this.style.display='none'">
-                            <div class="meta-row">
-                                <span class="outlet-tag">Birmingham Live</span>
-                                <span class="date">2026-12-16</span>
-                            </div>
-                            <h3 class="headline-title">&#x27;Fabric of Villa&#x27; - Prince William on the evolution of &#x27;shy&#x27; captain John McGinn</h3>
-                        <p>Prince William has praised the roles played by John McGinn and Tyrone Mings in Aston Villa’s rise</p>
-                        </div>
-                    </article>
-                </a>
-                <a class="story-video-link" href="videos.html?story=%27Fabric%20of%20Villa%27%20-%20Prince%20William%20on%20the%20evolution%20of%20%27shy%27%20captain%20John%20McGinn&amp;source=Birmingham%20Live">Find related video coverage</a>
-            </div>
-            <div class="story-card-wrap">
-                <a class="card-link" href="https://www.bbc.co.uk/news/articles/c6n4kejj4kkko?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener noreferrer">
-                    <article class="card">
-                        <div>
-                        <img class="story-card-img" src="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/87ae/live/92b7d6d0-f944-11f1-a11e-7d1d67700488.jpg" alt="How a welfare check by benefits officer uncovered woman&#x27;s murder" loading="lazy" onerror="this.style.display='none'">
-                            <div class="meta-row">
-                                <span class="outlet-tag">BBC England</span>
-                                <span class="date">2026-12-16</span>
-                            </div>
-                            <h3 class="headline-title">How a welfare check by benefits officer uncovered woman&#x27;s murder</h3>
-                        <p>Murderer George Gordon was caught out by pretending to be a support worker for Delia McInerney.</p>
-                        </div>
-                    </article>
-                </a>
-                <a class="story-video-link" href="videos.html?story=How%20a%20welfare%20check%20by%20benefits%20officer%20uncovered%20woman%27s%20murder&amp;source=BBC%20England">Find related video coverage</a>
-            </div>
+            <p class="feed-status">No stories loaded for Midlands.</p>
         </div>
     </div>
 
     <div class="region-section" id="north-england">
         <div class="region-header">North of England</div>
         <div class="stories-grid" id="north-england-grid">
-            <div class="story-card-wrap">
-                <a class="card-link" href="https://www.manchestereveningnews.co.uk/news/greater-manchester-news/andy-burnham-sees-manchester-city-35066354" target="_blank" rel="noopener noreferrer">
-                    <article class="card">
-                        <div>
-                        <img class="story-card-img" src="https://i2-prod.manchestereveningnews.co.uk/incoming/article35066356.ece/ALTERNATES/s98/0_The-US-Hosts-The-G20-Leaders-Summit-In-Doral-Florida.jpg" alt="Andy Burnham sees Manchester City chairman at G20 summit for first time since charges decision" loading="lazy" onerror="this.style.display='none'">
-                            <div class="meta-row">
-                                <span class="outlet-tag">Manchester Evening News</span>
-                                <span class="date">2026-12-16</span>
-                            </div>
-                            <h3 class="headline-title">Andy Burnham sees Manchester City chairman at G20 summit for first time since charges decision</h3>
-                        <p>A Downing Street source said they merely greeted one another and there was no conversation between them</p>
-                        </div>
-                    </article>
-                </a>
-                <a class="story-video-link" href="videos.html?story=Andy%20Burnham%20sees%20Manchester%20City%20chairman%20at%20G20%20summit%20for%20first%20time%20since%20charges%20decision&amp;source=Manchester%20Evening%20News">Find related video coverage</a>
-            </div>
-            <div class="story-card-wrap">
-                <a class="card-link" href="https://www.manchestereveningnews.co.uk/news/uk-news/national-lottery-lotto-results-winning-35065313" target="_blank" rel="noopener noreferrer">
-                    <article class="card">
-                        <div>
-                        <img class="story-card-img" src="https://i2-prod.manchestereveningnews.co.uk/incoming/article35032264.ece/ALTERNATES/s98/1_National-Lottery-report.jpg" alt="National Lottery Lotto results: Winning numbers for tonight&#x27;s £6.7m draw - Wednesday, December 16" loading="lazy" onerror="this.style.display='none'">
-                            <div class="meta-row">
-                                <span class="outlet-tag">Manchester Evening News</span>
-                                <span class="date">2026-12-16</span>
-                            </div>
-                            <h3 class="headline-title">National Lottery Lotto results: Winning numbers for tonight&#x27;s £6.7m draw - Wednesday, December 16</h3>
-                        <p>Live results checker for tonight&#x27;s Lotto draw</p>
-                        </div>
-                    </article>
-                </a>
-                <a class="story-video-link" href="videos.html?story=National%20Lottery%20Lotto%20results%3A%20Winning%20numbers%20for%20tonight%27s%20%C2%A36.7m%20draw%20-%20Wednesday%2C%20December%2016&amp;source=Manchester%20Evening%20News">Find related video coverage</a>
-            </div>
-            <div class="story-card-wrap">
-                <a class="card-link" href="https://www.manchestereveningnews.co.uk/news/uk-news/blood-thirsty-jihadist-plans-behead-35066281" target="_blank" rel="noopener noreferrer">
-                    <article class="card">
-                        <div>
-                        <img class="story-card-img" src="https://i2-prod.manchestereveningnews.co.uk/incoming/article35066203.ece/ALTERNATES/s98/2_EMB-Blood-thirsty-jihadist-who-plotted-terror-attacks-on-King-Charles-and-soldiers.jpg" alt="&#x27;Blood thirsty jihadist&#x27; with plans to behead Royal Family and carry our school massacre is jailed" loading="lazy" onerror="this.style.display='none'">
-                            <div class="meta-row">
-                                <span class="outlet-tag">Manchester Evening News</span>
-                                <span class="date">2026-12-16</span>
-                            </div>
-                            <h3 class="headline-title">&#x27;Blood thirsty jihadist&#x27; with plans to behead Royal Family and carry our school massacre is jailed</h3>
-                        <p>Ilyas Akhtar planted a fake bomb outside Asda and had set several fires while building up his &#x27;confidence&#x27; for a mass casualty attack when he was arrested</p>
-                        </div>
-                    </article>
-                </a>
-                <a class="story-video-link" href="videos.html?story=%27Blood%20thirsty%20jihadist%27%20with%20plans%20to%20behead%20Royal%20Family%20and%20carry%20our%20school%20massacre%20is%20jailed&amp;source=Manchester%20Evening%20News">Find related video coverage</a>
-            </div>
-            <div class="story-card-wrap">
-                <a class="card-link" href="https://www.bbc.co.uk/news/articles/ckpqrg0xqzjlo?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener noreferrer">
-                    <article class="card">
-                        <div>
-                        <img class="story-card-img" src="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/948e/live/e6789c20-dbba-11f1-86cb-c1d83392da32.jpg" alt="Attempted murder arrest after man struck by car" loading="lazy" onerror="this.style.display='none'">
-                            <div class="meta-row">
-                                <span class="outlet-tag">BBC Manchester</span>
-                                <span class="date">2026-12-16</span>
-                            </div>
-                            <h3 class="headline-title">Attempted murder arrest after man struck by car</h3>
-                        <p>A man is in hospital with life-threatening injuries after being struck by a car in Oldham.</p>
-                        </div>
-                    </article>
-                </a>
-                <a class="story-video-link" href="videos.html?story=Attempted%20murder%20arrest%20after%20man%20struck%20by%20car&amp;source=BBC%20Manchester">Find related video coverage</a>
-            </div>
-            <div class="story-card-wrap">
-                <a class="card-link" href="https://www.bbc.co.uk/news/articles/cwkgm7mkp2yjo?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener noreferrer">
-                    <article class="card">
-                        <div>
-                        <img class="story-card-img" src="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ae34/live/767de690-f574-11f1-9d6e-911d62292df9.jpg" alt="Twenty councils on track to meet rough sleeping pledge" loading="lazy" onerror="this.style.display='none'">
-                            <div class="meta-row">
-                                <span class="outlet-tag">BBC Manchester</span>
-                                <span class="date">2026-12-16</span>
-                            </div>
-                            <h3 class="headline-title">Twenty councils on track to meet rough sleeping pledge</h3>
-                        <p>Andy Burnham made ending rough sleeping his first pledge when entering Downing Street.</p>
-                        </div>
-                    </article>
-                </a>
-                <a class="story-video-link" href="videos.html?story=Twenty%20councils%20on%20track%20to%20meet%20rough%20sleeping%20pledge&amp;source=BBC%20Manchester">Find related video coverage</a>
-            </div>
-            <div class="story-card-wrap">
-                <a class="card-link" href="https://www.bbc.co.uk/news/articles/cmp86z7wjlx4o?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener noreferrer">
-                    <article class="card">
-                        <div>
-                        <img class="story-card-img" src="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/56cf/live/042fefd0-c0da-11f1-8cf3-7dbc6a5861dd.png" alt="Opportunities missed to prevent fatal petrol bomb attack" loading="lazy" onerror="this.style.display='none'">
-                            <div class="meta-row">
-                                <span class="outlet-tag">BBC Manchester</span>
-                                <span class="date">2026-12-16</span>
-                            </div>
-                            <h3 class="headline-title">Opportunities missed to prevent fatal petrol bomb attack</h3>
-                        <p>The deaths of Michelle Pearson and four of her children were &quot;probably preventable&quot;, a coroner finds.</p>
-                        </div>
-                    </article>
-                </a>
-                <a class="story-video-link" href="videos.html?story=Opportunities%20missed%20to%20prevent%20fatal%20petrol%20bomb%20attack&amp;source=BBC%20Manchester">Find related video coverage</a>
-            </div>
-            <div class="story-card-wrap">
-                <a class="card-link" href="https://www.theguardian.com/society/the-northerner/2018/may/09/national--library-blind-braille-money-1918" target="_blank" rel="noopener noreferrer">
-                    <article class="card">
-                        <div>
-                        <img class="story-card-img" src="https://i.guim.co.uk/img/media/37e28e0fa2956a81c3eb8ebf427104269c55495b/0_58_1728_1037/master/1728.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=077fffb47e6be8c50375cd7e01e85c83" alt="From the archive: National Library for the Blind needs more money– 9 May 1918" loading="lazy" onerror="this.style.display='none'">
-                            <div class="meta-row">
-                                <span class="outlet-tag">The Guardian North</span>
-                                <span class="date">2018-05-09</span>
-                            </div>
-                            <h3 class="headline-title">From the archive: National Library for the Blind needs more money– 9 May 1918</h3>
-                        <p>9 May 1918: There has been a sudden addition to the number of readers by the return of soldiers and sailors who have lost their sight in the war The northern branch of the...</p>
-                        </div>
-                    </article>
-                </a>
-                <a class="story-video-link" href="videos.html?story=From%20the%20archive%3A%20National%20Library%20for%20the%20Blind%20needs%20more%20money%E2%80%93%209%20May%201918&amp;source=The%20Guardian%20North">Find related video coverage</a>
-            </div>
-            <div class="story-card-wrap">
-                <a class="card-link" href="https://www.theguardian.com/world/the-northerner/2018/apr/18/cinema-film-movies-sunday-opening-1932" target="_blank" rel="noopener noreferrer">
-                    <article class="card">
-                        <div>
-                        <img class="story-card-img" src="https://i.guim.co.uk/img/media/9950d2c3d4233f2014556ac94c4e03049861f554/0_0_2784_1671/master/2784.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=eb6249b050323d132eda644155c70642" alt="Strong cases for and against Sunday cinemas – archive, 18 April 1932" loading="lazy" onerror="this.style.display='none'">
-                            <div class="meta-row">
-                                <span class="outlet-tag">The Guardian North</span>
-                                <span class="date">2018-04-18</span>
-                            </div>
-                            <h3 class="headline-title">Strong cases for and against Sunday cinemas – archive, 18 April 1932</h3>
-                        <p>18 April 1932: The Bishop of Burnley asks Christians to realise the strength of both cases before voicing their opinion The Bishop of Burnley (the Right Rev. Edgar Priestley...</p>
-                        </div>
-                    </article>
-                </a>
-                <a class="story-video-link" href="videos.html?story=Strong%20cases%20for%20and%20against%20Sunday%20cinemas%20%E2%80%93%20archive%2C%2018%20April%201932&amp;source=The%20Guardian%20North">Find related video coverage</a>
-            </div>
-            <div class="story-card-wrap">
-                <a class="card-link" href="https://www.theguardian.com/world/2018/apr/17/last-cart-horses-auctioned-manchester-1963" target="_blank" rel="noopener noreferrer">
-                    <article class="card">
-                        <div>
-                        <img class="story-card-img" src="https://i.guim.co.uk/img/media/f81109dc2ea6dba71266d7a9348c8e2ab2e4cc2d/5_1480_2634_1579/master/2634.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=1845d109c5301f4ec85b64555bfc9e3d" alt="Last of Manchester&#x27;s cart horses auctioned - archive, 17 April 1963" loading="lazy" onerror="this.style.display='none'">
-                            <div class="meta-row">
-                                <span class="outlet-tag">The Guardian North</span>
-                                <span class="date">2018-04-17</span>
-                            </div>
-                            <h3 class="headline-title">Last of Manchester&#x27;s cart horses auctioned - archive, 17 April 1963</h3>
-                        <p>17 April 1963: Another passing of an age as the advent of parking meters makes horse traffic impracticable The last nine cart horses to be seen about Manchester’s streets were...</p>
-                        </div>
-                    </article>
-                </a>
-                <a class="story-video-link" href="videos.html?story=Last%20of%20Manchester%27s%20cart%20horses%20auctioned%20-%20archive%2C%2017%20April%201963&amp;source=The%20Guardian%20North">Find related video coverage</a>
-            </div>
+            <p class="feed-status">No stories loaded for North of England.</p>
         </div>
     </div>
 
     <div class="region-section" id="uk-politics">
         <div class="region-header">UK Politics</div>
         <div class="stories-grid" id="uk-politics-grid">
-            <div class="story-card-wrap">
-                <a class="card-link" href="https://www.theguardian.com/uk-news/2026/dec/16/albanian-fisher-jailed-migrant-smuggling-channel-uk" target="_blank" rel="noopener noreferrer">
-                    <article class="card">
-                        <div>
-                        <img class="story-card-img" src="https://i.guim.co.uk/img/media/057140091dbd1b72b11b9a9dc64fd2c3ff4500e0/96_0_569_455/master/569.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=26dca9fc7b13d14b11d92580ca45e966" alt="Albanian fisher jailed for trying to smuggle 17 people into UK" loading="lazy" onerror="this.style.display='none'">
-                            <div class="meta-row">
-                                <span class="outlet-tag">The Guardian UK</span>
-                                <span class="date">2026-12-16</span>
-                            </div>
-                            <h3 class="headline-title">Albanian fisher jailed for trying to smuggle 17 people into UK</h3>
-                        <p>Eno Gajda claimed he had been blackmailed by people-smuggling gang that offered him £10,000 to make Channel crossing An Albanian fisher caught trying to smuggle 17 people into...</p>
-                        </div>
-                    </article>
-                </a>
-                <a class="story-video-link" href="videos.html?story=Albanian%20fisher%20jailed%20for%20trying%20to%20smuggle%2017%20people%20into%20UK&amp;source=The%20Guardian%20UK">Find related video coverage</a>
-            </div>
-            <div class="story-card-wrap">
-                <a class="card-link" href="https://www.theguardian.com/media/2026/dec/16/bbc-calculates-better-off-new-funding-plans-licence-fee" target="_blank" rel="noopener noreferrer">
-                    <article class="card">
-                        <div>
-                        <img class="story-card-img" src="https://i.guim.co.uk/img/media/80e2cef6975ce3b0606da421494e08b3191e14d0/0_0_5761_4608/master/5761.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=08c825a7e3229e584377d08702f4fd82" alt="BBC scrambles to work out if it will be better off with new £150 universal licence fee" loading="lazy" onerror="this.style.display='none'">
-                            <div class="meta-row">
-                                <span class="outlet-tag">The Guardian Politics</span>
-                                <span class="date">2026-12-16</span>
-                            </div>
-                            <h3 class="headline-title">BBC scrambles to work out if it will be better off with new £150 universal licence fee</h3>
-                        <p>BBC was cut out of final discussions and corporation is now drawing up projections about impact of proposals • Beyond the licence fee: five key measures proposed for the BBC’s...</p>
-                        </div>
-                    </article>
-                </a>
-                <a class="story-video-link" href="videos.html?story=BBC%20scrambles%20to%20work%20out%20if%20it%20will%20be%20better%20off%20with%20new%20%C2%A3150%20universal%20licence%20fee&amp;source=The%20Guardian%20Politics">Find related video coverage</a>
-            </div>
-            <div class="story-card-wrap">
-                <a class="card-link" href="https://www.theguardian.com/uk-news/2026/dec/16/former-labour-mp-found-guilty-of-sexually-assaulting-parliament-staff-member" target="_blank" rel="noopener noreferrer">
-                    <article class="card">
-                        <div>
-                        <img class="story-card-img" src="https://i.guim.co.uk/img/media/9878c594a7667b5c16a5e0b2238ad95b770d3db6/411_0_5051_4040/master/5051.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=e3682e04486845241e74c6eaa8bea57f" alt="Former Labour MP found guilty of sexually assaulting parliament staff member" loading="lazy" onerror="this.style.display='none'">
-                            <div class="meta-row">
-                                <span class="outlet-tag">The Guardian Politics</span>
-                                <span class="date">2026-12-16</span>
-                            </div>
-                            <h3 class="headline-title">Former Labour MP found guilty of sexually assaulting parliament staff member</h3>
-                        <p>Conor McGinn, who was MP for St Helens North, kissed and groped woman at a London club in 2022 A former Labour MP has been found guilty of non-consensually kissing and groping...</p>
-                        </div>
-                    </article>
-                </a>
-                <a class="story-video-link" href="videos.html?story=Former%20Labour%20MP%20found%20guilty%20of%20sexually%20assaulting%20parliament%20staff%20member&amp;source=The%20Guardian%20Politics">Find related video coverage</a>
-            </div>
-            <div class="story-card-wrap">
-                <a class="card-link" href="https://www.theguardian.com/politics/2026/dec/16/andy-burnham-to-bring-in-laws-to-shine-light-on-lobbying-after-mandelson-scandal" target="_blank" rel="noopener noreferrer">
-                    <article class="card">
-                        <div>
-                        <img class="story-card-img" src="https://i.guim.co.uk/img/media/682d5bca18ad7a7cca23db3cc0f513c8587e1701/0_93_1305_1043/master/1305.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=f0bc8836810629e1d218fb30beca1f4c" alt="Burnham to bring in laws to shine light on lobbying after Mandelson scandal" loading="lazy" onerror="this.style.display='none'">
-                            <div class="meta-row">
-                                <span class="outlet-tag">The Guardian Politics</span>
-                                <span class="date">2026-12-16</span>
-                            </div>
-                            <h3 class="headline-title">Burnham to bring in laws to shine light on lobbying after Mandelson scandal</h3>
-                        <p>Exclusive: Government promises overhaul of system, saying register lacks detail of what lobbying has taken place Andy Burnham’s government is to bring in new laws to shine more...</p>
-                        </div>
-                    </article>
-                </a>
-                <a class="story-video-link" href="videos.html?story=Burnham%20to%20bring%20in%20laws%20to%20shine%20light%20on%20lobbying%20after%20Mandelson%20scandal&amp;source=The%20Guardian%20Politics">Find related video coverage</a>
-            </div>
-            <div class="story-card-wrap">
-                <a class="card-link" href="https://news.sky.com/story/uks-alarmingly-exposed-food-supply-at-risk-from-extreme-weather-and-cyber-attacks-mps-warn-13624286" target="_blank" rel="noopener noreferrer">
-                    <article class="card">
-                        <div>
-                        <img class="story-card-img" src="https://e3.365dm.com/26/12/1920x1080/skynews-food-supermarket-supply_7434208.jpg?20261216043130" alt="&#x27;No contingency plan&#x27; for UK&#x27;s &#x27;alarmingly exposed&#x27; food supply, MPs warn" loading="lazy" onerror="this.style.display='none'">
-                            <div class="meta-row">
-                                <span class="outlet-tag">Sky News Politics</span>
-                                <span class="date">2026-12-16</span>
-                            </div>
-                            <h3 class="headline-title">&#x27;No contingency plan&#x27; for UK&#x27;s &#x27;alarmingly exposed&#x27; food supply, MPs warn</h3>
-                        <p>The UK&#x27;s &quot;alarmingly exposed&quot; food system has &quot;no contingency plan&quot; for severe disruption from extreme weather and cyber attacks, a group of MPs have warned.</p>
-                        </div>
-                    </article>
-                </a>
-                <a class="story-video-link" href="videos.html?story=%27No%20contingency%20plan%27%20for%20UK%27s%20%27alarmingly%20exposed%27%20food%20supply%2C%20MPs%20warn&amp;source=Sky%20News%20Politics">Find related video coverage</a>
-            </div>
-            <div class="story-card-wrap">
-                <a class="card-link" href="https://news.sky.com/story/former-labour-mp-conor-mcginn-found-guilty-of-sexual-assault-13623595" target="_blank" rel="noopener noreferrer">
-                    <article class="card">
-                        <div>
-                        <img class="story-card-img" src="https://e3.365dm.com/26/12/1920x1080/skynews-conor-mcginn-court_7433037.jpg?20261216165237" alt="Former Labour MP found guilty of sexual assault" loading="lazy" onerror="this.style.display='none'">
-                            <div class="meta-row">
-                                <span class="outlet-tag">Sky News Politics</span>
-                                <span class="date">2026-12-14</span>
-                            </div>
-                            <h3 class="headline-title">Former Labour MP found guilty of sexual assault</h3>
-                        <p>Former Labour MP Conor McGinn has been convicted of sexually assaulting a Parliament member of staff at a Soho bar.</p>
-                        </div>
-                    </article>
-                </a>
-                <a class="story-video-link" href="videos.html?story=Former%20Labour%20MP%20found%20guilty%20of%20sexual%20assault&amp;source=Sky%20News%20Politics">Find related video coverage</a>
-            </div>
-            <div class="story-card-wrap">
-                <a class="card-link" href="https://news.sky.com/story/cross-party-mps-urge-home-secretary-to-intervene-over-prince-harrys-security-13623507" target="_blank" rel="noopener noreferrer">
-                    <article class="card">
-                        <div>
-                        <img class="story-card-img" src="https://e3.365dm.com/26/11/1920x1080/skynews-prince-harry-meghan_7402696.jpg?20261110080121" alt="Cross-party MPs urge home secretary to intervene over Prince Harry&#x27;s security" loading="lazy" onerror="this.style.display='none'">
-                            <div class="meta-row">
-                                <span class="outlet-tag">Sky News Politics</span>
-                                <span class="date">2026-12-13</span>
-                            </div>
-                            <h3 class="headline-title">Cross-party MPs urge home secretary to intervene over Prince Harry&#x27;s security</h3>
-                        <p>A cross-party group of politicians will write to the home secretary on Monday morning calling for an urgent review of Prince Harry&#x27;s security arrangements.</p>
-                        </div>
-                    </article>
-                </a>
-                <a class="story-video-link" href="videos.html?story=Cross-party%20MPs%20urge%20home%20secretary%20to%20intervene%20over%20Prince%20Harry%27s%20security&amp;source=Sky%20News%20Politics">Find related video coverage</a>
-            </div>
+            <p class="feed-status">No stories loaded for UK Politics.</p>
         </div>
     </div>
 </body>

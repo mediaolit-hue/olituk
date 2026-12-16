@@ -1,30 +1,70 @@
 {
-  "updated_at": "2026-12-16 19:50 UTC",
+  "updated_at": "2026-12-16 20:06 UTC",
   "ai_briefing": {
-    "updated_at": "2026-12-16 19:50 UTC",
+    "updated_at": "2026-12-16 20:06 UTC",
     "source": "Digest Fallback (set GEMINI_API_KEY for AI prose)",
     "paragraphs": [
-      "UK news digest for 2026-12-16 19:50 UTC covering 60 dispatches across national politics and UK regions (Evening Standard (3), The Guardian London (3), BBC London (3), BBC Scotland (3)).",
+      "UK news digest for 2026-12-16 20:06 UTC covering 60 dispatches across national politics and UK regions (Evening Standard (3), The Guardian London (3), BBC London (3), BBC Scotland (3)).",
       "Set GEMINI_API_KEY in your PowerShell environment before running script3.py to generate the Gemini AI summary."
     ],
     "bullets": [
-      "Manchester Evening News: M60 LIVE as traffic stopped due to 'multi vehicle collision'",
-      "The Guardian Politics: Burnham to bring in laws to increase lobbying transparency after Mandelson scandal",
-      "The Guardian UK: Burnham to bring in laws to increase lobbying transparency after Mandelson scandal",
-      "Manchester Evening News: Those in power 'ran a mile' from grooming gang cases due to 'fear of race riots', ex-GMP detective Maggie Oliver tells inquiry",
-      "Manchester Evening News: National Lottery Lotto results: Winning numbers for tonight's £6.7m draw - Wednesday, December 16"
+      "WalesOnline: Sainsbury's shoppers say new £7 Christmas log is 'delicious' or like 'chewing gum'",
+      "WalesOnline: Rapist Russell Brand 'angry' as family barred from Christmas prison visit",
+      "WalesOnline: Wales breaking news plus weather and traffic updates (Wednesday, December 16)",
+      "Manchester Evening News: M60 and M62 traffic LIVE as crashes cause delays on Greater Manchester motorways",
+      "Belfast Live: Your questions answered as the Government announce changes to the TV License"
     ]
   },
   "lead_stories": [
     {
+      "source": "WalesOnline",
+      "title": "Sainsbury's shoppers say new £7 Christmas log is 'delicious' or like 'chewing gum'",
+      "summary": "The supermarket giant has released a new Taste the Difference Christmas item",
+      "date": "2026-12-16",
+      "url": "https://www.walesonline.co.uk/news/uk-news/sainsburys-shoppers-say-new-7-35062435",
+      "image": "https://i2-prod.walesonline.co.uk/incoming/article35066055.ece/ALTERNATES/s98/0_sainsburys11.jpg"
+    },
+    {
+      "source": "WalesOnline",
+      "title": "Rapist Russell Brand 'angry' as family barred from Christmas prison visit",
+      "summary": "The former TV presenter and actor, 51, is just a few weeks into his ten-and-a-half-year jail sentence after he was found guilty of one count of rape and three counts of sexual...",
+      "date": "2026-12-16",
+      "url": "https://www.walesonline.co.uk/news/uk-news/rapist-russell-brand-angry-family-35066577",
+      "image": "https://i2-prod.birminghammail.co.uk/incoming/article35066639.ece/ALTERNATES/s98/0_Russell-Brand-court-case.jpg"
+    },
+    {
+      "source": "WalesOnline",
+      "title": "Wales breaking news plus weather and traffic updates (Wednesday, December 16)",
+      "summary": "All of the latest news from across Wales and further afield",
+      "date": "2026-12-16",
+      "url": "https://www.walesonline.co.uk/news/wales-news/wales-breaking-news-plus-weather-35061294",
+      "image": "https://i2-prod.walesonline.co.uk/incoming/article27776660.ece/ALTERNATES/s98/1_LIVE-blog.jpg"
+    },
+    {
       "source": "Manchester Evening News",
-      "title": "M60 LIVE as traffic stopped due to 'multi vehicle collision'",
-      "summary": "Traffic has been stopped due to the accident",
+      "title": "M60 and M62 traffic LIVE as crashes cause delays on Greater Manchester motorways",
+      "summary": "There is disruption on both motorways tonight",
       "date": "2026-12-16",
       "url": "https://www.manchestereveningnews.co.uk/news/greater-manchester-news/m60-live-traffic-stopped-due-35066584",
       "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article35066599.ece/ALTERNATES/s98/0_j13.png"
     },
     {
+      "source": "Belfast Live",
+      "title": "Your questions answered as the Government announce changes to the TV License",
+      "summary": "“The TV licence fee is an outdated model of funding.\"",
+      "date": "2026-12-16",
+      "url": "https://www.belfastlive.co.uk/news/tv/your-questions-answered-government-announce-35065022",
+      "image": "https://i2-prod.belfastlive.co.uk/incoming/article35065115.ece/ALTERNATES/s98/0_TV-Licence-fee.jpg"
+    },
+    {
+      "source": "Manchester Evening News",
+      "title": "'Dementia has taken so much from my gran - and our entire family'",
+      "summary": "Thousands of grandchildren are spending Christmas with loved ones diagnosed with Dementia",
+      "date": "2026-12-16",
+      "url": "https://www.manchestereveningnews.co.uk/news/uk-news/dementia-taken-much-gran-entire-35063032",
+      "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article35063212.ece/ALTERNATES/s98/0_Emily-and-Glenda-3.png"
+    },
+    {
       "source": "The Guardian Politics",
       "title": "Burnham to bring in laws to increase lobbying transparency after Mandelson scandal",
       "summary": "Exclusive: Government promises overhaul of system that currently requires only limited disclosure of activity Andy Burnham’s government is to bring in laws to shine more light...",
@@ -34,51 +74,11 @@
     },
     {
       "source": "The Guardian UK",
-      "title": "Burnham to bring in laws to increase lobbying transparency after Mandelson scandal",
+      "title": "Burnham to bring in laws for openness about lobbying after Mandelson scandal",
       "summary": "Exclusive: Government promises overhaul of system that currently requires only limited disclosure of activity Andy Burnham’s government is to bring in laws to shine more light...",
       "date": "2026-12-16",
       "url": "https://www.theguardian.com/politics/2026/dec/16/andy-burnham-to-bring-in-laws-to-shine-light-on-lobbying-after-mandelson-scandal",
       "image": "https://i.guim.co.uk/img/media/682d5bca18ad7a7cca23db3cc0f513c8587e1701/0_93_1305_1043/master/1305.jpg?width=140&quality=85&auto=format&fit=max&s=f0bc8836810629e1d218fb30beca1f4c"
-    },
-    {
-      "source": "Manchester Evening News",
-      "title": "Those in power 'ran a mile' from grooming gang cases due to 'fear of race riots', ex-GMP detective Maggie Oliver tells inquiry",
-      "summary": "The ex-GMP cop turned whistleblower gave evidence at the public inquiry into grooming gangs",
-      "date": "2026-12-16",
-      "url": "https://www.manchestereveningnews.co.uk/news/greater-manchester-news/those-power-ran-mile-grooming-35066493",
-      "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article35066497.ece/ALTERNATES/s98/0_Statutory-Independent-Inquiry-into-Grooming-Gangs.jpg"
-    },
-    {
-      "source": "Manchester Evening News",
-      "title": "National Lottery Lotto results: Winning numbers for tonight's £6.7m draw - Wednesday, December 16",
-      "summary": "Live results checker for tonight's Lotto draw",
-      "date": "2026-12-16",
-      "url": "https://www.manchestereveningnews.co.uk/news/uk-news/national-lottery-lotto-results-winning-35065313",
-      "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article35032264.ece/ALTERNATES/s98/1_National-Lottery-report.jpg"
-    },
-    {
-      "source": "Evening Standard",
-      "title": "Tower Hill station evacuated after snack bar catches fire outside entrance",
-      "summary": "Thick smoke drifted towards neighbouring Fenchurch Street station after the blaze broke out around 4pm on Wednesday",
-      "date": "2026-12-16",
-      "url": "https://www.standard.co.uk/news/london/tower-hill-station-evacuated-snack-bar-fire-b1309307.html",
-      "image": "https://static.standard.co.uk/2026/12/16/17/25/tower-hill-fire-8eed5ce2.png?width=1200&auto=webp&crop=3%3A2"
-    },
-    {
-      "source": "The Guardian UK",
-      "title": "The Range, Homebase and Wilko hit by cybersecurity incident",
-      "summary": "Shoppers at The Range advised to change their passwords after payment card details accessed, while homewares retailer Lakeland reports separate hack Explainer: what to do if...",
-      "date": "2026-12-16",
-      "url": "https://www.theguardian.com/business/2026/dec/16/the-range-homebase-and-wilko-hit-by-cybersecurity-incident",
-      "image": "https://i.guim.co.uk/img/media/a5e86bec0e9c2aca6ae8f25aad838ecba9ae619c/281_0_4219_3375/master/4219.jpg?width=140&quality=85&auto=format&fit=max&s=06380d0913fce2cd8ee2671178ebd4f4"
-    },
-    {
-      "source": "The Guardian Politics",
-      "title": "Former Labour MP found guilty of sexually assaulting parliament staff member",
-      "summary": "Conor McGinn, who was MP for St Helens North, kissed and groped woman at a London club in 2022 A former Labour MP has been found guilty of sexually assaulting a parliamentary...",
-      "date": "2026-12-16",
-      "url": "https://www.theguardian.com/uk-news/2026/dec/16/former-labour-mp-found-guilty-of-sexually-assaulting-parliament-staff-member",
-      "image": "https://i.guim.co.uk/img/media/9878c594a7667b5c16a5e0b2238ad95b770d3db6/411_0_5051_4040/master/5051.jpg?width=140&quality=85&auto=format&fit=max&s=e3682e04486845241e74c6eaa8bea57f"
     }
   ],
   "regions": {
@@ -233,19 +233,19 @@
     "wales-grid": [
       {
         "source": "WalesOnline",
-        "title": "Controversial holiday homes rule to be relaxed by Welsh Government",
-        "summary": "Tourism businesses had said the 182-day occupancy rule was devastating their industry",
+        "title": "Sainsbury's shoppers say new £7 Christmas log is 'delicious' or like 'chewing gum'",
+        "summary": "The supermarket giant has released a new Taste the Difference Christmas item",
         "date": "2026-12-16",
-        "url": "https://www.walesonline.co.uk/news/politics/controversial-holiday-homes-rule-relaxed-35064981",
-        "image": "https://i2-prod.dailypost.co.uk/whats-on/article34867307.ece/ALTERNATES/s98/0_JS423470575.jpg"
+        "url": "https://www.walesonline.co.uk/news/uk-news/sainsburys-shoppers-say-new-7-35062435",
+        "image": "https://i2-prod.walesonline.co.uk/incoming/article35066055.ece/ALTERNATES/s98/0_sainsburys11.jpg"
       },
       {
         "source": "WalesOnline",
-        "title": "Man denies murder of teenagers in Newport",
-        "summary": "Joshua Williams, 35, along with Terrell Case, 19, is charged with the murders of Jaydon Bowyer, 19, and Ta-Shay Canoville, 16, who died after being hit by a BMW while riding a...",
+        "title": "Rapist Russell Brand 'angry' as family barred from Christmas prison visit",
+        "summary": "The former TV presenter and actor, 51, is just a few weeks into his ten-and-a-half-year jail sentence after he was found guilty of one count of rape and three counts of sexual...",
         "date": "2026-12-16",
-        "url": "https://www.walesonline.co.uk/news/wales-news/man-denies-murder-teenagers-newport-35064848",
-        "image": "https://i2-prod.walesonline.co.uk/incoming/article34330282.ece/ALTERNATES/s98/1_BFR_110526_JoshuaWilliams.jpg"
+        "url": "https://www.walesonline.co.uk/news/uk-news/rapist-russell-brand-angry-family-35066577",
+        "image": "https://i2-prod.birminghammail.co.uk/incoming/article35066639.ece/ALTERNATES/s98/0_Russell-Brand-court-case.jpg"
       },
       {
         "source": "WalesOnline",
@@ -307,6 +307,14 @@
     "northern-ireland-grid": [
       {
         "source": "Belfast Live",
+        "title": "Your questions answered as the Government announce changes to the TV License",
+        "summary": "“The TV licence fee is an outdated model of funding.\"",
+        "date": "2026-12-16",
+        "url": "https://www.belfastlive.co.uk/news/tv/your-questions-answered-government-announce-35065022",
+        "image": "https://i2-prod.belfastlive.co.uk/incoming/article35065115.ece/ALTERNATES/s98/0_TV-Licence-fee.jpg"
+      },
+      {
+        "source": "Belfast Live",
         "title": "Bomb transported to Lurgan Police Station in hijacked pizza delivery car intended to kill",
         "summary": "A court was told DNA allegedly links failed plot to 48-year-old man",
         "date": "2026-12-16",
@@ -320,14 +328,6 @@
         "date": "2026-12-16",
         "url": "https://www.belfastlive.co.uk/news/uk-world-news/russell-brand-angry-wife-children-35066435",
         "image": "https://i2-prod.birminghammail.co.uk/incoming/article35066470.ece/ALTERNATES/s98/0_Russell-Brand-court-case.jpg"
-      },
-      {
-        "source": "Belfast Live",
-        "title": "Northern Ireland doctor's flu vaccine plea as children hit hardest in pre-Christmas surge",
-        "summary": "It comes amid a 40% increase in emergency flu hospitalisations in the past week",
-        "date": "2026-12-16",
-        "url": "https://www.belfastlive.co.uk/news/northern-ireland/northern-ireland-doctors-flu-vaccine-35063352",
-        "image": "https://i2-prod.belfastlive.co.uk/incoming/article35064070.ece/ALTERNATES/s98/0_GettyImages-1285926226.jpg"
       },
       {
         "source": "BBC Northern Ireland",
@@ -431,11 +431,19 @@
     "north-england-grid": [
       {
         "source": "Manchester Evening News",
-        "title": "M60 LIVE as traffic stopped due to 'multi vehicle collision'",
-        "summary": "Traffic has been stopped due to the accident",
+        "title": "M60 and M62 traffic LIVE as crashes cause delays on Greater Manchester motorways",
+        "summary": "There is disruption on both motorways tonight",
         "date": "2026-12-16",
         "url": "https://www.manchestereveningnews.co.uk/news/greater-manchester-news/m60-live-traffic-stopped-due-35066584",
         "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article35066599.ece/ALTERNATES/s98/0_j13.png"
+      },
+      {
+        "source": "Manchester Evening News",
+        "title": "'Dementia has taken so much from my gran - and our entire family'",
+        "summary": "Thousands of grandchildren are spending Christmas with loved ones diagnosed with Dementia",
+        "date": "2026-12-16",
+        "url": "https://www.manchestereveningnews.co.uk/news/uk-news/dementia-taken-much-gran-entire-35063032",
+        "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article35063212.ece/ALTERNATES/s98/0_Emily-and-Glenda-3.png"
       },
       {
         "source": "Manchester Evening News",
@@ -444,14 +452,6 @@
         "date": "2026-12-16",
         "url": "https://www.manchestereveningnews.co.uk/news/greater-manchester-news/those-power-ran-mile-grooming-35066493",
         "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article35066497.ece/ALTERNATES/s98/0_Statutory-Independent-Inquiry-into-Grooming-Gangs.jpg"
-      },
-      {
-        "source": "Manchester Evening News",
-        "title": "National Lottery Lotto results: Winning numbers for tonight's £6.7m draw - Wednesday, December 16",
-        "summary": "Live results checker for tonight's Lotto draw",
-        "date": "2026-12-16",
-        "url": "https://www.manchestereveningnews.co.uk/news/uk-news/national-lottery-lotto-results-winning-35065313",
-        "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article35032264.ece/ALTERNATES/s98/1_National-Lottery-report.jpg"
       },
       {
         "source": "BBC Manchester",
@@ -513,7 +513,7 @@
       },
       {
         "source": "The Guardian UK",
-        "title": "Burnham to bring in laws to increase lobbying transparency after Mandelson scandal",
+        "title": "Burnham to bring in laws for openness about lobbying after Mandelson scandal",
         "summary": "Exclusive: Government promises overhaul of system that currently requires only limited disclosure of activity Andy Burnham’s government is to bring in laws to shine more light...",
         "date": "2026-12-16",
         "url": "https://www.theguardian.com/politics/2026/dec/16/andy-burnham-to-bring-in-laws-to-shine-light-on-lobbying-after-mandelson-scandal",
@@ -544,20 +544,20 @@
         "image": "https://i.guim.co.uk/img/media/9878c594a7667b5c16a5e0b2238ad95b770d3db6/411_0_5051_4040/master/5051.jpg?width=140&quality=85&auto=format&fit=max&s=e3682e04486845241e74c6eaa8bea57f"
       },
       {
+        "source": "Sky News Politics",
+        "title": "PM speaks to Manchester City chairman for first time since financial ruling",
+        "summary": "Prime Minister Andy Burnham has spoken to Manchester City chairman Khaldoon Al Mubarak for the first time since the Premier League publicly implicated the Abu Dhabi official in...",
+        "date": "2026-12-16",
+        "url": "https://news.sky.com/story/pm-speaks-to-manchester-city-chairman-for-first-time-since-financial-ruling-13624575",
+        "image": "https://e3.365dm.com/26/10/1920x1080/skynews-khaldoon-al-mubarak_7367140.jpg?20261003105649"
+      },
+      {
         "source": "The Guardian Politics",
         "title": "BBC scrambles to work out if it will be better off with new £150 universal licence fee",
         "summary": "Corporation was cut out of final discussions and is now drawing up projections for impact of proposals • Beyond the licence fee: five key measures proposed for the BBC’s future...",
         "date": "2026-12-16",
         "url": "https://www.theguardian.com/media/2026/dec/16/bbc-calculates-better-off-new-funding-plans-licence-fee",
         "image": "https://i.guim.co.uk/img/media/80e2cef6975ce3b0606da421494e08b3191e14d0/0_0_5761_4608/master/5761.jpg?width=140&quality=85&auto=format&fit=max&s=08c825a7e3229e584377d08702f4fd82"
-      },
-      {
-        "source": "Sky News Politics",
-        "title": "MP returns to Liberal Democrats after police investigation dropped",
-        "summary": "Liberal Democrat MP Cameron Thomas, who was arrested earlier this year, has said police are taking no further action and that he has rejoined the party.",
-        "date": "2026-12-16",
-        "url": "https://news.sky.com/story/mp-returns-to-liberal-democrats-after-police-investigation-dropped-13624553",
-        "image": "https://e3.365dm.com/26/06/1920x1080/skynews-cameron-thomas-lib-dem_7277016.jpg?20260618191653"
       },
       {
         "source": "Sky News Politics",

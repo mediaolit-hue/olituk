@@ -2,29 +2,29 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>UK Live Music Venues — Floating HUD Map</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<title>UK Live Music Venues — Scout</title>
 <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
 </head>
-<body style="height:100vh;width:100vw;margin:0;padding:0;overflow:hidden;background:#0b0d11;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;color:#f3f1eb;">
-  <div id="map" style="height:100%;width:100%;background:#0b0d11;"></div>
+<body style="height:100vh;width:100vw;margin:0;padding:0;overflow:hidden;background:#090b0e;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;color:#f2efe8;">
+  <div id="map" style="height:100%;width:100%;background:#090b0e;"></div>
 
-  <div style="position:fixed;top:14px;left:14px;z-index:1000;width:min(560px,calc(100vw - 28px));background:rgba(15,18,25,0.88);backdrop-filter:blur(10px);border:1px solid rgba(255,255,255,0.14);border-radius:10px;padding:12px 14px;box-shadow:0 12px 32px rgba(0,0,0,0.45);box-sizing:border-box;">
-    <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:8px;">
-      <h1 style="margin:0;font-size:1.05rem;letter-spacing:0.3px;">UK Live Music Venues</h1>
-      <span id="countLabel" style="font-size:0.78rem;color:#7ce3d9;font-weight:600;"></span>
+  <div id="topHud" style="position:fixed;top:8px;left:8px;right:8px;z-index:1000;background:rgba(13,16,22,0.92);border:1px solid #2b3242;border-radius:3px;padding:7px 9px;box-sizing:border-box;">
+    <div style="display:flex;justify-content:space-between;align-items:center;gap:6px;margin-bottom:5px;">
+      <span style="font-size:0.86rem;font-weight:700;letter-spacing:0.4px;text-transform:uppercase;">UK Venues</span>
+      <span id="countLabel" style="font-size:0.72rem;color:#e06c53;font-weight:700;"></span>
     </div>
-    <div style="display:flex;gap:8px;flex-wrap:wrap;margin-bottom:8px;">
-      <input type="search" id="q" placeholder="Search venue, city, genre, deal, or stay..." style="flex:1;min-width:180px;background:rgba(25,30,41,0.92);color:#f3f1eb;border:1px solid rgba(255,255,255,0.16);border-radius:6px;padding:7px 10px;font-size:0.84rem;box-sizing:border-box;" />
-      <select id="citySel" style="background:rgba(25,30,41,0.92);color:#f3f1eb;border:1px solid rgba(255,255,255,0.16);border-radius:6px;padding:7px 10px;font-size:0.84rem;">
+    <div style="display:flex;gap:5px;flex-wrap:wrap;margin-bottom:5px;">
+      <input type="search" id="q" placeholder="Search venue, city, genre, deal..." style="flex:1;min-width:130px;background:#161a24;color:#f2efe8;border:1px solid #30384a;border-radius:2px;padding:5px 7px;font-size:0.78rem;box-sizing:border-box;" />
+      <select id="citySel" style="background:#161a24;color:#f2efe8;border:1px solid #30384a;border-radius:2px;padding:5px 6px;font-size:0.76rem;max-width:130px;">
         <option value="">All Cities</option>
       </select>
-      <button type="button" id="resetBtn" style="background:rgba(31,37,50,0.95);color:#f3f1eb;border:1px solid rgba(255,255,255,0.16);border-radius:6px;padding:7px 11px;font-size:0.84rem;cursor:pointer;">Reset</button>
+      <button type="button" id="resetBtn" style="background:#202634;color:#f2efe8;border:1px solid #384156;border-radius:2px;padding:5px 8px;font-size:0.74rem;cursor:pointer;">Reset</button>
     </div>
-    <div id="regionPills" style="display:flex;flex-wrap:wrap;gap:5px;"></div>
+    <div id="regionPills" style="display:flex;gap:4px;overflow-x:auto;padding-bottom:2px;white-space:nowrap;"></div>
   </div>
 
-  <div id="cardsPanel" style="position:fixed;top:14px;right:14px;bottom:14px;z-index:1000;width:min(410px,calc(100vw - 28px));background:rgba(15,18,25,0.88);backdrop-filter:blur(10px);border:1px solid rgba(255,255,255,0.14);border-radius:10px;padding:12px;overflow-y:auto;box-shadow:0 12px 32px rgba(0,0,0,0.45);box-sizing:border-box;"></div>
+  <div id="cardsPanel" style="position:fixed;z-index:1000;background:rgba(13,16,22,0.92);border:1px solid #2b3242;border-radius:3px;padding:7px;overflow-y:auto;box-sizing:border-box;"></div>
 
   <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
   <script>
@@ -44,7 +44,7 @@
 
     const map = L.map("map", { zoomControl: false }).setView([53.6, -2.3], 6);
     L.control.zoom({ position: "bottomleft" }).addTo(map);
-    map.getPane("tilePane").style.filter = "invert(100%) hue-rotate(180deg) brightness(0.88) contrast(1.08)";
+    map.getPane("tilePane").style.filter = "invert(100%) hue-rotate(180deg) brightness(0.76) contrast(1.16)";
 
     L.tileLayer("https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png", {
       maxZoom: 19,
@@ -52,11 +52,40 @@
     }).addTo(map);
 
     const layerGroup = L.layerGroup().addTo(map);
+    const topHudEl = document.getElementById("topHud");
     const pillsEl = document.getElementById("regionPills");
     const qEl = document.getElementById("q");
     const cityEl = document.getElementById("citySel");
     const panelEl = document.getElementById("cardsPanel");
     const countEl = document.getElementById("countLabel");
+
+    function applyResponsiveLayout() {
+      const mobile = window.innerWidth < 768;
+      if (mobile) {
+        topHudEl.style.maxWidth = "none";
+        topHudEl.style.width = "calc(100vw - 16px)";
+        panelEl.style.top = "auto";
+        panelEl.style.left = "8px";
+        panelEl.style.right = "8px";
+        panelEl.style.bottom = "8px";
+        panelEl.style.width = "calc(100vw - 16px)";
+        panelEl.style.height = "38vh";
+      } else {
+        topHudEl.style.right = "auto";
+        topHudEl.style.width = "430px";
+        panelEl.style.top = "8px";
+        panelEl.style.left = "auto";
+        panelEl.style.right = "8px";
+        panelEl.style.bottom = "8px";
+        panelEl.style.width = "350px";
+        panelEl.style.height = "calc(100vh - 16px)";
+      }
+    }
+    applyResponsiveLayout();
+    window.addEventListener("resize", () => {
+      applyResponsiveLayout();
+      map.invalidateSize();
+    });
 
     const cities = [...new Set(VENUES.map(v => v.city).filter(Boolean))].sort((a, b) => a.localeCompare(b));
     cities.forEach(c => {
@@ -69,7 +98,7 @@
     function stylePill(btn, active) {
       btn.setAttribute(
         "style",
-        `padding:4px 9px;border-radius:999px;font-size:0.76rem;cursor:pointer;border:1px solid ${active ? "#6ce5da" : "rgba(255,255,255,0.16)"};background:${active ? "#1f6f68" : "rgba(24,29,40,0.85)"};color:${active ? "#ffffff" : "#cfd5e3"};font-weight:${active ? "600" : "400"};`
+        `display:inline-block;padding:3px 7px;border-radius:2px;font-size:0.7rem;cursor:pointer;border:1px solid ${active ? "#c84b31" : "#2f3749"};background:${active ? "#7a2414" : "#151922"};color:${active ? "#fff5f2" : "#b8c0d0"};font-weight:${active ? "700" : "400"};`
       );
     }
 
@@ -98,6 +127,20 @@
       return `${v.name}|${v.city}`;
     }
 
+    function makeDiamondIcon(selected) {
+      const fill = selected ? "#b83227" : "#5c1d2e";
+      const stroke = selected ? "#ffd66b" : "#d9826b";
+      const size = selected ? 18 : 14;
+      const svg = `<svg xmlns="http://www.w3.org/2000/svg" width="${size}" height="${size}" viewBox="0 0 16 16"><polygon points="8,1 15,8 8,15 1,8" fill="${fill}" stroke="${stroke}" stroke-width="1.6"/></svg>`;
+      return L.divIcon({
+        html: svg,
+        className: "",
+        iconSize: [size, size],
+        iconAnchor: [size / 2, size / 2],
+        popupAnchor: [0, -size / 2]
+      });
+    }
+
     function filtered() {
       const terms = qEl.value.trim().toLowerCase().split(/\s+/).filter(Boolean);
       const city = cityEl.value;
@@ -122,30 +165,24 @@
       const items = filtered();
       layerGroup.clearLayers();
       panelEl.innerHTML = "";
-      countEl.textContent = `${items.length} / ${VENUES.length} venues`;
+      countEl.textContent = `${items.length}/${VENUES.length}`;
 
       const bounds = [];
       items.forEach(v => {
         const key = venueKey(v);
         const isSel = key === selectedKey;
-        const marker = L.circleMarker([v.lat, v.lng], {
-          radius: isSel ? 9 : 6.5,
-          color: isSel ? "#ffffff" : "#6ce5da",
-          weight: isSel ? 2.5 : 1.5,
-          fillColor: isSel ? "#ff6b57" : "#1ea89b",
-          fillOpacity: 0.9
-        });
+        const marker = L.marker([v.lat, v.lng], { icon: makeDiamondIcon(isSel) });
 
         const webLine = v.website
-          ? `<br><a href="${esc(v.website)}" target="_blank" rel="noopener noreferrer" style="color:#6ce5da;text-decoration:underline;">${esc(v.website)}</a>`
+          ? `<br><a href="${esc(v.website)}" target="_blank" rel="noopener noreferrer" style="color:#e88c72;text-decoration:underline;">${esc(v.website)}</a>`
           : "";
 
         marker.bindPopup(
-          `<strong>${esc(v.name)}</strong> (${esc(v.city)})<br>` +
-          `<b>Music:</b> ${esc(v.genres)}<br>` +
+          `<strong style="font-size:0.84rem;">${esc(v.name)}</strong> <span style="font-size:0.75rem;">(${esc(v.city)})</span><br>` +
+          `<span style="font-size:0.74rem;"><b>Music:</b> ${esc(v.genres)}<br>` +
           `<b>Deal:</b> ${esc(v.deal_type)}<br>` +
           `<b>Exchange:</b> ${esc(v.exchange_offer)}<br>` +
-          `<b>Stay:</b> ${esc(v.accommodation)}` +
+          `<b>Stay:</b> ${esc(v.accommodation)}</span>` +
           webLine
         );
         marker.on("click", () => {
@@ -158,27 +195,27 @@
         const card = document.createElement("div");
         card.setAttribute(
           "style",
-          `background:rgba(24,29,39,0.92);border:1px solid ${isSel ? "#6ce5da" : "rgba(255,255,255,0.1)"};border-radius:8px;padding:11px 12px;margin-bottom:10px;box-sizing:border-box;`
+          `background:#151922;border:1px solid ${isSel ? "#d9826b" : "#283040"};border-radius:2px;padding:7px 9px;margin-bottom:6px;box-sizing:border-box;`
         );
 
         const linkEl = v.website
-          ? `<a href="${esc(v.website)}" target="_blank" rel="noopener noreferrer" style="color:#6ce5da;text-decoration:underline;font-size:0.8rem;">${esc(v.website)}</a>`
-          : `<span style="font-size:0.78rem;color:#9fa8bc;">No website listed</span>`;
+          ? `<a href="${esc(v.website)}" target="_blank" rel="noopener noreferrer" style="color:#e88c72;text-decoration:underline;font-size:0.72rem;word-break:break-all;">${esc(v.website)}</a>`
+          : `<span style="font-size:0.7rem;color:#7f889c;">No website</span>`;
 
         card.innerHTML =
-          `<div style="display:flex;justify-content:space-between;gap:8px;margin-bottom:5px;"><span style="font-weight:700;font-size:0.95rem;">${esc(v.name)}</span><span style="font-size:0.78rem;color:#9fa8bc;">${esc(v.city)}</span></div>` +
-          `<div style="font-size:0.8rem;line-height:1.4;margin:2px 0;color:#e2dfd7;"><span style="color:#8f99ad;font-weight:600;">Music liked:</span> ${esc(v.genres)}</div>` +
-          `<div style="font-size:0.8rem;line-height:1.4;margin:2px 0;color:#e2dfd7;"><span style="color:#8f99ad;font-weight:600;">Pay / Deal:</span> ${esc(v.deal_type)}</div>` +
-          `<div style="font-size:0.8rem;line-height:1.4;margin:2px 0;color:#e2dfd7;"><span style="color:#8f99ad;font-weight:600;">Exchange:</span> ${esc(v.exchange_offer)}</div>` +
-          `<div style="font-size:0.8rem;line-height:1.4;margin:2px 0;color:#e2dfd7;"><span style="color:#8f99ad;font-weight:600;">Accommodation:</span> ${esc(v.accommodation)}</div>` +
-          `<div style="margin-top:7px;display:flex;gap:12px;align-items:center;">${linkEl}<button type="button" style="background:none;border:none;color:#9ebcff;padding:0;text-decoration:underline;font-size:0.8rem;cursor:pointer;">Focus pin</button></div>`;
+          `<div style="display:flex;justify-content:space-between;align-items:baseline;gap:6px;margin-bottom:3px;"><span style="font-weight:700;font-size:0.82rem;">${esc(v.name)}</span><span style="font-size:0.7rem;color:#98a2b5;">${esc(v.city)}</span></div>` +
+          `<div style="font-size:0.72rem;line-height:1.32;margin:1px 0;color:#dedad2;"><span style="color:#8b95a8;font-weight:600;">Music:</span> ${esc(v.genres)}</div>` +
+          `<div style="font-size:0.72rem;line-height:1.32;margin:1px 0;color:#dedad2;"><span style="color:#8b95a8;font-weight:600;">Deal:</span> ${esc(v.deal_type)}</div>` +
+          `<div style="font-size:0.72rem;line-height:1.32;margin:1px 0;color:#dedad2;"><span style="color:#8b95a8;font-weight:600;">Exchange:</span> ${esc(v.exchange_offer)}</div>` +
+          `<div style="font-size:0.72rem;line-height:1.32;margin:1px 0;color:#dedad2;"><span style="color:#8b95a8;font-weight:600;">Stay:</span> ${esc(v.accommodation)}</div>` +
+          `<div style="margin-top:4px;display:flex;gap:10px;align-items:center;flex-wrap:wrap;">${linkEl}<button type="button" style="background:none;border:none;color:#b899e8;padding:0;text-decoration:underline;font-size:0.72rem;cursor:pointer;">Pin</button></div>`;
 
         card.querySelector("button").addEventListener("click", () => zoomToVenue(v));
         panelEl.appendChild(card);
       });
 
       if (shouldFitBounds && bounds.length > 0) {
-        map.fitBounds(bounds, { padding: [50, 50], maxZoom: 13 });
+        map.fitBounds(bounds, { padding: [40, 40], maxZoom: 13 });
       }
     }
 

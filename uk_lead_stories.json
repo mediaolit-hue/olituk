@@ -1,18 +1,18 @@
 {
-  "updated_at": "2026-12-16 19:40 UTC",
+  "updated_at": "2026-12-16 19:50 UTC",
   "ai_briefing": {
-    "updated_at": "2026-12-16 19:40 UTC",
+    "updated_at": "2026-12-16 19:50 UTC",
     "source": "Digest Fallback (set GEMINI_API_KEY for AI prose)",
     "paragraphs": [
-      "UK news digest for 2026-12-16 19:40 UTC covering 60 dispatches across national politics and UK regions (Evening Standard (3), The Guardian London (3), BBC London (3), BBC Scotland (3)).",
-      "Set GEMINI_API_KEY in your environment before running script3.py to generate an expanded AI synthesis of the day's stories."
+      "UK news digest for 2026-12-16 19:50 UTC covering 60 dispatches across national politics and UK regions (Evening Standard (3), The Guardian London (3), BBC London (3), BBC Scotland (3)).",
+      "Set GEMINI_API_KEY in your PowerShell environment before running script3.py to generate the Gemini AI summary."
     ],
     "bullets": [
       "Manchester Evening News: M60 LIVE as traffic stopped due to 'multi vehicle collision'",
-      "Manchester Evening News: DWP payment date changes for Universal Credit, State Pension and more over Christmas and New Year",
-      "Evening Standard: Tower Hill station evacuated after snack bar catches fire outside entrance",
-      "Manchester Evening News: Charlotte Tilbury restocks sell-out 'wow factor' £130 perfume - and now it's £39",
-      "The Guardian UK: The Range, Homebase and Wilko hit by cybersecurity incident"
+      "The Guardian Politics: Burnham to bring in laws to increase lobbying transparency after Mandelson scandal",
+      "The Guardian UK: Burnham to bring in laws to increase lobbying transparency after Mandelson scandal",
+      "Manchester Evening News: Those in power 'ran a mile' from grooming gang cases due to 'fear of race riots', ex-GMP detective Maggie Oliver tells inquiry",
+      "Manchester Evening News: National Lottery Lotto results: Winning numbers for tonight's £6.7m draw - Wednesday, December 16"
     ]
   },
   "lead_stories": [
@@ -25,12 +25,36 @@
       "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article35066599.ece/ALTERNATES/s98/0_j13.png"
     },
     {
-      "source": "Manchester Evening News",
-      "title": "DWP payment date changes for Universal Credit, State Pension and more over Christmas and New Year",
-      "summary": "Benefit payment dates will be disrupted for certain claimants due to three upcoming Bank Holidays",
+      "source": "The Guardian Politics",
+      "title": "Burnham to bring in laws to increase lobbying transparency after Mandelson scandal",
+      "summary": "Exclusive: Government promises overhaul of system that currently requires only limited disclosure of activity Andy Burnham’s government is to bring in laws to shine more light...",
       "date": "2026-12-16",
-      "url": "https://www.manchestereveningnews.co.uk/news/cost-of-living/dwp-payment-date-changes-universal-35066304",
-      "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article35036811.ece/ALTERNATES/s98/0_Senior-man-opening-HMRC-tax-letter.jpg"
+      "url": "https://www.theguardian.com/politics/2026/dec/16/andy-burnham-to-bring-in-laws-to-shine-light-on-lobbying-after-mandelson-scandal",
+      "image": "https://i.guim.co.uk/img/media/682d5bca18ad7a7cca23db3cc0f513c8587e1701/0_93_1305_1043/master/1305.jpg?width=140&quality=85&auto=format&fit=max&s=f0bc8836810629e1d218fb30beca1f4c"
+    },
+    {
+      "source": "The Guardian UK",
+      "title": "Burnham to bring in laws to increase lobbying transparency after Mandelson scandal",
+      "summary": "Exclusive: Government promises overhaul of system that currently requires only limited disclosure of activity Andy Burnham’s government is to bring in laws to shine more light...",
+      "date": "2026-12-16",
+      "url": "https://www.theguardian.com/politics/2026/dec/16/andy-burnham-to-bring-in-laws-to-shine-light-on-lobbying-after-mandelson-scandal",
+      "image": "https://i.guim.co.uk/img/media/682d5bca18ad7a7cca23db3cc0f513c8587e1701/0_93_1305_1043/master/1305.jpg?width=140&quality=85&auto=format&fit=max&s=f0bc8836810629e1d218fb30beca1f4c"
+    },
+    {
+      "source": "Manchester Evening News",
+      "title": "Those in power 'ran a mile' from grooming gang cases due to 'fear of race riots', ex-GMP detective Maggie Oliver tells inquiry",
+      "summary": "The ex-GMP cop turned whistleblower gave evidence at the public inquiry into grooming gangs",
+      "date": "2026-12-16",
+      "url": "https://www.manchestereveningnews.co.uk/news/greater-manchester-news/those-power-ran-mile-grooming-35066493",
+      "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article35066497.ece/ALTERNATES/s98/0_Statutory-Independent-Inquiry-into-Grooming-Gangs.jpg"
+    },
+    {
+      "source": "Manchester Evening News",
+      "title": "National Lottery Lotto results: Winning numbers for tonight's £6.7m draw - Wednesday, December 16",
+      "summary": "Live results checker for tonight's Lotto draw",
+      "date": "2026-12-16",
+      "url": "https://www.manchestereveningnews.co.uk/news/uk-news/national-lottery-lotto-results-winning-35065313",
+      "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article35032264.ece/ALTERNATES/s98/1_National-Lottery-report.jpg"
     },
     {
       "source": "Evening Standard",
@@ -39,14 +63,6 @@
       "date": "2026-12-16",
       "url": "https://www.standard.co.uk/news/london/tower-hill-station-evacuated-snack-bar-fire-b1309307.html",
       "image": "https://static.standard.co.uk/2026/12/16/17/25/tower-hill-fire-8eed5ce2.png?width=1200&auto=webp&crop=3%3A2"
-    },
-    {
-      "source": "Manchester Evening News",
-      "title": "Charlotte Tilbury restocks sell-out 'wow factor' £130 perfume - and now it's £39",
-      "summary": "\"Wow. This perfume is gorgeous - I’ve tried high-end perfumes before and wasn’t a fan of some, but this one just hits different.\"",
-      "date": "2026-12-16",
-      "url": "https://www.manchestereveningnews.co.uk/news/fashion-news/charlotte-tilbury-restocks-sell-out-35061908",
-      "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article35062278.ece/ALTERNATES/s98/1_Star-Confidence-3.jpg"
     },
     {
       "source": "The Guardian UK",
@@ -63,22 +79,6 @@
       "date": "2026-12-16",
       "url": "https://www.theguardian.com/uk-news/2026/dec/16/former-labour-mp-found-guilty-of-sexually-assaulting-parliament-staff-member",
       "image": "https://i.guim.co.uk/img/media/9878c594a7667b5c16a5e0b2238ad95b770d3db6/411_0_5051_4040/master/5051.jpg?width=140&quality=85&auto=format&fit=max&s=e3682e04486845241e74c6eaa8bea57f"
-    },
-    {
-      "source": "The Guardian UK",
-      "title": "Former Labour MP found guilty of sexually assaulting parliament staff member",
-      "summary": "Conor McGinn, who was MP for St Helens North, kissed and groped woman at a London club in 2022 A former Labour MP has been found guilty of sexually assaulting a parliamentary...",
-      "date": "2026-12-16",
-      "url": "https://www.theguardian.com/uk-news/2026/dec/16/former-labour-mp-found-guilty-of-sexually-assaulting-parliament-staff-member",
-      "image": "https://i.guim.co.uk/img/media/9878c594a7667b5c16a5e0b2238ad95b770d3db6/411_0_5051_4040/master/5051.jpg?width=140&quality=85&auto=format&fit=max&s=e3682e04486845241e74c6eaa8bea57f"
-    },
-    {
-      "source": "Belfast Live",
-      "title": "Bomb transported to Lurgan Police Station in hijacked pizza delivery car intended to kill",
-      "summary": "A court was told DNA allegedly links failed plot to 48-year-old man",
-      "date": "2026-12-16",
-      "url": "https://www.belfastlive.co.uk/news/bomb-transported-lurgan-police-station-35065966",
-      "image": "https://i2-prod.belfastlive.co.uk/incoming/article34263188.ece/ALTERNATES/s98/0_Lurgan-Alert-008.jpg"
     }
   ],
   "regions": {
@@ -439,11 +439,19 @@
       },
       {
         "source": "Manchester Evening News",
-        "title": "DWP payment date changes for Universal Credit, State Pension and more over Christmas and New Year",
-        "summary": "Benefit payment dates will be disrupted for certain claimants due to three upcoming Bank Holidays",
+        "title": "Those in power 'ran a mile' from grooming gang cases due to 'fear of race riots', ex-GMP detective Maggie Oliver tells inquiry",
+        "summary": "The ex-GMP cop turned whistleblower gave evidence at the public inquiry into grooming gangs",
         "date": "2026-12-16",
-        "url": "https://www.manchestereveningnews.co.uk/news/cost-of-living/dwp-payment-date-changes-universal-35066304",
-        "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article35036811.ece/ALTERNATES/s98/0_Senior-man-opening-HMRC-tax-letter.jpg"
+        "url": "https://www.manchestereveningnews.co.uk/news/greater-manchester-news/those-power-ran-mile-grooming-35066493",
+        "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article35066497.ece/ALTERNATES/s98/0_Statutory-Independent-Inquiry-into-Grooming-Gangs.jpg"
+      },
+      {
+        "source": "Manchester Evening News",
+        "title": "National Lottery Lotto results: Winning numbers for tonight's £6.7m draw - Wednesday, December 16",
+        "summary": "Live results checker for tonight's Lotto draw",
+        "date": "2026-12-16",
+        "url": "https://www.manchestereveningnews.co.uk/news/uk-news/national-lottery-lotto-results-winning-35065313",
+        "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article35032264.ece/ALTERNATES/s98/1_National-Lottery-report.jpg"
       },
       {
         "source": "BBC Manchester",
@@ -452,14 +460,6 @@
         "date": "2026-12-16",
         "url": "https://www.bbc.co.uk/news/articles/c6eq4332xdxpo?at_medium=RSS&at_campaign=rss",
         "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/06ce/live/2fd0d040-ed95-11f1-ab94-57f965707d21.jpg"
-      },
-      {
-        "source": "Manchester Evening News",
-        "title": "Charlotte Tilbury restocks sell-out 'wow factor' £130 perfume - and now it's £39",
-        "summary": "\"Wow. This perfume is gorgeous - I’ve tried high-end perfumes before and wasn’t a fan of some, but this one just hits different.\"",
-        "date": "2026-12-16",
-        "url": "https://www.manchestereveningnews.co.uk/news/fashion-news/charlotte-tilbury-restocks-sell-out-35061908",
-        "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article35062278.ece/ALTERNATES/s98/1_Star-Confidence-3.jpg"
       },
       {
         "source": "BBC Manchester",
@@ -504,6 +504,22 @@
     ],
     "uk-politics-grid": [
       {
+        "source": "The Guardian Politics",
+        "title": "Burnham to bring in laws to increase lobbying transparency after Mandelson scandal",
+        "summary": "Exclusive: Government promises overhaul of system that currently requires only limited disclosure of activity Andy Burnham’s government is to bring in laws to shine more light...",
+        "date": "2026-12-16",
+        "url": "https://www.theguardian.com/politics/2026/dec/16/andy-burnham-to-bring-in-laws-to-shine-light-on-lobbying-after-mandelson-scandal",
+        "image": "https://i.guim.co.uk/img/media/682d5bca18ad7a7cca23db3cc0f513c8587e1701/0_93_1305_1043/master/1305.jpg?width=140&quality=85&auto=format&fit=max&s=f0bc8836810629e1d218fb30beca1f4c"
+      },
+      {
+        "source": "The Guardian UK",
+        "title": "Burnham to bring in laws to increase lobbying transparency after Mandelson scandal",
+        "summary": "Exclusive: Government promises overhaul of system that currently requires only limited disclosure of activity Andy Burnham’s government is to bring in laws to shine more light...",
+        "date": "2026-12-16",
+        "url": "https://www.theguardian.com/politics/2026/dec/16/andy-burnham-to-bring-in-laws-to-shine-light-on-lobbying-after-mandelson-scandal",
+        "image": "https://i.guim.co.uk/img/media/682d5bca18ad7a7cca23db3cc0f513c8587e1701/0_93_1305_1043/master/1305.jpg?width=140&quality=85&auto=format&fit=max&s=f0bc8836810629e1d218fb30beca1f4c"
+      },
+      {
         "source": "The Guardian UK",
         "title": "The Range, Homebase and Wilko hit by cybersecurity incident",
         "summary": "Shoppers at The Range advised to change their passwords after payment card details accessed, while homewares retailer Lakeland reports separate hack Explainer: what to do if...",
@@ -528,14 +544,6 @@
         "image": "https://i.guim.co.uk/img/media/9878c594a7667b5c16a5e0b2238ad95b770d3db6/411_0_5051_4040/master/5051.jpg?width=140&quality=85&auto=format&fit=max&s=e3682e04486845241e74c6eaa8bea57f"
       },
       {
-        "source": "The Guardian UK",
-        "title": "Albanian fisher jailed for trying to smuggle 17 people into UK",
-        "summary": "Eno Gajda claimed he had been blackmailed by people-smuggling gang that offered him £10,000 to make Channel crossing An Albanian fisher caught trying to smuggle 17 people into...",
-        "date": "2026-12-16",
-        "url": "https://www.theguardian.com/uk-news/2026/dec/16/albanian-fisher-jailed-migrant-smuggling-channel-uk",
-        "image": "https://i.guim.co.uk/img/media/057140091dbd1b72b11b9a9dc64fd2c3ff4500e0/96_0_569_455/master/569.jpg?width=140&quality=85&auto=format&fit=max&s=26dca9fc7b13d14b11d92580ca45e966"
-      },
-      {
         "source": "The Guardian Politics",
         "title": "BBC scrambles to work out if it will be better off with new £150 universal licence fee",
         "summary": "Corporation was cut out of final discussions and is now drawing up projections for impact of proposals • Beyond the licence fee: five key measures proposed for the BBC’s future...",
@@ -550,14 +558,6 @@
         "date": "2026-12-16",
         "url": "https://news.sky.com/story/mp-returns-to-liberal-democrats-after-police-investigation-dropped-13624553",
         "image": "https://e3.365dm.com/26/06/1920x1080/skynews-cameron-thomas-lib-dem_7277016.jpg?20260618191653"
-      },
-      {
-        "source": "The Guardian Politics",
-        "title": "Burnham to bring in laws to shine light on lobbying after Mandelson scandal",
-        "summary": "Exclusive: Government promises overhaul of system, saying register lacks detail of what lobbying has taken place Andy Burnham’s government is to bring in new laws to shine more...",
-        "date": "2026-12-16",
-        "url": "https://www.theguardian.com/politics/2026/dec/16/andy-burnham-to-bring-in-laws-to-shine-light-on-lobbying-after-mandelson-scandal",
-        "image": "https://i.guim.co.uk/img/media/682d5bca18ad7a7cca23db3cc0f513c8587e1701/0_93_1305_1043/master/1305.jpg?width=140&quality=85&auto=format&fit=max&s=f0bc8836810629e1d218fb30beca1f4c"
       },
       {
         "source": "Sky News Politics",

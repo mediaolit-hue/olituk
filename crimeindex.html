@@ -208,7 +208,7 @@
             max-width: 1380px;
             margin: 0 auto 32px auto;
             display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
             gap: 14px;
         }
         .stat-box {
@@ -313,16 +313,10 @@
             color: #f0be59;
             border: 1px solid rgba(212, 155, 53, 0.45);
         }
-        .type-badge {
-            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
-            font-size: 0.67rem;
-            font-weight: 700;
-            text-transform: uppercase;
-            letter-spacing: 0.8px;
-            padding: 3px 7px;
+        .cat-research {
             background-color: var(--accent-teal-soft);
             color: #67d4cb;
-            border: 1px solid rgba(61, 165, 157, 0.4);
+            border: 1px solid rgba(61, 165, 157, 0.45);
         }
         .region-tag {
             font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
@@ -409,7 +403,7 @@
 <body>
     <header class="masthead">
         <div>
-            <div class="kicker">CrimeIndex &bull; Courts, Research &amp; Survivor Testimony</div>
+            <div class="kicker">CrimeIndex &bull; Homicide &bull; Sexual Offences &bull; Research &amp; Courts</div>
             <h1 class="title">The Olit // CrimeIndex</h1>
         </div>
         <button type="button" class="briefing-btn" id="toggle-briefing" aria-expanded="false" aria-controls="briefing-panel">
@@ -428,12 +422,12 @@
         <div class="briefing-body" id="briefing-body"></div>
     </section>
 
-    <nav class="control-bar" aria-label="Category and Source Filters">
+    <nav class="control-bar" aria-label="Category Filters">
         <div class="filter-pills">
-            <button type="button" class="pill active" data-filter="all">All Dispatches</button>
+            <button type="button" class="pill active" data-filter="all">All</button>
             <button type="button" class="pill" data-filter="homicide">Homicide &amp; Murder</button>
             <button type="button" class="pill" data-filter="sexual-offences">Sexual Offences</button>
-            <button type="button" class="pill" data-filter="research">Research &amp; Policy</button>
+            <button type="button" class="pill" data-filter="research">Research &amp; Courts</button>
             <button type="button" class="pill" data-filter="interviews">Survivor &amp; Witness Interviews</button>
         </div>
         <input type="search" class="search-input" id="search-input" placeholder="Filter by court, study, interview, or keyword...">
@@ -441,11 +435,7 @@
 
     <section class="stats-strip" aria-label="Index Metrics">
         <div class="stat-box">
-            <div class="stat-label">Total Indexed Reports</div>
-            <div class="stat-value" id="stat-total">0</div>
-        </div>
-        <div class="stat-box">
-            <div class="stat-label">Homicide / Murder</div>
+            <div class="stat-label">Homicide &amp; Murder</div>
             <div class="stat-value" id="stat-homicide">0</div>
         </div>
         <div class="stat-box">
@@ -453,8 +443,12 @@
             <div class="stat-value" id="stat-sex">0</div>
         </div>
         <div class="stat-box">
-            <div class="stat-label">Research &amp; Interviews</div>
+            <div class="stat-label">Research &amp; Courts</div>
             <div class="stat-value" id="stat-research">0</div>
+        </div>
+        <div class="stat-box">
+            <div class="stat-label">Interviews</div>
+            <div class="stat-value" id="stat-interviews">0</div>
         </div>
         <div class="stat-box">
             <div class="stat-label">Last Sync (UTC)</div>
@@ -462,24 +456,32 @@
         </div>
     </section>
 
-    <section class="section-block" id="dispatches-section">
+    <section class="section-block" id="wire-section">
         <div class="section-header">
-            <h2 class="section-title">Dispatches &amp; Research</h2>
-            <span class="mono-tag" id="visible-count">Showing 0 reports</span>
+            <h2 class="section-title">Homicide &amp; Sexual Offences Wire</h2>
+            <span class="mono-tag" id="wire-count">0 reports</span>
         </div>
-        <div class="stories-grid" id="stories-grid"></div>
+        <div class="stories-grid" id="wire-grid"></div>
+    </section>
+
+    <section class="section-block" id="research-section">
+        <div class="section-header">
+            <h2 class="section-title">Research, Policy &amp; Courts</h2>
+            <span class="mono-tag" id="research-count">0 items</span>
+        </div>
+        <div class="stories-grid" id="research-grid"></div>
     </section>
 
     <section class="section-block" id="interviews-section">
         <div class="section-header">
             <h2 class="section-title">Survivor &amp; Witness Interviews</h2>
-            <span class="mono-tag" id="interviews-count">0 recorded entries</span>
+            <span class="mono-tag" id="interviews-count">0 entries</span>
         </div>
         <div class="interviews-grid" id="interviews-grid"></div>
     </section>
 
     <footer class="legal-footer">
-        <strong>Editorial, Research &amp; Statutory Notice:</strong> Links point to primary UK publishers, justice research bodies, and consented interview records. Under the Sexual Offences (Amendment) Act 1992, complainants of sexual offences have lifelong statutory anonymity; publish only verified, anonymized, or explicitly consented accounts that protect participant identity and comply with the Contempt of Court Act 1981.
+        <strong>Editorial, Research &amp; Statutory Notice:</strong> Links point to primary UK publishers, official justice/policy feeds, and consented interview records. Under the Sexual Offences (Amendment) Act 1992, complainants of sexual offences have lifelong statutory anonymity; publish only verified, anonymized, or explicitly consented accounts that protect participant identity and comply with the Contempt of Court Act 1981.
     </footer>
 
     <script>
@@ -504,7 +506,7 @@
             if (cat === "sexual-offences") {
                 return '<span class="cat-badge cat-sexual-offences">Sexual Offences</span>';
             }
-            return '<span class="cat-badge cat-homicide">Homicide &amp; Sexual Offence</span>';
+            return '<span class="cat-badge cat-research">Research &amp; Courts</span>';
         }
 
         function matchesSearch(fields) {
@@ -513,35 +515,13 @@
             return fields.some((f) => String(f || "").toLowerCase().includes(q));
         }
 
-        function renderStories() {
-            const section = document.getElementById("dispatches-section");
-            const grid = document.getElementById("stories-grid");
-            const countLabel = document.getElementById("visible-count");
-
-            if (activeFilter === "interviews") {
-                section.style.display = "none";
+        function renderCardList(items, gridEl, countEl, singular, plural) {
+            countEl.textContent = `${items.length} ${items.length === 1 ? singular : plural}`;
+            if (!items.length) {
+                gridEl.innerHTML = '<p class="mono-tag">No matching items for this filter.</p>';
                 return;
             }
-            section.style.display = "block";
-
-            const filtered = allStories.filter((story) => {
-                let matchesCat = true;
-                if (activeFilter === "homicide" || activeFilter === "sexual-offences") {
-                    matchesCat = story.category === activeFilter || story.category === "both";
-                } else if (activeFilter === "research") {
-                    matchesCat = story.source_type === "Research & Advocacy";
-                }
-                return matchesCat && matchesSearch([story.title, story.summary, story.outlet, story.region, story.source_type]);
-            });
-
-            countLabel.textContent = `Showing ${filtered.length} report${filtered.length === 1 ? "" : "s"}`;
-
-            if (!filtered.length) {
-                grid.innerHTML = '<p class="mono-tag">No matching reports for this filter.</p>';
-                return;
-            }
-
-            grid.innerHTML = filtered.map((s) => {
+            gridEl.innerHTML = items.map((s) => {
                 const imgHtml = s.image
                     ? `<img class="story-thumb" src="${escapeHTML(s.image)}" alt="" loading="lazy" onerror="this.style.display='none'">`
                     : "";
@@ -553,14 +533,14 @@
                                 <div class="story-body">
                                     <div class="badge-row">
                                         ${badgeMarkup(s.category)}
-                                        <span class="type-badge">${escapeHTML(s.source_type || "News Wire")}</span>
+                                        <span class="region-tag">${escapeHTML(s.region)}</span>
                                     </div>
                                     <h3 class="story-headline">${escapeHTML(s.title)}</h3>
                                     <p class="story-summary">${escapeHTML(s.summary)}</p>
                                 </div>
                             </div>
                             <div class="story-footer">
-                                <span class="outlet-name">${escapeHTML(s.outlet)} &bull; ${escapeHTML(s.region)}</span>
+                                <span class="outlet-name">${escapeHTML(s.outlet)}</span>
                                 <span class="pub-time">${escapeHTML(s.published)}</span>
                             </div>
                         </article>
@@ -569,55 +549,73 @@
             }).join("");
         }
 
-        function renderInterviews() {
-            const section = document.getElementById("interviews-section");
-            const grid = document.getElementById("interviews-grid");
-            const countLabel = document.getElementById("interviews-count");
+        function renderSections() {
+            const wireSection = document.getElementById("wire-section");
+            const researchSection = document.getElementById("research-section");
+            const interviewsSection = document.getElementById("interviews-section");
 
-            if (activeFilter === "research") {
-                section.style.display = "none";
-                return;
-            }
-            section.style.display = "block";
+            const showWire = activeFilter === "all" || activeFilter === "homicide" || activeFilter === "sexual-offences";
+            const showResearch = activeFilter === "all" || activeFilter === "research";
+            const showInterviews = activeFilter === "all" || activeFilter === "interviews" || activeFilter === "homicide" || activeFilter === "sexual-offences";
 
-            const filtered = allInterviews.filter((iv) => {
-                const matchesCat =
-                    activeFilter === "all" ||
-                    activeFilter === "interviews" ||
-                    iv.category === activeFilter ||
-                    iv.category === "both";
-                return matchesCat && matchesSearch([iv.title, iv.quote, iv.context, iv.pseudonym, iv.role]);
-            });
+            wireSection.style.display = showWire ? "block" : "none";
+            researchSection.style.display = showResearch ? "block" : "none";
+            interviewsSection.style.display = showInterviews ? "block" : "none";
 
-            countLabel.textContent = `${filtered.length} recorded entr${filtered.length === 1 ? "y" : "ies"}`;
-
-            if (!filtered.length) {
-                grid.innerHTML = '<p class="mono-tag">No matching interview entries for this filter.</p>';
-                return;
+            if (showWire) {
+                const wireItems = allStories.filter((s) => {
+                    const isCase = s.category === "homicide" || s.category === "sexual-offences";
+                    const matchesCat = activeFilter === "all" || s.category === activeFilter;
+                    return isCase && matchesCat && matchesSearch([s.title, s.summary, s.outlet, s.region]);
+                });
+                renderCardList(wireItems, document.getElementById("wire-grid"), document.getElementById("wire-count"), "report", "reports");
             }
 
-            grid.innerHTML = filtered.map((iv) => {
-                const linkHtml = iv.source_url
-                    ? `<a href="${escapeHTML(iv.source_url)}" target="_blank" rel="noopener noreferrer" style="color: #67d4cb; text-decoration: none; font-weight: 700;">Source Record &rarr;</a>`
-                    : '<span class="pub-time">Archive Record</span>';
-                return `
-                    <article class="interview-card">
-                        <div class="interview-body">
-                            <div class="badge-row">
-                                ${badgeMarkup(iv.category || "sexual-offences")}
-                                <span class="region-tag">${escapeHTML(iv.role || "Testimony")}</span>
-                            </div>
-                            <h3 class="story-headline">${escapeHTML(iv.title)}</h3>
-                            <blockquote class="interview-quote">&ldquo;${escapeHTML(iv.quote)}&rdquo;</blockquote>
-                            <p class="story-summary">${escapeHTML(iv.context)}</p>
-                        </div>
-                        <div class="story-footer">
-                            <span class="outlet-name">${escapeHTML(iv.pseudonym || "Anonymized")}</span>
-                            ${linkHtml}
-                        </div>
-                    </article>
-                `;
-            }).join("");
+            if (showResearch) {
+                const researchItems = allStories.filter((s) => {
+                    return s.category === "research" && matchesSearch([s.title, s.summary, s.outlet, s.region]);
+                });
+                renderCardList(researchItems, document.getElementById("research-grid"), document.getElementById("research-count"), "item", "items");
+            }
+
+            if (showInterviews) {
+                const interviewItems = allInterviews.filter((iv) => {
+                    const matchesCat =
+                        activeFilter === "all" ||
+                        activeFilter === "interviews" ||
+                        iv.category === activeFilter;
+                    return matchesCat && matchesSearch([iv.title, iv.quote, iv.context, iv.pseudonym, iv.role]);
+                });
+                const grid = document.getElementById("interviews-grid");
+                const countLabel = document.getElementById("interviews-count");
+                countLabel.textContent = `${interviewItems.length} ${interviewItems.length === 1 ? "entry" : "entries"}`;
+                if (!interviewItems.length) {
+                    grid.innerHTML = '<p class="mono-tag">No matching interview entries for this filter.</p>';
+                } else {
+                    grid.innerHTML = interviewItems.map((iv) => {
+                        const linkHtml = iv.source_url
+                            ? `<a href="${escapeHTML(iv.source_url)}" target="_blank" rel="noopener noreferrer" style="color: #67d4cb; text-decoration: none; font-weight: 700;">Source Record &rarr;</a>`
+                            : '<span class="pub-time">Archive Record</span>';
+                        return `
+                            <article class="interview-card">
+                                <div class="interview-body">
+                                    <div class="badge-row">
+                                        ${badgeMarkup(iv.category || "sexual-offences")}
+                                        <span class="region-tag">${escapeHTML(iv.role || "Testimony")}</span>
+                                    </div>
+                                    <h3 class="story-headline">${escapeHTML(iv.title)}</h3>
+                                    <blockquote class="interview-quote">&ldquo;${escapeHTML(iv.quote)}&rdquo;</blockquote>
+                                    <p class="story-summary">${escapeHTML(iv.context)}</p>
+                                </div>
+                                <div class="story-footer">
+                                    <span class="outlet-name">${escapeHTML(iv.pseudonym || "Anonymized")}</span>
+                                    ${linkHtml}
+                                </div>
+                            </article>
+                        `;
+                    }).join("");
+                }
+            }
         }
 
         function bindControls() {
@@ -644,15 +642,13 @@
                     document.querySelectorAll(".pill").forEach((b) => b.classList.remove("active"));
                     btn.classList.add("active");
                     activeFilter = btn.dataset.filter || "all";
-                    renderStories();
-                    renderInterviews();
+                    renderSections();
                 });
             });
 
             searchInput.addEventListener("input", (e) => {
                 searchQuery = e.target.value || "";
-                renderStories();
-                renderInterviews();
+                renderSections();
             });
         }
 
@@ -664,19 +660,17 @@
                 allStories = data.stories || [];
                 allInterviews = data.interviews || [];
 
-                const researchCount = allStories.filter((s) => s.source_type === "Research & Advocacy").length;
-                document.getElementById("stat-total").textContent = String(allStories.length);
                 document.getElementById("stat-homicide").textContent = String(data.counts?.homicide || 0);
                 document.getElementById("stat-sex").textContent = String(data.counts?.sexual_offences || 0);
-                document.getElementById("stat-research").textContent = String(researchCount + allInterviews.length);
+                document.getElementById("stat-research").textContent = String(data.counts?.research || 0);
+                document.getElementById("stat-interviews").textContent = String(allInterviews.length);
                 document.getElementById("stat-updated").textContent = data.updated_at || "--";
                 document.getElementById("briefing-mode").textContent = data.briefing_mode || "Index Digest";
                 document.getElementById("briefing-body").innerHTML = data.briefing_html || "";
 
-                renderStories();
-                renderInterviews();
+                renderSections();
             } catch (err) {
-                document.getElementById("stories-grid").innerHTML =
+                document.getElementById("wire-grid").innerHTML =
                     '<p class="mono-tag">Unable to load uk_crime_stories.json. Run build_crimeindex.py first.</p>';
             }
         }

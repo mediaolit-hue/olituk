@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>UK Live Music Venues — Floating HUD Map</title>
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+</head>
+<body style="height:100vh;width:100vw;margin:0;padding:0;overflow:hidden;background:#0b0d11;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;color:#f3f1eb;">
+  <div id="map" style="height:100%;width:100%;background:#0b0d11;"></div>
+
+  <div style="position:fixed;top:14px;left:14px;z-index:1000;width:min(560px,calc(100vw - 28px));background:rgba(15,18,25,0.88);backdrop-filter:blur(10px);border:1px solid rgba(255,255,255,0.14);border-radius:10px;padding:12px 14px;box-shadow:0 12px 32px rgba(0,0,0,0.45);box-sizing:border-box;">
+    <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:8px;">
+      <h1 style="margin:0;font-size:1.05rem;letter-spacing:0.3px;">UK Live Music Venues</h1>
+      <span id="countLabel" style="font-size:0.78rem;color:#7ce3d9;font-weight:600;"></span>
+    </div>
+    <div style="display:flex;gap:8px;flex-wrap:wrap;margin-bottom:8px;">
+      <input type="search" id="q" placeholder="Search venue, city, genre, deal, or stay..." style="flex:1;min-width:180px;background:rgba(25,30,41,0.92);color:#f3f1eb;border:1px solid rgba(255,255,255,0.16);border-radius:6px;padding:7px 10px;font-size:0.84rem;box-sizing:border-box;" />
+      <select id="citySel" style="background:rgba(25,30,41,0.92);color:#f3f1eb;border:1px solid rgba(255,255,255,0.16);border-radius:6px;padding:7px 10px;font-size:0.84rem;">
+        <option value="">All Cities</option>
+      </select>
+      <button type="button" id="resetBtn" style="background:rgba(31,37,50,0.95);color:#f3f1eb;border:1px solid rgba(255,255,255,0.16);border-radius:6px;padding:7px 11px;font-size:0.84rem;cursor:pointer;">Reset</button>
+    </div>
+    <div id="regionPills" style="display:flex;flex-wrap:wrap;gap:5px;"></div>
+  </div>
+
+  <div id="cardsPanel" style="position:fixed;top:14px;right:14px;bottom:14px;z-index:1000;width:min(410px,calc(100vw - 28px));background:rgba(15,18,25,0.88);backdrop-filter:blur(10px);border:1px solid rgba(255,255,255,0.14);border-radius:10px;padding:12px;overflow-y:auto;box-shadow:0 12px 32px rgba(0,0,0,0.45);box-sizing:border-box;"></div>
+
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+  <script>
+    const VENUES = [{"name": "Bush Hall", "city": "London", "region": "London", "lat": 51.5051, "lng": -0.2256, "website": "https://bushhallmusic.co.uk/", "genres": "Indie, Soul, Rock, Pop, Alternative", "deal_type": "Ticketed / Promoter deal", "exchange_offer": "Main hall stage, PA & production room", "accommodation": "No accommodation provided", "notes": "Shepherd's Bush independent live venue"}, {"name": "Cafe OTO", "city": "London", "region": "London", "lat": 51.5476, "lng": -0.0752, "website": "https://www.cafeoto.co.uk/", "genres": "Experimental, Jazz, Improv, Avant-Garde, Alt", "deal_type": "Ticketed / Door share or negotiated fee", "exchange_offer": "Intimate listening room & dedicated sound setup", "accommodation": "No accommodation provided", "notes": "Dalston experimental & live music space"}, {"name": "Colours Hoxton", "city": "London", "region": "London", "lat": 51.5269, "lng": -0.0789, "website": "https://colourshoxton.com/", "genres": "Indie, Electronic, Alt-Pop, Rock, Live Bands", "deal_type": "Ticketed / Split or guarantee by draw", "exchange_offer": "Hoxton live room, PA & bar", "accommodation": "No accommodation provided", "notes": "Hoxton live room"}, {"name": "MOTH Club", "city": "London", "region": "London", "lat": 51.5469, "lng": -0.0554, "website": "https://mothclub.co.uk/", "genres": "Indie, Alt-Rock, Pop, Electronic, Live Bands", "deal_type": "Ticketed / Split / Guarantee depending on draw & promoter", "exchange_offer": "Stage, PA, lighting & Hackney live room", "accommodation": "No accommodation provided", "notes": "Hackney live venue & club room"}, {"name": "Oslo Hackney", "city": "London", "region": "London", "lat": 51.5471, "lng": -0.0548, "website": "https://www.oslohackney.com/", "genres": "Indie, Pop, Alt-Rock, Electronic", "deal_type": "Ticketed / Split or negotiated deal", "exchange_offer": "Hackney live venue & kitchen/bar space", "accommodation": "No accommodation provided", "notes": "Hackney live music venue"}, {"name": "Ronnie Scott's Jazz Club", "city": "London", "region": "London", "lat": 51.5134, "lng": -0.1314, "website": "https://www.ronniescotts.co.uk/", "genres": "Jazz, Soul, Funk, Fusion", "deal_type": "Curated / Contracted artist booking", "exchange_offer": "Club stage, house sound & dedicated jazz audience", "accommodation": "No accommodation provided", "notes": "Soho jazz & live music club"}, {"name": "The 100 Club", "city": "London", "region": "London", "lat": 51.5162, "lng": -0.1367, "website": "https://www.the100club.co.uk/", "genres": "Rock, Blues, Punk, Soul, R&B, Indie", "deal_type": "Ticketed / Promoter deal (verify with booker)", "exchange_offer": "Historic basement stage, sound & central London room", "accommodation": "No accommodation provided", "notes": "Oxford Street live music venue"}, {"name": "The George Tavern", "city": "London", "region": "London", "lat": 51.5096, "lng": -0.0628, "website": "https://www.thegeorgetavern.co.uk/", "genres": "Indie, Alternative, Punk, Live Bands", "deal_type": "Door split / Night deal (confirm with booker)", "exchange_offer": "East London pub stage & late-night crowd", "accommodation": "No accommodation provided", "notes": "Shadwell pub & live music"}, {"name": "The Lexington", "city": "London", "region": "London", "lat": 51.5318, "lng": -0.1112, "website": "https://thelexington.co.uk/", "genres": "Indie, Americana, Country, Garage, Rock", "deal_type": "Door split / Ticketed show (confirm with promoter)", "exchange_offer": "Upstairs live room & bar", "accommodation": "No accommodation provided", "notes": "Islington live venue & bar"}, {"name": "The Troubadour", "city": "London", "region": "London", "lat": 51.4917, "lng": -0.1932, "website": "https://www.troubadourlondon.com/", "genres": "Folk, Acoustic, Singer-Songwriter, Roots, Indie", "deal_type": "Ticketed / Door split or set deal (confirm with booker)", "exchange_offer": "Intimate live room & stage", "accommodation": "No accommodation provided", "notes": "Earls Court live music venue"}, {"name": "The Windmill", "city": "London", "region": "London", "lat": 51.4547, "lng": -0.1187, "website": "https://www.windmillbrixton.co.uk/", "genres": "Indie, Post-Punk, Rock, Alternative", "deal_type": "Door split / Ticketed bill (confirm per promoter)", "exchange_offer": "House PA, stage & local gig night audience; confirm engineer/backline", "accommodation": "No hotel provided; check local artist contacts", "notes": "Brixton grassroots live pub"}, {"name": "Union Chapel", "city": "London", "region": "London", "lat": 51.5439, "lng": -0.1031, "website": "https://unionchapel.org.uk/", "genres": "Indie, Folk, Singer-Songwriter, Chamber, Acoustic", "deal_type": "Promoter / Event deal (verify per show)", "exchange_offer": "Acoustic hall & charity/arts venue platform", "accommodation": "No accommodation provided", "notes": "Islington live music & arts venue"}, {"name": "Hare & Hounds", "city": "Birmingham", "region": "Midlands", "lat": 52.4357, "lng": -1.8944, "website": "https://hareandhoundskingsheath.co.uk/", "genres": "Indie, Reggae, Soul, Electronic, Rock", "deal_type": "Ticketed / Promoter deal (confirm with booker)", "exchange_offer": "Kings Heath live rooms & established audience", "accommodation": "No accommodation provided", "notes": "Kings Heath live music venue"}, {"name": "The Flapper", "city": "Birmingham", "region": "Midlands", "lat": 52.4765, "lng": -1.9122, "website": "https://www.theflapper.co.uk/", "genres": "Rock, Punk, Indie, Metal, Live Bands", "deal_type": "Door split / Gig deal (confirm with booker)", "exchange_offer": "Canal-side live room & bar", "accommodation": "No accommodation provided", "notes": "Birmingham canal-side live venue"}, {"name": "The Flowerpot", "city": "Derby", "region": "Midlands", "lat": 52.9278, "lng": -1.4814, "website": "https://www.flowerpotderby.com/", "genres": "Rock, Blues, Indie, Tribute, Live Bands", "deal_type": "Ticketed / Gig deal (confirm with booker)", "exchange_offer": "Derby city-centre grassroots live room", "accommodation": "No accommodation provided", "notes": "Derby grassroots live venue"}, {"name": "The Hairy Dog", "city": "Derby", "region": "Midlands", "lat": 52.9225, "lng": -1.4748, "website": "https://www.thehairydogderby.co.uk/", "genres": "Rock, Metal, Punk, Indie, Alternative", "deal_type": "Ticketed / Promoter deal (confirm with booker)", "exchange_offer": "Derby grassroots venue & stage", "accommodation": "No accommodation provided", "notes": "Derby live music venue"}, {"name": "Southside", "city": "Lincoln", "region": "Midlands", "lat": 53.2244, "lng": -0.5389, "website": "https://www.southsidelincs.com/", "genres": "Rock, Indie, Punk, Live Bands", "deal_type": "Door split / Gig deal (confirm with booker)", "exchange_offer": "Lincoln live music venue & pub", "accommodation": "No accommodation provided", "notes": "Lincoln live music venue & pub"}, {"name": "The Drill", "city": "Lincoln", "region": "Midlands", "lat": 53.2266, "lng": -0.5425, "website": "https://www.lincolndrill.co.uk/", "genres": "Indie, Rock, Folk, Comedy, Live Music", "deal_type": "Ticketed / Event deal", "exchange_offer": "Performance hall & stage", "accommodation": "No accommodation provided", "notes": "Lincoln live music & performance"}, {"name": "Billy Bootleggers", "city": "Nottingham", "region": "Midlands", "lat": 52.9537, "lng": -1.1446, "website": "https://billybootleggers.club/", "genres": "Rockabilly, Punk, Blues, Garage, Rock", "deal_type": "Door split / Night deal (confirm with booker)", "exchange_offer": "Basement live bar & rock/alternative crowd", "accommodation": "No accommodation provided", "notes": "Nottingham live music bar"}, {"name": "Metronome", "city": "Nottingham", "region": "Midlands", "lat": 52.9502, "lng": -1.1469, "website": "https://metronome.uk.com/", "genres": "Indie, Electronic, Alt, Live Bands", "deal_type": "Ticketed / Event deal (MU Fair Play)", "exchange_offer": "City-centre live venue & AV setup", "accommodation": "No accommodation provided", "notes": "Nottingham live music venue"}, {"name": "The Bodega", "city": "Nottingham", "region": "Midlands", "lat": 52.9542, "lng": -1.1453, "website": "https://www.bodeganottingham.com/", "genres": "Indie, Alternative, Rock, Pop", "deal_type": "Ticketed / Promoter deal (confirm with booker)", "exchange_offer": "Live music venue & bar in Nottingham", "accommodation": "No accommodation provided", "notes": "Nottingham grassroots live venue"}, {"name": "The Sugarmill", "city": "Stoke-on-Trent", "region": "Midlands", "lat": 53.0167, "lng": -2.1819, "website": "https://www.thesugarmill.co.uk/", "genres": "Indie, Rock, Alternative, Live Bands", "deal_type": "Ticketed / Promoter deal", "exchange_offer": "Grassroots venue & club night", "accommodation": "No accommodation provided", "notes": "Stoke-on-Trent grassroots venue"}, {"name": "The Robin", "city": "Wolverhampton", "region": "Midlands", "lat": 52.5878, "lng": -2.1292, "website": "https://therobin.co.uk/", "genres": "Rock, Blues, Prog, Indie, Live Music", "deal_type": "Ticketed / Event deal", "exchange_offer": "Live music venue & stage", "accommodation": "No accommodation provided", "notes": "Wolverhampton live music venue"}, {"name": "Future Yard", "city": "Birkenhead", "region": "North West", "lat": 53.3945, "lng": -3.0148, "website": "https://futureyard.org/", "genres": "Indie, Post-Punk, Rock, Alternative, Electronic", "deal_type": "Ticketed / Grassroots deal (confirm with booker)", "exchange_offer": "Grassroots venue stage, sound & artist support", "accommodation": "Confirm with venue", "notes": "Birkenhead grassroots music venue"}, {"name": "Albert Halls", "city": "Bolton", "region": "North West", "lat": 53.5778, "lng": -2.4294, "website": "https://www.alberthalls-bolton.co.uk/", "genres": "Rock, Tribute, Pop, Comedy, Live Music", "deal_type": "Hire / Promoter deal", "exchange_offer": "Town-centre hall & stage", "accommodation": "No accommodation provided", "notes": "Bolton live music & performance hall"}, {"name": "The Grand Venue", "city": "Clitheroe", "region": "North West", "lat": 53.8712, "lng": -2.3917, "website": "https://www.thegrandvenue.co.uk/", "genres": "Rock, Indie, Blues, Soul, Live Bands", "deal_type": "Ticketed / Promoter deal (MU Fair Play)", "exchange_offer": "Independent music & arts venue stage", "accommodation": "Confirm with venue", "notes": "Ribble Valley independent music & arts"}, {"name": "Arts Club", "city": "Liverpool", "region": "North West", "lat": 53.4052, "lng": -2.9746, "website": "https://artsclubliverpool.com/", "genres": "Indie, Rock, Hip-Hop, Electronic, Live", "deal_type": "Ticketed / Promoter deal", "exchange_offer": "Multi-room live venue & club spaces", "accommodation": "No accommodation provided", "notes": "Liverpool live music venue"}, {"name": "Jacaranda", "city": "Liverpool", "region": "North West", "lat": 53.4016, "lng": -2.9776, "website": "https://thejacaranda.co.uk/", "genres": "Indie, Rock, Britpop, Live Bands", "deal_type": "Door split / Night deal (confirm with booker)", "exchange_offer": "Basement live space & Liverpool city crowd", "accommodation": "No accommodation provided", "notes": "Liverpool live music bar & basement"}, {"name": "Albert Hall", "city": "Manchester", "region": "North West", "lat": 53.4783, "lng": -2.2501, "website": "https://alberthallmanchester.com/", "genres": "Rock, Indie, Electronic, Pop, Live", "deal_type": "Promoter / Ticketed deal", "exchange_offer": "Large hall stage & production", "accommodation": "No accommodation provided", "notes": "Manchester live music hall"}, {"name": "Band on the Wall", "city": "Manchester", "region": "North West", "lat": 53.4857, "lng": -2.2314, "website": "https://bandonthewall.org/", "genres": "Jazz, World, Soul, Electronic, Indie", "deal_type": "Ticketed / Contracted deal", "exchange_offer": "Independent venue stage, sound & bar/cocoon", "accommodation": "No accommodation provided", "notes": "Manchester independent live venue"}, {"name": "Gullivers", "city": "Manchester", "region": "North West", "lat": 53.4844, "lng": -2.2319, "website": "https://gulliversnq.info/", "genres": "Indie, Rock, Folk, Blues, Acoustic", "deal_type": "Door split / Split or negotiable (confirm with booker)", "exchange_offer": "Upstairs live room & Northern Quarter pub crowd", "accommodation": "No accommodation provided", "notes": "Northern Quarter live music pub"}, {"name": "Night & Day Café", "city": "Manchester", "region": "North West", "lat": 53.4836, "lng": -2.2325, "website": "https://nightnday.org/", "genres": "Indie, Alternative, Garage, Rock, Pop", "deal_type": "Door split / Ticketed bill (confirm with promoter)", "exchange_offer": "Northern Quarter grassroots live room & PA", "accommodation": "No accommodation provided", "notes": "Northern Quarter grassroots live room"}, {"name": "Oh Yeah Music Centre", "city": "Belfast", "region": "Scotland, Wales & Northern Ireland", "lat": 54.6022, "lng": -5.9234, "website": "https://www.ohyeahbelfast.com/", "genres": "Indie, Rock, Pop, Singer-Songwriter, Live", "deal_type": "Ticketed / Music hub deal (MU Fair Play)", "exchange_offer": "Live venue & music hub in Belfast", "accommodation": "No accommodation provided", "notes": "Belfast live venue & music hub"}, {"name": "The Black Box", "city": "Belfast", "region": "Scotland, Wales & Northern Ireland", "lat": 54.6026, "lng": -5.9255, "website": "https://www.blackboxbelfast.com/", "genres": "Folk, Indie, Jazz, Spoken Word, Live Music", "deal_type": "Ticketed / Arts deal (MU Fair Play)", "exchange_offer": "Arts & live music venue rooms", "accommodation": "No accommodation provided", "notes": "Belfast arts & live music venue"}, {"name": "Clwb Ifor Bach", "city": "Cardiff", "region": "Scotland, Wales & Northern Ireland", "lat": 51.4813, "lng": -3.1816, "website": "https://clwb.net/", "genres": "Indie, Rock, Welsh Language, Electronic, Live", "deal_type": "Ticketed / Promoter deal (confirm with booker)", "exchange_offer": "Multi-floor live music venue in Cardiff", "accommodation": "No accommodation provided", "notes": "Cardiff multi-floor live venue"}, {"name": "Depot Cardiff", "city": "Cardiff", "region": "Scotland, Wales & Northern Ireland", "lat": 51.4727, "lng": -3.1755, "website": "https://depotcardiff.com/", "genres": "Indie, Electronic, Pop, Live Events", "deal_type": "Ticketed / Event deal", "exchange_offer": "Large live & events space", "accommodation": "No accommodation provided", "notes": "Cardiff live music & events space"}, {"name": "Nerve Centre", "city": "Derry", "region": "Scotland, Wales & Northern Ireland", "lat": 54.9964, "lng": -7.3264, "website": "https://nervecentre.org/", "genres": "Indie, Rock, Electronic, Creative Arts, Live", "deal_type": "Ticketed / Arts deal (MU Fair Play)", "exchange_offer": "Creative media arts & music venue", "accommodation": "No accommodation provided", "notes": "Derry creative arts & music venue"}, {"name": "Sneaky Pete's", "city": "Edinburgh", "region": "Scotland, Wales & Northern Ireland", "lat": 55.9481, "lng": -3.1886, "website": "https://www.sneakypetesclub.co.uk/", "genres": "Indie, Electronic, Hip-Hop, Alt, Live", "deal_type": "Ticketed / Club & live deal (confirm with booker)", "exchange_offer": "Cowgate intimate live & club room", "accommodation": "No accommodation provided", "notes": "Edinburgh Cowgate live venue"}, {"name": "King Tut's Wah Wah Hut", "city": "Glasgow", "region": "Scotland, Wales & Northern Ireland", "lat": 55.8626, "lng": -4.2654, "website": "https://www.kingtuts.co.uk/", "genres": "Indie, Rock, Pop, Alternative, Live", "deal_type": "Ticketed / Promoter deal (confirm with booker)", "exchange_offer": "Glasgow grassroots live room & stage", "accommodation": "No accommodation provided", "notes": "Glasgow grassroots live venue"}, {"name": "Mono", "city": "Glasgow", "region": "Scotland, Wales & Northern Ireland", "lat": 55.8594, "lng": -4.2422, "website": "https://monocafebar.com/", "genres": "Indie, Post-Rock, Experimental, DIY, Live", "deal_type": "Ticketed / Door share or deal (confirm with booker)", "exchange_offer": "Cafe, bar & DIY live performance space", "accommodation": "No accommodation provided", "notes": "Glasgow cafe, bar & DIY live venue"}, {"name": "Nice N Sleazy", "city": "Glasgow", "region": "Scotland, Wales & Northern Ireland", "lat": 55.8648, "lng": -4.2627, "website": "https://www.nicensleazy.com/", "genres": "Indie, Punk, Garage, Rock, Alternative", "deal_type": "Door split / Gig deal (confirm with booker)", "exchange_offer": "Basement live room & bar", "accommodation": "No accommodation provided", "notes": "Glasgow basement live room"}, {"name": "Le Pub", "city": "Newport", "region": "Scotland, Wales & Northern Ireland", "lat": 51.5882, "lng": -2.9964, "website": "https://www.lepublicspace.co.uk/", "genres": "Punk, Indie, Rock, Alternative, DIY", "deal_type": "Door split / Grassroots deal (confirm with booker)", "exchange_offer": "Independent grassroots live venue & bar", "accommodation": "Confirm with venue", "notes": "Newport grassroots music venue"}, {"name": "The Bunkhouse", "city": "Swansea", "region": "Scotland, Wales & Northern Ireland", "lat": 51.6214, "lng": -3.9436, "website": "https://www.thebunkhouseswansea.com/", "genres": "Rock, Indie, Punk, Metal, Live Bands", "deal_type": "Ticketed / Gig deal (confirm with booker)", "exchange_offer": "Live music venue & stage in Swansea", "accommodation": "No accommodation provided", "notes": "Swansea live music venue"}, {"name": "Daltons", "city": "Brighton", "region": "South West, South East & East", "lat": 50.8195, "lng": -0.1361, "website": "https://www.daltonsbrighton.co.uk/", "genres": "Electronic, Indie, Rock, Club & Live", "deal_type": "Event / Promoter deal", "exchange_offer": "Seafront arches venue", "accommodation": "No accommodation provided", "notes": "Brighton seafront arches venue"}, {"name": "The Folklore Rooms", "city": "Brighton", "region": "South West, South East & East", "lat": 50.8256, "lng": -0.1389, "website": "https://www.thefolklorerooms.co.uk/", "genres": "Folk, Indie, Acoustic, Spoken Word, Live", "deal_type": "Ticketed / Event deal (confirm with booker)", "exchange_offer": "Live music & performance room", "accommodation": "No accommodation provided", "notes": "Brighton live music & performance"}, {"name": "The Prince Albert", "city": "Brighton", "region": "South West, South East & East", "lat": 50.8294, "lng": -0.1413, "website": "https://princealbertbrighton.co.uk/", "genres": "Indie, Punk, Rock, Alternative, Live", "deal_type": "Door split / Gig deal (confirm with booker)", "exchange_offer": "Brighton grassroots live pub & upstairs room", "accommodation": "No accommodation provided", "notes": "Brighton grassroots live pub"}, {"name": "Bristol Beacon", "city": "Bristol", "region": "South West, South East & East", "lat": 51.4557, "lng": -2.5978, "website": "https://bristolbeacon.org/", "genres": "Multi-genre, Jazz, Indie, Classical, Live", "deal_type": "Promoter / Venue deal (MU Fair Play)", "exchange_offer": "Multi-space music venue & halls", "accommodation": "No accommodation provided", "notes": "Bristol multi-space music venue"}, {"name": "Cube Microplex", "city": "Bristol", "region": "South West, South East & East", "lat": 51.4596, "lng": -2.5872, "website": "https://cubecinema.com/", "genres": "Experimental, AV, Indie, Avant-Garde, Live", "deal_type": "Event / Ticketed deal", "exchange_offer": "Volunteer-run arts cinema & performance space", "accommodation": "No accommodation provided", "notes": "Bristol arts & live performances"}, {"name": "Rough Trade Bristol", "city": "Bristol", "region": "South West, South East & East", "lat": 51.4564, "lng": -2.5955, "website": "https://www.roughtrade.com/", "genres": "Indie, Alt, Singer-Songwriter, Live Sessions", "deal_type": "In-store / Event booking (confirm with store/promoter)", "exchange_offer": "Live performance space & music community", "accommodation": "No accommodation provided", "notes": "Bristol live & in-store gigs"}, {"name": "Strange Brew", "city": "Bristol", "region": "South West, South East & East", "lat": 51.4561, "lng": -2.5923, "website": "https://www.strangebrewbristol.com/", "genres": "Jazz, Electronic, Experimental, Indie, Live", "deal_type": "Ticketed / Door share or deal (confirm with booker)", "exchange_offer": "Independent live room, bar & arts space", "accommodation": "No accommodation provided", "notes": "Bristol independent live & arts"}, {"name": "The Louisiana", "city": "Bristol", "region": "South West, South East & East", "lat": 51.4464, "lng": -2.5967, "website": "https://www.thelouisiana.net/", "genres": "Indie, Rock, Singer-Songwriter, Alt, Live", "deal_type": "Ticketed / Grassroots deal (confirm with booker)", "exchange_offer": "Grassroots live room & Bristol gig circuit", "accommodation": "No accommodation provided", "notes": "Bristol grassroots live room"}, {"name": "Thekla", "city": "Bristol", "region": "South West, South East & East", "lat": 51.4488, "lng": -2.5998, "website": "https://www.theklabristol.co.uk/", "genres": "Indie, Rock, Alternative, Electronic, Live", "deal_type": "Ticketed / Promoter deal", "exchange_offer": "Floating harbour venue & live room", "accommodation": "No accommodation provided", "notes": "Bristol live music boat/venue"}, {"name": "HOT BOX Live", "city": "Chelmsford", "region": "South West, South East & East", "lat": 51.7356, "lng": 0.4765, "website": "https://hotboxlive.co.uk/", "genres": "Indie, Rock, Punk, Acoustic, Live Bands", "deal_type": "Ticketed / Grassroots deal (MU Fair Play)", "exchange_offer": "Central live music venue & grassroots stage", "accommodation": "No accommodation provided", "notes": "Chelmsford live music venue"}, {"name": "The Cornish Bank", "city": "Falmouth", "region": "South West, South East & East", "lat": 50.1538, "lng": -5.0666, "website": "https://thecornishbank.com/", "genres": "Folk, Experimental, Indie, World, Live", "deal_type": "Ticketed / Door share or deal (confirm with booker)", "exchange_offer": "Independent live room & community space", "accommodation": "Confirm with venue", "notes": "Falmouth independent live venue"}, {"name": "Where Else?", "city": "Margate", "region": "South West, South East & East", "lat": 51.3849, "lng": 1.3819, "website": "https://whereelse.live/", "genres": "Indie, Electronic, Punk, Alternative, Live", "deal_type": "Ticketed / Event deal", "exchange_offer": "Margate grassroots music venue & bar", "accommodation": "No accommodation provided", "notes": "Margate grassroots music venue"}, {"name": "Strings Bar & Venue", "city": "Newport (Isle of Wight)", "region": "South West, South East & East", "lat": 50.7014, "lng": -1.2912, "website": "https://www.stringsbarandvenue.com/", "genres": "Rock, Indie, Punk, Live Bands", "deal_type": "Ticketed / Gig deal", "exchange_offer": "Isle of Wight live music venue & stage", "accommodation": "Confirm with venue", "notes": "Isle of Wight live music venue"}, {"name": "Café Momus", "city": "Plymouth", "region": "South West, South East & East", "lat": 50.3728, "lng": -4.1419, "website": "https://cafemomus.com/", "genres": "Folk, Acoustic, Jazz, Indie, Community Live", "deal_type": "Community / Gig deal (MU Fair Play)", "exchange_offer": "Community venue & bar room", "accommodation": "No accommodation provided", "notes": "Plymouth community live venue"}, {"name": "THE DEPØ", "city": "Plymouth", "region": "South West, South East & East", "lat": 50.3712, "lng": -4.1422, "website": "https://www.thedepovenue.com/", "genres": "Indie, Rock, Electronic, Live Bands", "deal_type": "Ticketed / Event deal (MU Fair Play)", "exchange_offer": "Plymouth city-centre venue & stage", "accommodation": "No accommodation provided", "notes": "Plymouth live music venue"}, {"name": "The Etsome Arms", "city": "Somerton", "region": "South West, South East & East", "lat": 51.0596, "lng": -2.7376, "website": "https://www.theetsome.com/", "genres": "Folk, Roots, Acoustic, Live Bands", "deal_type": "Pub gig / Negotiated deal (MU Fair Play)", "exchange_offer": "Small live music pub in Somerset", "accommodation": "Confirm with venue", "notes": "Somerset small live music pub"}, {"name": "The Joiners", "city": "Southampton", "region": "South West, South East & East", "lat": 50.9114, "lng": -1.4046, "website": "https://joinerslive.co.uk/", "genres": "Indie, Rock, Punk, Emo, Live Bands", "deal_type": "Ticketed / Grassroots deal (confirm with booker)", "exchange_offer": "Intimate grassroots live venue", "accommodation": "No accommodation provided", "notes": "Southampton grassroots live venue"}, {"name": "The Forum", "city": "Tunbridge Wells", "region": "South West, South East & East", "lat": 51.1328, "lng": 0.2647, "website": "https://www.twforum.co.uk/", "genres": "Indie, Rock, Punk, Alt, Live Bands", "deal_type": "Ticketed / Grassroots deal (confirm with booker)", "exchange_offer": "Independent grassroots live venue", "accommodation": "No accommodation provided", "notes": "Tunbridge Wells grassroots live venue"}, {"name": "Belgrave Music Hall", "city": "Leeds", "region": "Yorkshire & North East", "lat": 53.8027, "lng": -1.5425, "website": "https://belgravemusichall.com/", "genres": "Indie, Rock, Post-Punk, Electronic, Live", "deal_type": "Ticketed / Promoter deal (confirm with booker)", "exchange_offer": "Upstairs venue room, bar & street-food space", "accommodation": "No accommodation provided", "notes": "Leeds live music & venue"}, {"name": "Brudenell Social Club", "city": "Leeds", "region": "Yorkshire & North East", "lat": 53.8124, "lng": -1.5762, "website": "https://www.brudenellsocialclub.co.uk/", "genres": "Indie, Rock, Folk, Punk, Alternative", "deal_type": "Ticketed / Door split or guarantee by bill", "exchange_offer": "Main room & community bar stages with strong Leeds music crowd", "accommodation": "Confirm with venue / local network", "notes": "Headingley grassroots live venue"}, {"name": "Left Bank Leeds", "city": "Leeds", "region": "Yorkshire & North East", "lat": 53.8068, "lng": -1.5648, "website": "https://www.leftbankleeds.org.uk/", "genres": "Indie, Folk, Ambient, Experimental, Arts", "deal_type": "Event / Hire or negotiated deal", "exchange_offer": "Former church arts & live music space", "accommodation": "No accommodation provided", "notes": "Leeds arts & live events space"}, {"name": "The Cluny", "city": "Newcastle", "region": "Yorkshire & North East", "lat": 54.9718, "lng": -1.5944, "website": "https://thecluny.com/", "genres": "Indie, Rock, Americana, Punk, Folk", "deal_type": "Ticketed / Door split or deal by show", "exchange_offer": "Ouseburn live room & bar", "accommodation": "Confirm with venue", "notes": "Ouseburn live music venue"}, {"name": "The Grove", "city": "Newcastle", "region": "Yorkshire & North East", "lat": 54.9675, "lng": -1.5949, "website": "https://www.thegrovenewcastle.co.uk/", "genres": "Jazz, Folk, Americana, Blues, Roots", "deal_type": "Ticketed / Door share (confirm with booker)", "exchange_offer": "Dedicated live music room & bar", "accommodation": "No accommodation provided", "notes": "Newcastle live music & jazz/roots"}, {"name": "Crookes Social Club", "city": "Sheffield", "region": "Yorkshire & North East", "lat": 53.3847, "lng": -1.5061, "website": "https://crookessocial.co.uk/", "genres": "Rock, Indie, Americana, Blues, Live Bands", "deal_type": "Ticketed / Club deal (confirm with booker)", "exchange_offer": "Social club live stage & room", "accommodation": "No accommodation provided", "notes": "Sheffield live music & social club"}, {"name": "Octagon Centre", "city": "Sheffield", "region": "Yorkshire & North East", "lat": 53.3812, "lng": -1.4882, "website": "https://www.sheffieldoctagon.com/", "genres": "Indie, Rock, Pop, Electronic, Live", "deal_type": "Ticketed / Promoter deal", "exchange_offer": "Large live room & sound", "accommodation": "No accommodation provided", "notes": "Sheffield live venue"}, {"name": "Sidney & Matilda", "city": "Sheffield", "region": "Yorkshire & North East", "lat": 53.3746, "lng": -1.4712, "website": "https://www.sidneyandmatilda.com/", "genres": "Punk, Indie, Post-Punk, Electronic, DIY", "deal_type": "Door split / DIY night deal (confirm with booker)", "exchange_offer": "Multi-room independent space & Sheffield grassroots scene", "accommodation": "Confirm with promoter/booker", "notes": "Sheffield multi-room live space"}, {"name": "Yellow Arch", "city": "Sheffield", "region": "Yorkshire & North East", "lat": 53.3883, "lng": -1.4754, "website": "https://www.yellowarch.com/", "genres": "Soul, Funk, Electronic, Indie, Live Bands", "deal_type": "Ticketed / Promoter deal (MU Fair Play)", "exchange_offer": "Studio/venue space & sound setup", "accommodation": "Confirm with venue", "notes": "Sheffield independent live venue"}];
+    const REGIONS = [
+      "All UK",
+      "London",
+      "North West",
+      "Yorkshire & North East",
+      "Midlands",
+      "South West, South East & East",
+      "Scotland, Wales & Northern Ireland"
+    ];
+
+    let activeRegion = "All UK";
+    let selectedKey = "";
+
+    const map = L.map("map", { zoomControl: false }).setView([53.6, -2.3], 6);
+    L.control.zoom({ position: "bottomleft" }).addTo(map);
+    map.getPane("tilePane").style.filter = "invert(100%) hue-rotate(180deg) brightness(0.88) contrast(1.08)";
+
+    L.tileLayer("https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png", {
+      maxZoom: 19,
+      attribution: "&copy; OpenStreetMap contributors"
+    }).addTo(map);
+
+    const layerGroup = L.layerGroup().addTo(map);
+    const pillsEl = document.getElementById("regionPills");
+    const qEl = document.getElementById("q");
+    const cityEl = document.getElementById("citySel");
+    const panelEl = document.getElementById("cardsPanel");
+    const countEl = document.getElementById("countLabel");
+
+    const cities = [...new Set(VENUES.map(v => v.city).filter(Boolean))].sort((a, b) => a.localeCompare(b));
+    cities.forEach(c => {
+      const opt = document.createElement("option");
+      opt.value = c;
+      opt.textContent = c;
+      cityEl.appendChild(opt);
+    });
+
+    function stylePill(btn, active) {
+      btn.setAttribute(
+        "style",
+        `padding:4px 9px;border-radius:999px;font-size:0.76rem;cursor:pointer;border:1px solid ${active ? "#6ce5da" : "rgba(255,255,255,0.16)"};background:${active ? "#1f6f68" : "rgba(24,29,40,0.85)"};color:${active ? "#ffffff" : "#cfd5e3"};font-weight:${active ? "600" : "400"};`
+      );
+    }
+
+    REGIONS.forEach(reg => {
+      const btn = document.createElement("button");
+      btn.type = "button";
+      btn.textContent = reg;
+      stylePill(btn, reg === activeRegion);
+      btn.addEventListener("click", () => {
+        activeRegion = reg;
+        Array.from(pillsEl.children).forEach(p => stylePill(p, p.textContent === reg));
+        render(true);
+      });
+      pillsEl.appendChild(btn);
+    });
+
+    function esc(s) {
+      return String(s || "")
+        .replace(/&/g, "&amp;")
+        .replace(/</g, "&lt;")
+        .replace(/>/g, "&gt;")
+        .replace(/"/g, "&quot;");
+    }
+
+    function venueKey(v) {
+      return `${v.name}|${v.city}`;
+    }
+
+    function filtered() {
+      const terms = qEl.value.trim().toLowerCase().split(/\s+/).filter(Boolean);
+      const city = cityEl.value;
+      return VENUES.filter(v => {
+        if (activeRegion !== "All UK" && v.region !== activeRegion) return false;
+        if (city && v.city !== city) return false;
+        if (terms.length) {
+          const hay = `${v.name} ${v.city} ${v.region} ${v.genres} ${v.deal_type} ${v.exchange_offer} ${v.accommodation} ${v.notes}`.toLowerCase();
+          if (!terms.every(t => hay.includes(t))) return false;
+        }
+        return true;
+      });
+    }
+
+    function zoomToVenue(v) {
+      selectedKey = venueKey(v);
+      map.setView([v.lat, v.lng], 15, { animate: true });
+      render(false);
+    }
+
+    function render(shouldFitBounds) {
+      const items = filtered();
+      layerGroup.clearLayers();
+      panelEl.innerHTML = "";
+      countEl.textContent = `${items.length} / ${VENUES.length} venues`;
+
+      const bounds = [];
+      items.forEach(v => {
+        const key = venueKey(v);
+        const isSel = key === selectedKey;
+        const marker = L.circleMarker([v.lat, v.lng], {
+          radius: isSel ? 9 : 6.5,
+          color: isSel ? "#ffffff" : "#6ce5da",
+          weight: isSel ? 2.5 : 1.5,
+          fillColor: isSel ? "#ff6b57" : "#1ea89b",
+          fillOpacity: 0.9
+        });
+
+        const webLine = v.website
+          ? `<br><a href="${esc(v.website)}" target="_blank" rel="noopener noreferrer" style="color:#6ce5da;text-decoration:underline;">${esc(v.website)}</a>`
+          : "";
+
+        marker.bindPopup(
+          `<strong>${esc(v.name)}</strong> (${esc(v.city)})<br>` +
+          `<b>Music:</b> ${esc(v.genres)}<br>` +
+          `<b>Deal:</b> ${esc(v.deal_type)}<br>` +
+          `<b>Exchange:</b> ${esc(v.exchange_offer)}<br>` +
+          `<b>Stay:</b> ${esc(v.accommodation)}` +
+          webLine
+        );
+        marker.on("click", () => {
+          selectedKey = key;
+          render(false);
+        });
+        marker.addTo(layerGroup);
+        bounds.push([v.lat, v.lng]);
+
+        const card = document.createElement("div");
+        card.setAttribute(
+          "style",
+          `background:rgba(24,29,39,0.92);border:1px solid ${isSel ? "#6ce5da" : "rgba(255,255,255,0.1)"};border-radius:8px;padding:11px 12px;margin-bottom:10px;box-sizing:border-box;`
+        );
+
+        const linkEl = v.website
+          ? `<a href="${esc(v.website)}" target="_blank" rel="noopener noreferrer" style="color:#6ce5da;text-decoration:underline;font-size:0.8rem;">${esc(v.website)}</a>`
+          : `<span style="font-size:0.78rem;color:#9fa8bc;">No website listed</span>`;
+
+        card.innerHTML =
+          `<div style="display:flex;justify-content:space-between;gap:8px;margin-bottom:5px;"><span style="font-weight:700;font-size:0.95rem;">${esc(v.name)}</span><span style="font-size:0.78rem;color:#9fa8bc;">${esc(v.city)}</span></div>` +
+          `<div style="font-size:0.8rem;line-height:1.4;margin:2px 0;color:#e2dfd7;"><span style="color:#8f99ad;font-weight:600;">Music liked:</span> ${esc(v.genres)}</div>` +
+          `<div style="font-size:0.8rem;line-height:1.4;margin:2px 0;color:#e2dfd7;"><span style="color:#8f99ad;font-weight:600;">Pay / Deal:</span> ${esc(v.deal_type)}</div>` +
+          `<div style="font-size:0.8rem;line-height:1.4;margin:2px 0;color:#e2dfd7;"><span style="color:#8f99ad;font-weight:600;">Exchange:</span> ${esc(v.exchange_offer)}</div>` +
+          `<div style="font-size:0.8rem;line-height:1.4;margin:2px 0;color:#e2dfd7;"><span style="color:#8f99ad;font-weight:600;">Accommodation:</span> ${esc(v.accommodation)}</div>` +
+          `<div style="margin-top:7px;display:flex;gap:12px;align-items:center;">${linkEl}<button type="button" style="background:none;border:none;color:#9ebcff;padding:0;text-decoration:underline;font-size:0.8rem;cursor:pointer;">Focus pin</button></div>`;
+
+        card.querySelector("button").addEventListener("click", () => zoomToVenue(v));
+        panelEl.appendChild(card);
+      });
+
+      if (shouldFitBounds && bounds.length > 0) {
+        map.fitBounds(bounds, { padding: [50, 50], maxZoom: 13 });
+      }
+    }
+
+    qEl.addEventListener("input", () => render(true));
+    cityEl.addEventListener("change", () => render(true));
+    document.getElementById("resetBtn").addEventListener("click", () => {
+      activeRegion = "All UK";
+      selectedKey = "";
+      qEl.value = "";
+      cityEl.value = "";
+      Array.from(pillsEl.children).forEach(p => stylePill(p, p.textContent === "All UK"));
+      map.setView([53.6, -2.3], 6);
+      render(false);
+    });
+
+    render(false);
+  </script>
+</body>
+</html>

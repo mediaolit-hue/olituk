@@ -135,6 +135,33 @@
             margin-bottom: 8px;
         }
 
+        .sticky-nav {
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            background-color: var(--bg-cream);
+            max-width: 1350px;
+            margin: 0 auto 15px auto;
+            padding: 10px 0;
+            display: flex;
+            justify-content: center;
+            gap: 15px;
+            overflow-x: auto;
+            white-space: nowrap;
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+            font-size: 0.8rem;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            border-bottom: 1px solid #ddd;
+        }
+        .sticky-nav a {
+            color: var(--text-main);
+            text-decoration: none;
+            font-weight: 700;
+        }
+        .sticky-nav a:hover {
+            text-decoration: underline;
+        }
         .interactive-map-wrapper {
             max-width: 1350px;
             margin: 0 auto 40px auto;
@@ -222,17 +249,6 @@
         }
         .olit-lead-card-link:hover .olit-lead-card {
             border-width: 2px;
-        }
-        .olit-lead-card-wrap {
-            display: flex;
-            flex-direction: column;
-            align-items: flex-start;
-        }
-        .story-video-link {
-            display: inline-block;
-            margin-top: 8px;
-            color: var(--accent-red);
-            font: 700 0.78rem -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
         }
         .olit-lead-img {
             width: 100%;
@@ -345,7 +361,6 @@
             }
         }
     </style>
-    <link rel="stylesheet" href="site-navigation.css">
 </head>
 <body>
     <div class="header-container">
@@ -357,14 +372,6 @@
             Olit UK A.I Summary
         </button>
     </div>
-
-    <nav class="sticky-nav-dark" aria-label="Main navigation">
-        <a href="index.html" aria-current="page">Olit UK</a>
-        <a href="world.html">Olit Globe</a>
-        <a href="videos.html">Olit Videos</a>
-        <a href="discussion.html">Olit Discussion</a>
-        <a href="editorial-policy.html">Editorial Standards</a>
-    </nav>
 
     <section class="ai-briefing-panel" id="ai-briefing-panel" aria-label="Olit UK A.I Summary">
         <div class="ai-briefing-top">
@@ -379,10 +386,28 @@
         </div>
     </section>
 
+    <div class="sticky-nav">
+        <a href="index.html">Olit UK</a> &bull;
+        <a href="world.html">Olit Globe</a> &bull;
+        <a href="videos.html">Olit Video</a> &bull;
+        <a href="discussion.html">Olit Discussion</a>
+    </div>
+
+    <div class="sticky-nav">
+        <a href="#uk-leads">Leading Stories</a> &bull;
+        <a href="#london-se">London &amp; SE</a> &bull;
+        <a href="#scotland">Scotland</a> &bull;
+        <a href="#wales">Wales</a> &bull;
+        <a href="#northern-ireland">Northern Ireland</a> &bull;
+        <a href="#midlands">Midlands</a> &bull;
+        <a href="#north-england">North England</a> &bull;
+        <a href="#uk-politics">Politics</a>
+    </div>
+
     <div class="interactive-map-wrapper">
         <div class="map-instruction">Click directly on any UK region to jump to its feeds</div>
         <div class="map-container">
-            <img src="images/olituk.jpg" alt="UK Interactive Map">
+            <img src="images/olituk.jpg?v=202612161850" alt="UK Interactive Map">
             <a href="#london-se" title="London & South East"><div class="continent-hotspot" style="top: 60%; left: 55%; width: 25%; height: 25%;"></div></a>
             <a href="#scotland" title="Scotland"><div class="continent-hotspot" style="top: 10%; left: 35%; width: 35%; height: 28%;"></div></a>
             <a href="#wales" title="Wales"><div class="continent-hotspot" style="top: 55%; left: 25%; width: 20%; height: 25%;"></div></a>
@@ -393,21 +418,10 @@
         </div>
     </div>
 
-    <nav class="sticky-nav" aria-label="UK regions">
-        <a href="#uk-leads">Leading Stories</a>
-        <a href="#london-se">London &amp; SE</a>
-        <a href="#scotland">Scotland</a>
-        <a href="#wales">Wales</a>
-        <a href="#northern-ireland">Northern Ireland</a>
-        <a href="#midlands">Midlands</a>
-        <a href="#north-england">North England</a>
-        <a href="#uk-politics">Politics</a>
-    </nav>
-
     <section class="olit-leads-embed" id="uk-leads" aria-label="UK Leading Stories">
         <div class="olit-leads-header">
             <h2 class="olit-leads-title">UK Leading Stories</h2>
-            <span class="olit-leads-meta" id="olit-leads-timestamp">Loading...</span>
+            <span class="olit-leads-meta" id="olit-leads-timestamp">Edition: 2026-12-16 18:50 UTC</span>
         </div>
         <div class="olit-leads-grid" id="olit-leads-grid">
             <p class="empty-region-msg">Loading regional lead stories...</p>
@@ -420,7 +434,7 @@
             <span style="font-family: monospace; font-weight: normal; color: var(--text-muted);">Archive</span>
         </div>
         <div class="photo-main-frame">
-            <img src="images/burnham.jpg" alt="Burnham Dispatch">
+            <img src="images/burnham.jpg?v=202612161850" alt="Burnham Dispatch">
         </div>
     </div>
 
@@ -445,7 +459,7 @@
             <span style="font-family: monospace; font-weight: normal; color: var(--text-muted);">Archive</span>
         </div>
         <div class="photo-main-frame">
-            <img src="images/northe_sea_gas.jpg" alt="North Sea Gas Infrastructure">
+            <img src="images/northe_sea_gas.jpg?v=202612161850" alt="North Sea Gas Infrastructure">
         </div>
     </div>
 
@@ -489,16 +503,6 @@
                 .replace(/</g, "&lt;")
                 .replace(/>/g, "&gt;")
                 .replace(/"/g, "&quot;");
-        }
-
-        function safeHttpUrl(value) {
-            if (typeof value !== "string" || !value.trim()) return "";
-            try {
-                const url = new URL(value, window.location.href);
-                return ["https:", "http:"].includes(url.protocol) ? url.href : "";
-            } catch {
-                return "";
-            }
         }
 
         function formatInlineBold(text) {
@@ -578,8 +582,8 @@
                 section: item.section || "",
                 summary: item.summary || item.status || "",
                 published: item.published || item.status || "",
-                link: safeHttpUrl(item.link || item.website || ""),
-                image: safeHttpUrl(item.image || "")
+                link: item.link || item.website || "#",
+                image: item.image || ""
             };
         }
 
@@ -593,10 +597,8 @@
             const imageHtml = story.image
                 ? `<img class="olit-lead-img" src="${escapeHTML(story.image)}" alt="${title}" loading="lazy" onerror="this.style.display='none'">`
                 : "";
-            const videoLink = `videos.html?story=${encodeURIComponent(story.title)}&source=${encodeURIComponent(story.outlet)}`;
 
             return `
-                <div class="olit-lead-card-wrap">
                 <a href="${link}" target="_blank" rel="noopener noreferrer" class="olit-lead-card-link">
                     <article class="olit-lead-card">
                         <div>
@@ -613,8 +615,6 @@
                         </div>
                     </article>
                 </a>
-                <a class="story-video-link" href="${escapeHTML(videoLink)}" aria-label="Find video coverage for ${title}">Find related video coverage</a>
-                </div>
             `;
         }
 
@@ -669,9 +669,11 @@
                     .map(normalizeStory)
                     .filter(s => s.title);
 
+                const isBbcStory = s => `${s.outlet || ''} ${s.link || ''}`.toLowerCase().includes('bbc');
+                const nonBbcAll = allStories.filter(s => !isBbcStory(s));
                 const leadList = (Array.isArray(data.lead_stories) && data.lead_stories.length > 0
-                    ? data.lead_stories.map(normalizeStory).filter(s => s.title)
-                    : allStories
+                    ? data.lead_stories.map(normalizeStory).filter(s => s.title && !isBbcStory(s))
+                    : nonBbcAll
                 ).slice(0, 8);
 
                 if (stamp) {

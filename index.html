@@ -3,467 +3,499 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>THE OLIT // CROWN &amp; CRIME DISPATCH</title>
+    <title>The Olit | Events. Stories. Perspectives.</title>
     <style>
         :root {
-            --bg-void: #0b0c0e;
-            --bg-surface: #131519;
-            --bg-elevated: #1a1d23;
-            --border-subtle: #2a2e37;
-            --border-strong: #4a505e;
-            --text-primary: #eceae4;
-            --text-secondary: #9aa0ad;
-            --accent-crimson: #d63638;
-            --accent-crimson-soft: rgba(214, 54, 56, 0.14);
-            --accent-amber: #d49b35;
-            --accent-amber-soft: rgba(212, 155, 53, 0.14);
-        }
-        * {
-            box-sizing: border-box;
+            --bg-cream: #fbf9f5;
+            --bg-panel: #f3efe6;
+            --border-sharp: #111111;
+            --text-main: #111111;
+            --text-muted: #555555;
+            --accent-red: #b22222;
+            --accent-hover: rgba(178, 34, 34, 0.15);
         }
         body {
             font-family: Georgia, "Times New Roman", serif;
-            background-color: var(--bg-void);
-            color: var(--text-primary);
+            background-color: var(--bg-cream);
+            color: var(--text-main);
             margin: 0;
-            padding: 28px 24px 60px 24px;
+            padding: 24px;
             min-height: 100vh;
             scroll-behavior: smooth;
         }
-        .masthead {
-            max-width: 1380px;
-            margin: 0 auto 16px auto;
-            border-bottom: 2px solid var(--border-strong);
-            padding-bottom: 16px;
+        .header-container {
+            max-width: 1350px;
+            margin: 0 auto 15px auto;
+            border-bottom: 3px solid var(--border-sharp);
+            padding-bottom: 12px;
             display: flex;
             justify-content: space-between;
             align-items: flex-end;
-            gap: 18px;
+            gap: 16px;
             flex-wrap: wrap;
         }
-        .kicker {
+        .brand-subtitle {
             font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
-            font-size: 0.76rem;
-            letter-spacing: 2.4px;
+            font-size: 0.85rem;
+            letter-spacing: 2px;
             text-transform: uppercase;
-            color: var(--accent-crimson);
-            font-weight: 700;
-            margin-bottom: 5px;
+            color: var(--text-muted);
+            margin-bottom: 2px;
         }
-        .title {
+        .brand-title {
             margin: 0;
-            font-size: 2.25rem;
-            letter-spacing: 0.5px;
+            font-size: 2.2rem;
+            letter-spacing: -0.5px;
             text-transform: uppercase;
             font-weight: 700;
-            color: var(--text-primary);
         }
-        .masthead-actions {
-            display: flex;
-            align-items: center;
-            gap: 12px;
-            flex-wrap: wrap;
-        }
-        .briefing-btn {
+        .ai-briefing-btn {
             font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
-            font-size: 0.78rem;
+            font-size: 0.8rem;
             font-weight: 700;
             text-transform: uppercase;
-            letter-spacing: 1.2px;
-            background-color: var(--bg-elevated);
-            color: var(--text-primary);
-            border: 1px solid var(--border-strong);
-            padding: 11px 16px;
+            letter-spacing: 1px;
+            background-color: var(--text-main);
+            color: var(--bg-cream);
+            border: 2px solid var(--border-sharp);
+            padding: 10px 16px;
             cursor: pointer;
-            transition: all 0.15s ease;
+            transition: background-color 0.15s ease, color 0.15s ease;
         }
-        .briefing-btn:hover,
-        .briefing-btn.active {
-            background-color: var(--accent-crimson);
-            border-color: var(--accent-crimson);
+        .ai-briefing-btn:hover,
+        .ai-briefing-btn.active {
+            background-color: var(--accent-red);
+            border-color: var(--accent-red);
             color: #ffffff;
         }
 
-        /* Collapsible AI Briefing */
-        .briefing-panel {
+        .ai-briefing-panel {
             display: none;
-            max-width: 1380px;
-            margin: 0 auto 28px auto;
-            background-color: var(--bg-surface);
-            border: 1px solid var(--border-strong);
-            border-left: 4px solid var(--accent-crimson);
+            max-width: 1350px;
+            margin: 0 auto 30px auto;
+            background-color: var(--bg-panel);
+            border: 2px solid var(--border-sharp);
             padding: 22px 26px;
         }
-        .briefing-panel.open {
+        .ai-briefing-panel.open {
             display: block;
         }
-        .briefing-top {
+        .ai-briefing-top {
             display: flex;
             justify-content: space-between;
             align-items: center;
-            border-bottom: 1px solid var(--border-subtle);
-            padding-bottom: 12px;
+            border-bottom: 1px solid var(--border-sharp);
+            padding-bottom: 10px;
             margin-bottom: 16px;
             gap: 12px;
             flex-wrap: wrap;
         }
-        .briefing-heading {
+        .ai-briefing-heading {
             margin: 0;
-            font-size: 1.15rem;
+            font-size: 1.25rem;
             text-transform: uppercase;
-            letter-spacing: 1px;
+            letter-spacing: 0.8px;
         }
-        .briefing-meta-row {
+        .ai-briefing-actions {
             display: flex;
             align-items: center;
             gap: 12px;
             flex-wrap: wrap;
         }
-        .mono-tag {
-            font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
-            font-size: 0.76rem;
-            color: var(--text-secondary);
+        .ai-briefing-badge {
+            font-family: monospace;
+            font-size: 0.78rem;
+            color: var(--text-muted);
         }
-        .pdf-btn {
-            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
-            font-size: 0.72rem;
-            font-weight: 700;
-            text-transform: uppercase;
-            letter-spacing: 0.9px;
-            background: transparent;
-            color: var(--text-primary);
-            border: 1px solid var(--border-strong);
-            padding: 6px 12px;
-            cursor: pointer;
-        }
-        .pdf-btn:hover {
-            background-color: var(--text-primary);
-            color: var(--bg-void);
-        }
-        .briefing-body {
-            line-height: 1.65;
-            font-size: 0.98rem;
-            color: #dcd9d0;
-        }
-        .briefing-body ul {
-            margin: 12px 0 0 0;
-            padding-left: 20px;
-        }
-        .briefing-body li {
-            margin-bottom: 8px;
-        }
-
-        /* Sticky Navigation & Filter Bar */
-        .control-bar {
-            position: sticky;
-            top: 0;
-            z-index: 100;
-            background-color: rgba(11, 12, 14, 0.94);
-            backdrop-filter: blur(8px);
-            max-width: 1380px;
-            margin: 0 auto 28px auto;
-            padding: 12px 0;
-            border-bottom: 1px solid var(--border-subtle);
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-            gap: 16px;
-            flex-wrap: wrap;
-        }
-        .filter-pills {
-            display: flex;
-            gap: 8px;
-            flex-wrap: wrap;
-        }
-        .pill {
+        .pdf-download-btn {
             font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
             font-size: 0.75rem;
             font-weight: 700;
             text-transform: uppercase;
-            letter-spacing: 1px;
-            background-color: var(--bg-surface);
-            color: var(--text-secondary);
-            border: 1px solid var(--border-subtle);
-            padding: 7px 13px;
+            letter-spacing: 0.8px;
+            background-color: transparent;
+            color: var(--text-main);
+            border: 1.5px solid var(--border-sharp);
+            padding: 6px 12px;
             cursor: pointer;
-            transition: all 0.15s ease;
         }
-        .pill:hover {
-            color: var(--text-primary);
-            border-color: var(--border-strong);
+        .pdf-download-btn:hover {
+            background-color: var(--text-main);
+            color: var(--bg-cream);
         }
-        .pill.active {
-            background-color: var(--text-primary);
-            color: var(--bg-void);
-            border-color: var(--text-primary);
+        .ai-summary-body {
+            line-height: 1.65;
+            font-size: 0.98rem;
         }
-        .search-input {
-            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
-            font-size: 0.85rem;
-            background-color: var(--bg-surface);
-            color: var(--text-primary);
-            border: 1px solid var(--border-subtle);
-            padding: 8px 12px;
-            min-width: 250px;
-            outline: none;
+        .ai-summary-body ul {
+            margin: 12px 0 0 0;
+            padding-left: 20px;
         }
-        .search-input:focus {
-            border-color: var(--accent-crimson);
+        .ai-summary-body li {
+            margin-bottom: 8px;
         }
 
-        /* Stats Strip */
-        .stats-strip {
-            max-width: 1380px;
-            margin: 0 auto 32px auto;
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
-            gap: 14px;
-        }
-        .stat-box {
-            background-color: var(--bg-surface);
-            border: 1px solid var(--border-subtle);
-            padding: 14px 18px;
-        }
-        .stat-label {
+        .sticky-nav {
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            background-color: var(--bg-cream);
+            max-width: 1350px;
+            margin: 0 auto 15px auto;
+            padding: 10px 0;
+            display: flex;
+            justify-content: center;
+            gap: 15px;
+            overflow-x: auto;
+            white-space: nowrap;
             font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
-            font-size: 0.7rem;
+            font-size: 0.8rem;
             text-transform: uppercase;
-            letter-spacing: 1.2px;
-            color: var(--text-secondary);
-            margin-bottom: 4px;
+            letter-spacing: 1px;
+            border-bottom: 1px solid #ddd;
         }
-        .stat-value {
-            font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
-            font-size: 1.35rem;
+        .sticky-nav a {
+            color: var(--text-main);
+            text-decoration: none;
             font-weight: 700;
-            color: var(--text-primary);
+        }
+        .sticky-nav a:hover {
+            text-decoration: underline;
+        }
+        .interactive-map-wrapper {
+            max-width: 1350px;
+            margin: 0 auto 40px auto;
+            text-align: center;
+            position: relative;
+        }
+        .map-container {
+            position: relative;
+            display: inline-block;
+            max-width: 100%;
+            background: transparent;
+        }
+        .map-container img {
+            width: 100%;
+            height: auto;
+            display: block;
+            max-height: 550px;
+            object-fit: contain;
+            mix-blend-mode: multiply;
+        }
+        .map-instruction {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+            font-size: 0.75rem;
+            text-transform: uppercase;
+            letter-spacing: 1.5px;
+            color: var(--text-muted);
+            margin-bottom: 12px;
+        }
+        .continent-hotspot {
+            position: absolute;
+            border-radius: 6px;
+            cursor: pointer;
+            transition: background-color 0.2s ease, border 0.2s ease;
+            border: 2px solid transparent;
+        }
+        .continent-hotspot:hover {
+            background-color: var(--accent-hover);
+            border-color: var(--accent-red);
         }
 
-        /* Sections & Story Grid */
-        .section-block {
-            max-width: 1380px;
-            margin: 0 auto 44px auto;
+        .olit-leads-embed {
+            max-width: 1350px;
+            margin: 0 auto 45px auto;
         }
-        .section-header {
+        .olit-leads-header {
             display: flex;
             justify-content: space-between;
             align-items: baseline;
-            border-bottom: 1px solid var(--border-strong);
-            padding-bottom: 8px;
+            border-bottom: 2px solid var(--border-sharp);
+            padding-bottom: 6px;
             margin-bottom: 20px;
             gap: 12px;
             flex-wrap: wrap;
         }
-        .section-title {
+        .olit-leads-title {
             margin: 0;
-            font-size: 1.35rem;
+            font-size: 1.5rem;
+            font-weight: 700;
             text-transform: uppercase;
-            letter-spacing: 1.2px;
+            letter-spacing: 1px;
         }
+        .olit-leads-meta {
+            font-family: monospace;
+            font-size: 0.8rem;
+            color: var(--text-muted);
+        }
+        .olit-leads-grid,
         .stories-grid {
             display: grid;
-            grid-template-columns: repeat(auto-fill, minmax(315px, 1fr));
-            gap: 22px;
+            grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+            gap: 25px;
         }
-        .story-link {
+        .olit-lead-card-link {
             text-decoration: none;
             color: inherit;
             display: flex;
         }
-        .story-card {
-            background-color: var(--bg-surface);
-            border: 1px solid var(--border-subtle);
+        .olit-lead-card {
+            background-color: transparent;
+            border: 1px solid var(--border-sharp);
             display: flex;
             flex-direction: column;
             justify-content: space-between;
             width: 100%;
-            transition: border-color 0.15s ease, transform 0.15s ease;
         }
-        .story-link:hover .story-card {
-            border-color: var(--border-strong);
-            transform: translateY(-2px);
+        .olit-lead-card-link:hover .olit-lead-card {
+            border-width: 2px;
         }
-        .story-thumb {
+        .olit-lead-img {
             width: 100%;
-            height: 175px;
+            height: 180px;
             object-fit: cover;
             display: block;
-            border-bottom: 1px solid var(--border-subtle);
-            filter: grayscale(25%) contrast(1.05);
+            border-bottom: 1px solid var(--border-sharp);
         }
-        .story-body {
+        .olit-lead-body {
             padding: 18px 20px 14px 20px;
         }
-        .badge-row {
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-            gap: 8px;
-            margin-bottom: 10px;
-            flex-wrap: wrap;
-        }
-        .cat-badge {
+        .olit-lead-region {
             font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
-            font-size: 0.68rem;
+            font-size: 0.72rem;
             font-weight: 700;
             text-transform: uppercase;
             letter-spacing: 1px;
-            padding: 3px 8px;
+            color: var(--accent-red);
+            margin-bottom: 6px;
         }
-        .cat-homicide {
-            background-color: var(--accent-crimson-soft);
-            color: #ff6b6d;
-            border: 1px solid rgba(214, 54, 56, 0.45);
-        }
-        .cat-sexual-offences {
-            background-color: var(--accent-amber-soft);
-            color: #f0be59;
-            border: 1px solid rgba(212, 155, 53, 0.45);
-        }
-        .region-tag {
-            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
-            font-size: 0.7rem;
-            text-transform: uppercase;
-            letter-spacing: 0.8px;
-            color: var(--text-secondary);
-        }
-        .story-headline {
+        .olit-lead-headline {
             margin: 0 0 10px 0;
-            font-size: 1.12rem;
-            line-height: 1.38;
+            font-size: 1.15rem;
             font-weight: 700;
-            color: var(--text-primary);
+            line-height: 1.35;
         }
-        .story-summary {
+        .olit-lead-summary {
+            line-height: 1.5;
+            color: var(--text-muted);
+            font-size: 0.88rem;
             margin: 0;
             font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
-            font-size: 0.87rem;
-            line-height: 1.52;
-            color: var(--text-secondary);
         }
-        .story-footer {
+        .olit-lead-footer {
             display: flex;
             justify-content: space-between;
             align-items: center;
-            padding: 12px 20px 16px 20px;
-            border-top: 1px solid var(--border-subtle);
+            padding: 10px 20px 16px 20px;
+            font-size: 0.75rem;
             font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
-            font-size: 0.73rem;
+            text-transform: uppercase;
         }
-        .outlet-name {
+        .outlet-tag {
+            font-weight: 700;
+            border-bottom: 1px solid var(--border-sharp);
+        }
+        .date {
+            color: var(--text-muted);
+            font-family: monospace;
+        }
+
+        .photo-showcase-container {
+            max-width: 1350px;
+            margin: 0 auto 45px auto;
+        }
+        .photo-showcase-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: baseline;
+            border-bottom: 1px solid var(--border-sharp);
+            padding-bottom: 10px;
+            margin-bottom: 15px;
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            font-size: 0.85rem;
+            font-weight: 700;
+        }
+        .photo-main-frame img {
+            width: 100%;
+            height: auto;
+            max-height: 850px;
+            object-fit: contain;
+            display: block;
+        }
+        .region-section {
+            max-width: 1350px;
+            margin: 0 auto 40px auto;
+        }
+        .region-header {
+            font-size: 1.5rem;
             font-weight: 700;
             text-transform: uppercase;
-            letter-spacing: 0.6px;
-            color: var(--text-primary);
+            letter-spacing: 1px;
+            border-bottom: 2px solid var(--border-sharp);
+            padding-bottom: 6px;
+            margin-bottom: 20px;
         }
-        .pub-time {
-            font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
-            color: var(--text-secondary);
-        }
-        .legal-footer {
-            max-width: 1380px;
-            margin: 40px auto 0 auto;
-            padding-top: 16px;
-            border-top: 1px solid var(--border-subtle);
+        .empty-region-msg {
+            padding: 10px;
+            color: var(--text-muted);
             font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
-            font-size: 0.78rem;
-            line-height: 1.5;
-            color: var(--text-secondary);
+            font-size: 0.9rem;
         }
 
         @media print {
-            body {
-                background: #ffffff;
-                color: #111111;
-            }
-            body.printing-briefing > *:not(#briefing-panel) {
+            body.printing-summary > *:not(#ai-briefing-panel) {
                 display: none !important;
             }
-            body.printing-briefing #briefing-panel {
+            body.printing-summary #ai-briefing-panel {
                 display: block !important;
                 border: none;
                 background: #ffffff;
-                color: #111111;
                 padding: 0;
+                margin: 0;
+                max-width: 100%;
             }
-            body.printing-briefing .briefing-body {
-                color: #111111;
-            }
-            body.printing-briefing .pdf-btn {
+            body.printing-summary .pdf-download-btn {
                 display: none !important;
             }
         }
     </style>
 </head>
 <body>
-    <header class="masthead">
+    <div class="header-container">
         <div>
-            <div class="kicker">Crown Court &bull; Homicide &bull; Sexual Offences Monitor</div>
-            <h1 class="title">The Olit // Justice &amp; Crime</h1>
+            <div class="brand-subtitle">Events. Stories. Perspectives.</div>
+            <h1 class="brand-title">The Olit UK</h1>
         </div>
-        <div class="masthead-actions">
-            <button type="button" class="briefing-btn" id="toggle-briefing" aria-expanded="false" aria-controls="briefing-panel">
-                A.I Justice Briefing
-            </button>
-        </div>
-    </header>
+        <button type="button" class="ai-briefing-btn" id="toggle-ai-briefing" aria-expanded="false" aria-controls="ai-briefing-panel">
+            Olit UK A.I Summary
+        </button>
+    </div>
 
-    <section class="briefing-panel" id="briefing-panel" aria-label="A.I Justice Briefing">
-        <div class="briefing-top">
-            <h2 class="briefing-heading">A.I Justice &amp; Court Briefing</h2>
-            <div class="briefing-meta-row">
-                <span class="mono-tag" id="briefing-mode">Loading...</span>
-                <button type="button" class="pdf-btn" id="export-pdf">Download Briefing PDF</button>
+    <section class="ai-briefing-panel" id="ai-briefing-panel" aria-label="Olit UK A.I Summary">
+        <div class="ai-briefing-top">
+            <h2 class="ai-briefing-heading">Olit UK A.I Summary</h2>
+            <div class="ai-briefing-actions">
+                <span class="ai-briefing-badge" id="ai-briefing-mode">Loading summary...</span>
+                <button type="button" class="pdf-download-btn" id="download-summary-pdf">Download Summary as PDF</button>
             </div>
         </div>
-        <div class="briefing-body" id="briefing-body"></div>
-    </section>
-
-    <nav class="control-bar" aria-label="Category Filters">
-        <div class="filter-pills">
-            <button type="button" class="pill active" data-filter="all">All Dispatches</button>
-            <button type="button" class="pill" data-filter="homicide">Homicide &amp; Murder</button>
-            <button type="button" class="pill" data-filter="sexual-offences">Sexual Offences</button>
-        </div>
-        <input type="search" class="search-input" id="search-input" placeholder="Filter by court, city, or keyword...">
-    </nav>
-
-    <section class="stats-strip" aria-label="Wire Metrics">
-        <div class="stat-box">
-            <div class="stat-label">Total Matched Reports</div>
-            <div class="stat-value" id="stat-total">0</div>
-        </div>
-        <div class="stat-box">
-            <div class="stat-label">Homicide / Murder</div>
-            <div class="stat-value" id="stat-homicide">0</div>
-        </div>
-        <div class="stat-box">
-            <div class="stat-label">Sexual Offences</div>
-            <div class="stat-value" id="stat-sex">0</div>
-        </div>
-        <div class="stat-box">
-            <div class="stat-label">Last Wire Sync (UTC)</div>
-            <div class="stat-value" id="stat-updated" style="font-size: 0.98rem; padding-top: 4px;">--</div>
+        <div class="ai-summary-body" id="ai-briefing-body">
+            <p>Run <code>python build_olit_uk.py</code> to generate the summary.</p>
         </div>
     </section>
 
-    <section class="section-block">
-        <div class="section-header">
-            <h2 class="section-title">Priority Dispatches</h2>
-            <span class="mono-tag" id="visible-count">Showing 0 reports</span>
+    <div class="sticky-nav">
+        <a href="index.html">Olit UK</a> &bull;
+        <a href="world.html">Olit Globe</a> &bull;
+        <a href="videos.html">Olit Video</a> &bull;
+        <a href="discussion.html">Olit Discussion</a>
+    </div>
+
+    <div class="sticky-nav">
+        <a href="#uk-leads">Leading Stories</a> &bull;
+        <a href="#london-se">London &amp; SE</a> &bull;
+        <a href="#scotland">Scotland</a> &bull;
+        <a href="#wales">Wales</a> &bull;
+        <a href="#northern-ireland">Northern Ireland</a> &bull;
+        <a href="#midlands">Midlands</a> &bull;
+        <a href="#north-england">North England</a> &bull;
+        <a href="#uk-politics">Politics</a>
+    </div>
+
+    <div class="interactive-map-wrapper">
+        <div class="map-instruction">Click directly on any UK region to jump to its feeds</div>
+        <div class="map-container">
+            <img src="images/olituk.jpg" alt="UK Interactive Map">
+            <a href="#london-se" title="London & South East"><div class="continent-hotspot" style="top: 60%; left: 55%; width: 25%; height: 25%;"></div></a>
+            <a href="#scotland" title="Scotland"><div class="continent-hotspot" style="top: 10%; left: 35%; width: 35%; height: 28%;"></div></a>
+            <a href="#wales" title="Wales"><div class="continent-hotspot" style="top: 55%; left: 25%; width: 20%; height: 25%;"></div></a>
+            <a href="#northern-ireland" title="Northern Ireland"><div class="continent-hotspot" style="top: 35%; left: 15%; width: 18%; height: 20%;"></div></a>
+            <a href="#midlands" title="Midlands"><div class="continent-hotspot" style="top: 45%; left: 42%; width: 22%; height: 18%;"></div></a>
+            <a href="#north-england" title="North of England"><div class="continent-hotspot" style="top: 28%; left: 38%; width: 28%; height: 20%;"></div></a>
+            <a href="#uk-politics" title="UK Politics"><div class="continent-hotspot" style="top: 75%; left: 40%; width: 25%; height: 15%;"></div></a>
         </div>
-        <div class="stories-grid" id="stories-grid"></div>
+    </div>
+
+    <section class="olit-leads-embed" id="uk-leads" aria-label="UK Leading Stories">
+        <div class="olit-leads-header">
+            <h2 class="olit-leads-title">UK Leading Stories</h2>
+            <span class="olit-leads-meta" id="olit-leads-timestamp">Loading...</span>
+        </div>
+        <div class="olit-leads-grid" id="olit-leads-grid">
+            <p class="empty-region-msg">Loading regional lead stories...</p>
+        </div>
     </section>
 
-    <footer class="legal-footer">
-        <strong>Reporting &amp; Statutory Notice:</strong> Aggregated headlines and summaries link directly to primary UK publishers and official justice feeds. Under the Sexual Offences (Amendment) Act 1992, complainants of sexual offences have lifelong statutory anonymity. Active criminal proceedings are subject to the Contempt of Court Act 1981.
-    </footer>
+    <div class="photo-showcase-container">
+        <div class="photo-showcase-header">
+            <span>Photo: UK Prime Minister, Andy Burnham, at U.N General Assembly</span>
+            <span style="font-family: monospace; font-weight: normal; color: var(--text-muted);">Archive</span>
+        </div>
+        <div class="photo-main-frame">
+            <img src="images/burnham.jpg" alt="Burnham Dispatch">
+        </div>
+    </div>
+
+    <div class="region-section" id="london-se">
+        <div class="region-header">London &amp; South East</div>
+        <div class="stories-grid" id="london-se-grid"></div>
+    </div>
+
+    <div class="region-section" id="scotland">
+        <div class="region-header">Scotland</div>
+        <div class="stories-grid" id="scotland-grid"></div>
+    </div>
+
+    <div class="region-section" id="wales">
+        <div class="region-header">Wales</div>
+        <div class="stories-grid" id="wales-grid"></div>
+    </div>
+
+    <div class="photo-showcase-container">
+        <div class="photo-showcase-header">
+            <span>Photo: North Sea Energy &amp; Infrastructure</span>
+            <span style="font-family: monospace; font-weight: normal; color: var(--text-muted);">Archive</span>
+        </div>
+        <div class="photo-main-frame">
+            <img src="images/northe_sea_gas.jpg" alt="North Sea Gas Infrastructure">
+        </div>
+    </div>
+
+    <div class="region-section" id="northern-ireland">
+        <div class="region-header">Northern Ireland</div>
+        <div class="stories-grid" id="northern-ireland-grid"></div>
+    </div>
+
+    <div class="region-section" id="midlands">
+        <div class="region-header">Midlands</div>
+        <div class="stories-grid" id="midlands-grid"></div>
+    </div>
+
+    <div class="region-section" id="north-england">
+        <div class="region-header">North of England</div>
+        <div class="stories-grid" id="north-england-grid"></div>
+    </div>
+
+    <div class="region-section" id="uk-politics">
+        <div class="region-header">UK Politics &amp; National</div>
+        <div class="stories-grid" id="uk-politics-grid"></div>
+    </div>
 
     <script>
     (function () {
-        let allStories = [];
-        let activeFilter = "all";
-        let searchQuery = "";
+        const JSON_PATH = "uk_lead_stories.json";
+
+        const REGION_GRID_MAP = {
+            "london-se-grid": ["london", "south east", "london & south east"],
+            "scotland-grid": ["scotland"],
+            "wales-grid": ["wales"],
+            "northern-ireland-grid": ["northern ireland"],
+            "midlands-grid": ["midlands"],
+            "north-england-grid": ["north of england", "north england", "north west", "north east", "yorkshire"],
+            "uk-politics-grid": ["uk politics", "westminster", "national"]
+        };
 
         function escapeHTML(str) {
             return String(str || "")
@@ -473,123 +505,215 @@
                 .replace(/"/g, "&quot;");
         }
 
-        function badgeMarkup(cat) {
-            if (cat === "homicide") {
-                return '<span class="cat-badge cat-homicide">Homicide / Murder</span>';
-            }
-            if (cat === "sexual-offences") {
-                return '<span class="cat-badge cat-sexual-offences">Sexual Offences</span>';
-            }
-            return '<span class="cat-badge cat-homicide">Homicide &amp; Sexual Offence</span>';
+        function formatInlineBold(text) {
+            return escapeHTML(text).replace(/\*\*(.+?)\*\*/g, "<strong>$1</strong>");
         }
 
-        function renderStories() {
-            const grid = document.getElementById("stories-grid");
-            const countLabel = document.getElementById("visible-count");
-            const filtered = allStories.filter((story) => {
-                const matchesCat =
-                    activeFilter === "all" ||
-                    story.category === activeFilter ||
-                    story.category === "both";
-                const q = searchQuery.trim().toLowerCase();
-                const matchesQuery =
-                    !q ||
-                    story.title.toLowerCase().includes(q) ||
-                    story.summary.toLowerCase().includes(q) ||
-                    story.outlet.toLowerCase().includes(q) ||
-                    story.region.toLowerCase().includes(q);
-                return matchesCat && matchesQuery;
-            });
+        function setupBriefingControls() {
+            const toggleBtn = document.getElementById("toggle-ai-briefing");
+            const panel = document.getElementById("ai-briefing-panel");
+            const pdfBtn = document.getElementById("download-summary-pdf");
 
-            countLabel.textContent = `Showing ${filtered.length} report${filtered.length === 1 ? "" : "s"}`;
+            if (toggleBtn && panel) {
+                toggleBtn.addEventListener("click", () => {
+                    const isOpen = panel.classList.toggle("open");
+                    toggleBtn.classList.toggle("active", isOpen);
+                    toggleBtn.setAttribute("aria-expanded", String(isOpen));
+                });
+            }
 
-            if (!filtered.length) {
-                grid.innerHTML = '<p class="mono-tag">No matching reports for the selected filter.</p>';
+            if (pdfBtn && panel) {
+                pdfBtn.addEventListener("click", () => {
+                    if (!panel.classList.contains("open")) {
+                        panel.classList.add("open");
+                        if (toggleBtn) {
+                            toggleBtn.classList.add("active");
+                            toggleBtn.setAttribute("aria-expanded", "true");
+                        }
+                    }
+                    document.body.classList.add("printing-summary");
+                    const cleanup = () => {
+                        document.body.classList.remove("printing-summary");
+                        window.removeEventListener("afterprint", cleanup);
+                    };
+                    window.addEventListener("afterprint", cleanup);
+                    window.print();
+                });
+            }
+        }
+
+        function renderBriefing(briefing) {
+            const modeEl = document.getElementById("ai-briefing-mode");
+            const bodyEl = document.getElementById("ai-briefing-body");
+            if (!bodyEl) return;
+
+            if (!briefing) {
+                if (modeEl) modeEl.textContent = "Unavailable";
+                bodyEl.innerHTML = "<p>Run <code>python build_olit_uk.py</code> to generate the summary.</p>";
                 return;
             }
 
-            grid.innerHTML = filtered.map((s) => {
-                const imgHtml = s.image
-                    ? `<img class="story-thumb" src="${escapeHTML(s.image)}" alt="" loading="lazy" onerror="this.style.display='none'">`
-                    : "";
-                return `
-                    <a class="story-link" href="${escapeHTML(s.url)}" target="_blank" rel="noopener noreferrer">
-                        <article class="story-card">
-                            <div>
-                                ${imgHtml}
-                                <div class="story-body">
-                                    <div class="badge-row">
-                                        ${badgeMarkup(s.category)}
-                                        <span class="region-tag">${escapeHTML(s.region)}</span>
-                                    </div>
-                                    <h3 class="story-headline">${escapeHTML(s.title)}</h3>
-                                    <p class="story-summary">${escapeHTML(s.summary)}</p>
-                                </div>
-                            </div>
-                            <div class="story-footer">
-                                <span class="outlet-name">${escapeHTML(s.outlet)}</span>
-                                <span class="pub-time">${escapeHTML(s.published)}</span>
-                            </div>
-                        </article>
-                    </a>
-                `;
-            }).join("");
+            if (modeEl) {
+                modeEl.textContent = briefing.source_mode || "Generated";
+            }
+
+            const paragraphs = Array.isArray(briefing.paragraphs)
+                ? briefing.paragraphs
+                : (briefing.paragraphs ? [briefing.paragraphs] : []);
+            const bullets = Array.isArray(briefing.bullets) ? briefing.bullets : [];
+
+            const paraHtml = paragraphs
+                .filter(Boolean)
+                .map(p => `<p>${formatInlineBold(p)}</p>`)
+                .join("");
+
+            const bulletHtml = bullets.length
+                ? `<ul>${bullets.map(b => `<li>${formatInlineBold(b)}</li>`).join("")}</ul>`
+                : "";
+
+            bodyEl.innerHTML = (paraHtml + bulletHtml) || "<p>No summary content available.</p>";
         }
 
-        function bindControls() {
-            const toggleBtn = document.getElementById("toggle-briefing");
-            const panel = document.getElementById("briefing-panel");
-            const pdfBtn = document.getElementById("export-pdf");
-            const searchInput = document.getElementById("search-input");
+        function normalizeStory(item) {
+            return {
+                title: item.title || item.headline || "",
+                outlet: item.outlet || item.name || "UK Source",
+                region: item.region || item.location || "UK National Lead",
+                section: item.section || "",
+                summary: item.summary || item.status || "",
+                published: item.published || item.status || "",
+                link: item.link || item.website || "#",
+                image: item.image || ""
+            };
+        }
 
-            toggleBtn.addEventListener("click", () => {
-                const isOpen = panel.classList.toggle("open");
-                toggleBtn.classList.toggle("active", isOpen);
-                toggleBtn.setAttribute("aria-expanded", String(isOpen));
+        function renderCard(story) {
+            const region = escapeHTML(story.region);
+            const outlet = escapeHTML(story.outlet);
+            const title = escapeHTML(story.title);
+            const summary = escapeHTML(story.summary);
+            const published = escapeHTML(story.published);
+            const link = escapeHTML(story.link || "#");
+            const imageHtml = story.image
+                ? `<img class="olit-lead-img" src="${escapeHTML(story.image)}" alt="${title}" loading="lazy" onerror="this.style.display='none'">`
+                : "";
+
+            return `
+                <a href="${link}" target="_blank" rel="noopener noreferrer" class="olit-lead-card-link">
+                    <article class="olit-lead-card">
+                        <div>
+                            ${imageHtml}
+                            <div class="olit-lead-body">
+                                <div class="olit-lead-region">${region}</div>
+                                <h3 class="olit-lead-headline">${title}</h3>
+                                <p class="olit-lead-summary">${summary}</p>
+                            </div>
+                        </div>
+                        <div class="olit-lead-footer">
+                            <span class="outlet-tag">${outlet}</span>
+                            <span class="date">${published}</span>
+                        </div>
+                    </article>
+                </a>
+            `;
+        }
+
+        function assignRegionGrid(story) {
+            if (story.section && document.getElementById(`${story.section}-grid`)) {
+                return `${story.section}-grid`;
+            }
+            const hay = `${story.region} ${story.outlet}`.toLowerCase();
+            for (const [gridId, keywords] of Object.entries(REGION_GRID_MAP)) {
+                if (keywords.some(k => hay.includes(k))) {
+                    return gridId;
+                }
+            }
+            return null;
+        }
+
+        function interleaveByOutlet(stories) {
+            const byOutlet = new Map();
+            stories.forEach(s => {
+                if (!byOutlet.has(s.outlet)) byOutlet.set(s.outlet, []);
+                byOutlet.get(s.outlet).push(s);
             });
-
-            pdfBtn.addEventListener("click", () => {
-                panel.classList.add("open");
-                document.body.classList.add("printing-briefing");
-                window.print();
-                setTimeout(() => document.body.classList.remove("printing-briefing"), 400);
-            });
-
-            document.querySelectorAll(".pill").forEach((btn) => {
-                btn.addEventListener("click", () => {
-                    document.querySelectorAll(".pill").forEach((b) => b.classList.remove("active"));
-                    btn.classList.add("active");
-                    activeFilter = btn.dataset.filter || "all";
-                    renderStories();
+            const mixed = [];
+            let added = true;
+            while (added) {
+                added = false;
+                byOutlet.forEach(list => {
+                    if (list.length > 0) {
+                        mixed.push(list.shift());
+                        added = true;
+                    }
                 });
-            });
-
-            searchInput.addEventListener("input", (e) => {
-                searchQuery = e.target.value || "";
-                renderStories();
-            });
+            }
+            return mixed;
         }
 
-        async function init() {
-            bindControls();
+        async function loadOlitLeadStories() {
+            setupBriefingControls();
+            const grid = document.getElementById("olit-leads-grid");
+            const stamp = document.getElementById("olit-leads-timestamp");
+            if (!grid) return;
+
             try {
-                const resp = await fetch("uk_crime_stories.json", { cache: "no-store" });
-                const data = await resp.json();
-                allStories = data.stories || [];
-                document.getElementById("stat-total").textContent = String(allStories.length);
-                document.getElementById("stat-homicide").textContent = String(data.counts?.homicide || 0);
-                document.getElementById("stat-sex").textContent = String(data.counts?.sexual_offences || 0);
-                document.getElementById("stat-updated").textContent = data.updated_at || "--";
-                document.getElementById("briefing-mode").textContent = data.briefing_mode || "Wire Digest";
-                document.getElementById("briefing-body").innerHTML = data.briefing_html || "";
-                renderStories();
+                const response = await fetch(`${JSON_PATH}?v=${Date.now()}`, { cache: "no-store" });
+                const rawText = await response.text();
+                if (!response.ok) throw new Error(`HTTP ${response.status}`);
+                const data = JSON.parse(rawText);
+
+                renderBriefing(data.ai_briefing);
+
+                const allStories = (Array.isArray(data.stories) ? data.stories : [])
+                    .map(normalizeStory)
+                    .filter(s => s.title);
+
+                const leadList = (Array.isArray(data.lead_stories) && data.lead_stories.length > 0
+                    ? data.lead_stories.map(normalizeStory).filter(s => s.title)
+                    : allStories
+                ).slice(0, 8);
+
+                if (stamp) {
+                    stamp.textContent = data.updated_at ? `Updated: ${data.updated_at}` : "";
+                }
+
+                grid.innerHTML = leadList.length
+                    ? leadList.map(renderCard).join("")
+                    : `<p class="empty-region-msg">No lead stories found in JSON.</p>`;
+
+                const buckets = {};
+                Object.keys(REGION_GRID_MAP).forEach(id => {
+                    buckets[id] = [];
+                });
+
+                allStories.forEach(story => {
+                    const targetGrid = assignRegionGrid(story);
+                    if (targetGrid && buckets[targetGrid]) {
+                        buckets[targetGrid].push(story);
+                    }
+                });
+
+                Object.entries(buckets).forEach(([gridId, stories]) => {
+                    const el = document.getElementById(gridId);
+                    if (!el) return;
+                    const varied = interleaveByOutlet(stories);
+                    el.innerHTML = varied.length
+                        ? varied.map(renderCard).join("")
+                        : `<p class="empty-region-msg">No stories available for this region yet.</p>`;
+                });
             } catch (err) {
-                document.getElementById("stories-grid").innerHTML =
-                    '<p class="mono-tag">Unable to load uk_crime_stories.json. Run build_olit_crime.py first.</p>';
+                console.error("Failed to load UK stories:", err);
+                if (stamp) stamp.textContent = "JSON load error";
+                grid.innerHTML = `<p class="empty-region-msg">Could not load <code>${escapeHTML(JSON_PATH)}</code>.</p>`;
             }
         }
 
-        init();
+        if (document.readyState === "loading") {
+            document.addEventListener("DOMContentLoaded", loadOlitLeadStories);
+        } else {
+            loadOlitLeadStories();
+        }
     })();
     </script>
 </body>

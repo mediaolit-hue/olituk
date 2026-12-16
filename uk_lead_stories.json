@@ -1,25 +1,25 @@
 {
-  "updated_at": "2026-12-15 18:54 UTC",
+  "updated_at": "2026-12-16 00:02 UTC",
   "lead_stories": [
     {
       "region": "UK National Lead • United Kingdom",
       "section": "uk-leads",
       "outlet": "BBC News UK",
-      "title": "No 10 launches inquiry after leak of UK ambassador's Trump memo",
-      "summary": "The Times has reported details of a memo sent to Prime Minister Andy Burnham by the Washington ambassador.",
-      "link": "https://www.bbc.co.uk/news/articles/cmwy943w1dryo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cb77/live/e3d59e00-f8b6-11f1-8195-9b194497d3ab.jpg",
-      "published": "Tue, 15 Dec 2026 18:31:57 GMT"
+      "title": "West Ham co-owner David Sullivan faces new sexual misconduct claims from 12 women",
+      "summary": "The women accuse the billionaire businessman of sexual abuse and predatory behaviour - claims he denies.",
+      "link": "https://www.bbc.co.uk/news/articles/cqdjvv8zgrzdo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e22f/live/9d26c050-f7e5-11f1-a11e-7d1d67700488.jpg",
+      "published": "Tue, 15 Dec 2026 22:00:03 GMT"
     },
     {
       "region": "London & South East • Greater London",
       "section": "london-se",
       "outlet": "BBC London",
       "title": "Pre-Christmas Tube strikes called off after talks",
-      "summary": "Two 24-hour Tube strikes planned for later this week have been called off, after talks between TfL and the RMT union.",
+      "summary": "Two 24-hour Tube strikes planned for later this week are called off, after talks between TfL and the RMT union.",
       "link": "https://www.bbc.co.uk/news/articles/ck1ew543nx9zo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1a2d/live/537ff930-6139-11ee-b101-6f93d6dfbcc2.png",
-      "published": "Tue, 15 Dec 2026 18:53:40 GMT"
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7823/live/4c2a6b90-f8ba-11f1-906a-7134ca70d12f.jpg",
+      "published": "Tue, 15 Dec 2026 20:44:32 GMT"
     },
     {
       "region": "Scotland",
@@ -35,11 +35,11 @@
       "region": "Wales",
       "section": "wales",
       "outlet": "BBC Wales",
-      "title": "Puppies sold at 'industrial scale' in £1.3m fraud as dead dogs and cash found",
-      "summary": "Thomas John Jones sold thousands of puppies to people including rugby player Tom Curry.",
-      "link": "https://www.bbc.co.uk/news/articles/c9x2e8gelkylo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7fdf/live/7a257b70-f88d-11f1-8195-9b194497d3ab.jpg",
-      "published": "Tue, 15 Dec 2026 16:57:13 GMT"
+      "title": "Woman fears contraceptive jab could have caused her brain tumours",
+      "summary": "Michelle is one of hundreds of women joining legal action against Pfizer, which makes Depo-Provera.",
+      "link": "https://www.bbc.co.uk/news/articles/cw7v2pe0yyrpo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6e97/live/6878ae70-f869-11f1-9530-a1ac7bb3bb16.jpg",
+      "published": "Tue, 15 Dec 2026 22:07:22 GMT"
     },
     {
       "region": "Northern Ireland",
@@ -69,17 +69,17 @@
       "summary": "Michelle Pearson, 37, and her four youngest children died following a fire at their home in Salford.",
       "link": "https://www.bbc.co.uk/news/articles/ck5y1n42zv37o?at_medium=RSS&at_campaign=rss",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/56cf/live/042fefd0-c0da-11f1-8cf3-7dbc6a5861dd.png",
-      "published": "Tue, 15 Dec 2026 18:24:00 GMT"
+      "published": "Tue, 15 Dec 2026 20:22:00 GMT"
     },
     {
       "region": "UK Politics & National • Westminster",
       "section": "uk-politics",
       "outlet": "The Guardian Politics",
-      "title": "SNP stands in way of Burnham’s plan to water down UK electric vehicle target",
-      "summary": "Exclusive: Proposals hang in the balance as they need approval from devolved governments to take effect Andy Burnham’s plans to cut the UK’s electric vehicle targets have been left in the balance after the Scottish gover",
-      "link": "https://www.theguardian.com/environment/2026/dec/15/scotland-oppose-burnham-plans-cut-uk-electric-vehicle-targets",
-      "image": "https://i.guim.co.uk/img/media/dbb7c75c69105b223bd99aa13edb870d1b657827/734_0_4840_3872/master/4840.jpg?width=140&quality=85&auto=format&fit=max&s=07e02d109e9cc25304854b9a069fbbcb",
-      "published": "Tue, 15 Dec 2026 18:40:27 GMT"
+      "title": "Andy Burnham prepares to cut licence fee in plan to secure BBC’s future",
+      "summary": "PM expected to back reducing £180-a-year fee by £30 after weeks of speculation over broadcaster’s funding Andy Burnham is expected to cut the cost of the licence fee for millions of households as part of a BBC funding se",
+      "link": "https://www.theguardian.com/media/2026/dec/15/bbc-further-cuts-under-andy-burnham-funding-plans-chair-warns",
+      "image": "https://i.guim.co.uk/img/media/4282e575b452cbcaa37240a5902e8ee29ed44dfd/386_0_4806_3847/master/4806.jpg?width=140&quality=85&auto=format&fit=max&s=e42187fcdfddefdef68e3264a1d71012",
+      "published": "Tue, 15 Dec 2026 23:09:12 GMT"
     }
   ],
   "stories": [
@@ -87,11 +87,21 @@
       "region": "UK National Lead • United Kingdom",
       "section": "uk-leads",
       "outlet": "BBC News UK",
+      "title": "West Ham co-owner David Sullivan faces new sexual misconduct claims from 12 women",
+      "summary": "The women accuse the billionaire businessman of sexual abuse and predatory behaviour - claims he denies.",
+      "link": "https://www.bbc.co.uk/news/articles/cqdjvv8zgrzdo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e22f/live/9d26c050-f7e5-11f1-a11e-7d1d67700488.jpg",
+      "published": "Tue, 15 Dec 2026 22:00:03 GMT"
+    },
+    {
+      "region": "UK National Lead • United Kingdom",
+      "section": "uk-leads",
+      "outlet": "BBC News UK",
       "title": "No 10 launches inquiry after leak of UK ambassador's Trump memo",
       "summary": "The Times has reported details of a memo sent to Prime Minister Andy Burnham by the Washington ambassador.",
       "link": "https://www.bbc.co.uk/news/articles/cmwy943w1dryo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cb77/live/e3d59e00-f8b6-11f1-8195-9b194497d3ab.jpg",
-      "published": "Tue, 15 Dec 2026 18:31:57 GMT"
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/dc7d/live/98d9c9f0-f8cd-11f1-9c22-6372077a69e0.jpg",
+      "published": "Tue, 15 Dec 2026 22:17:57 GMT"
     },
     {
       "region": "UK National Lead • United Kingdom",
@@ -106,42 +116,52 @@
     {
       "region": "UK National Lead • United Kingdom",
       "section": "uk-leads",
-      "outlet": "BBC News UK",
-      "title": "Mother of Henry Nowak's killer to be deported on 9 January",
-      "summary": "Kiran Kaur, the mother of Vickrum Digwa, has been told she will be deported on 9 January.",
-      "link": "https://www.bbc.co.uk/news/articles/cm9w9zgzqlreo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f63d/live/8fe0dc80-5aa8-11f1-b277-cd187c78657d.jpg",
-      "published": "Tue, 15 Dec 2026 17:34:50 GMT"
-    },
-    {
-      "region": "UK National Lead • United Kingdom",
-      "section": "uk-leads",
       "outlet": "The Guardian UK",
-      "title": "BBC faces further cuts under Andy Burnham’s funding plans, chair warns",
-      "summary": "Samir Shah signals more services could close as ministers prepare to announce plans for future of licence fee The BBC could have to make even more cuts as part of its funding plans, the broadcaster’s chair has warned ami",
+      "title": "Andy Burnham prepares to cut licence fee in plan to secure BBC’s future",
+      "summary": "PM expected to back reducing £180-a-year fee by £30 after weeks of speculation over broadcaster’s funding Andy Burnham is expected to cut the cost of the licence fee for millions of households as part of a BBC funding se",
       "link": "https://www.theguardian.com/media/2026/dec/15/bbc-further-cuts-under-andy-burnham-funding-plans-chair-warns",
       "image": "https://i.guim.co.uk/img/media/4282e575b452cbcaa37240a5902e8ee29ed44dfd/386_0_4806_3847/master/4806.jpg?width=140&quality=85&auto=format&fit=max&s=e42187fcdfddefdef68e3264a1d71012",
-      "published": "Tue, 15 Dec 2026 18:29:29 GMT"
+      "published": "Tue, 15 Dec 2026 23:09:12 GMT"
     },
     {
       "region": "UK National Lead • United Kingdom",
       "section": "uk-leads",
       "outlet": "The Guardian UK",
-      "title": "Europe takes €260m step towards becoming independent space power",
-      "summary": "Head of European Space Agency hails ministers’ ‘historic’ decision to kick off decade-long project that will cost €10bn European nations have agreed to start developing their first human space flight programme, a decisio",
-      "link": "https://www.theguardian.com/science/2026/dec/15/europe-space-flight-independent-power-esa",
-      "image": "https://i.guim.co.uk/img/media/4d50cdba45d5ca41483609e0996d995bdda7eb5a/333_0_3333_2667/master/3333.jpg?width=140&quality=85&auto=format&fit=max&s=0388ef8121037092861cefcc875bf35e",
-      "published": "Tue, 15 Dec 2026 18:24:28 GMT"
+      "title": "London tube drivers’ strike called off after last-minute talks",
+      "summary": "Planned industrial action threatened to cause widespread disruption in capital during last weekend before Christmas Strikes by tube drivers that threatened to cause widespread transport disruption in London for four days",
+      "link": "https://www.theguardian.com/uk-news/2026/dec/15/tube-drivers-strike-called-off-last-minute-talks-tfl-london-uk",
+      "image": "https://i.guim.co.uk/img/media/69c8fc788abf7e0a95c4bfd0720c58d0c931423f/546_0_5064_4051/master/5064.jpg?width=140&quality=85&auto=format&fit=max&s=939bcfa20a599be0945e091a4dce31a0",
+      "published": "Tue, 15 Dec 2026 22:26:25 GMT"
     },
     {
       "region": "UK National Lead • United Kingdom",
       "section": "uk-leads",
       "outlet": "The Guardian UK",
-      "title": "No 10 rejects Trump’s ‘two to tango’ comments on Ukraine as UK’s military chief says Russia policy is unchanged – politics live",
-      "summary": "No 10 says ‘only one aggressor in this situation’ as head of the armed forces says ‘we are seeking the defeat of Russia in Ukraine’ Andy Burnham met Xi Jinping , the Chinese president, at the G20 summit last night. Here ",
-      "link": "https://www.theguardian.com/politics/live/2026/dec/15/uk-andy-burnham-g20-russia-ai-trump-casey-defence-latest-news-updates",
-      "image": "https://i.guim.co.uk/img/media/25703d535f0e897959d374adb7b82cf0bbe377a8/2312_1614_3061_2449/master/3061.jpg?width=140&quality=85&auto=format&fit=max&s=85925aba94a953b944e79450ba82b12a",
-      "published": "Tue, 15 Dec 2026 18:10:40 GMT"
+      "title": "Mother of Henry Nowak’s killer faces deportation from UK",
+      "summary": "Kiran Kaur was jailed for removing ceremonial knife Vickrum Digwa used to stab university student from scene The mother of the man who killed the university student Henry Nowak is scheduled to be deported from the UK nex",
+      "link": "https://www.theguardian.com/uk-news/2026/dec/15/mother-of-henry-nowaks-killer-faces-deportation-from-uk",
+      "image": "https://i.guim.co.uk/img/media/50cd6b52fda820c38cfe60be4baaab522ca3f535/0_130_576_461/master/576.jpg?width=140&quality=85&auto=format&fit=max&s=79eb12dab01c96b0bdccb506e45e8ff3",
+      "published": "Tue, 15 Dec 2026 21:31:58 GMT"
+    },
+    {
+      "region": "UK National Lead • United Kingdom",
+      "section": "uk-leads",
+      "outlet": "Sky News UK",
+      "title": "Trump to sit for deposition in $10bn BBC lawsuit",
+      "summary": "US President Donald Trump has agreed to sit for a deposition starting in his $10bn defamation lawsuit against the BBC.",
+      "link": "https://news.sky.com/story/trump-to-sit-for-deposition-next-month-in-10bn-bbc-defamation-lawsuit-13624176",
+      "image": "https://e3.365dm.com/26/12/1920x1080/skynews-trump-g20-summit-putin_7433261.jpg?20261214175808",
+      "published": "Tue, 15 Dec 2026 18:01:00 +0000"
+    },
+    {
+      "region": "UK National Lead • United Kingdom",
+      "section": "uk-leads",
+      "outlet": "Sky News UK",
+      "title": "Date set for mother of Henry Nowak's killer to be deported",
+      "summary": "The mother of Henry Nowak’s killer is scheduled to be deported in the new year, legal papers show.",
+      "link": "https://news.sky.com/story/government-to-defend-any-legal-challenge-to-deporting-mother-of-henry-nowaks-killer-13624197",
+      "image": "https://e3.365dm.com/26/07/1920x1080/skynews-kiran-kaur-henry-nowak_7306010.jpg?20260724184814",
+      "published": "Tue, 15 Dec 2026 20:38:00 +0000"
     },
     {
       "region": "UK National Lead • United Kingdom",
@@ -154,54 +174,34 @@
       "published": "Mon, 14 Dec 2026 11:25:00 +0000"
     },
     {
-      "region": "UK National Lead • United Kingdom",
-      "section": "uk-leads",
-      "outlet": "Sky News UK",
-      "title": "Sainsbury's hit by cyber attack with some customer data potentially breached",
-      "summary": "Sainsbury's has been hit by a cyber attack, the company said in an email to food to order customers.",
-      "link": "https://news.sky.com/story/sainsburys-hit-by-cyber-attack-with-some-customer-data-potentially-breached-13624072",
-      "image": "https://e3.365dm.com/26/12/1920x1080/skynews-sainsbury-drivers-delivery_7433732.jpg?20261215125704",
-      "published": "Tue, 15 Dec 2026 12:25:00 +0000"
-    },
-    {
-      "region": "UK National Lead • United Kingdom",
-      "section": "uk-leads",
-      "outlet": "Sky News UK",
-      "title": "Europe agrees funds to kickstart its own human spaceflight programme",
-      "summary": "European governments have voted to reallocate €260m (£217m) of funds towards their own programme of human and robotic space exploration.",
-      "link": "https://news.sky.com/story/europe-agrees-funds-to-kickstart-human-spaceflight-programme-13624052",
-      "image": "https://e3.365dm.com/26/12/1920x1080/skynews-european-space-agency_7433913.jpg?20261215165325",
-      "published": "Tue, 15 Dec 2026 11:12:00 +0000"
-    },
-    {
       "region": "UK Politics & National • Westminster",
       "section": "uk-politics",
       "outlet": "The Guardian Politics",
-      "title": "SNP stands in way of Burnham’s plan to water down UK electric vehicle target",
-      "summary": "Exclusive: Proposals hang in the balance as they need approval from devolved governments to take effect Andy Burnham’s plans to cut the UK’s electric vehicle targets have been left in the balance after the Scottish gover",
-      "link": "https://www.theguardian.com/environment/2026/dec/15/scotland-oppose-burnham-plans-cut-uk-electric-vehicle-targets",
-      "image": "https://i.guim.co.uk/img/media/dbb7c75c69105b223bd99aa13edb870d1b657827/734_0_4840_3872/master/4840.jpg?width=140&quality=85&auto=format&fit=max&s=07e02d109e9cc25304854b9a069fbbcb",
-      "published": "Tue, 15 Dec 2026 18:40:27 GMT"
-    },
-    {
-      "region": "UK Politics & National • Westminster",
-      "section": "uk-politics",
-      "outlet": "The Guardian Politics",
-      "title": "BBC faces further cuts under Andy Burnham’s funding plans, chair warns",
-      "summary": "Samir Shah signals more services could close as ministers prepare to announce plans for future of licence fee The BBC could have to make even more cuts as part of its funding plans, the broadcaster’s chair has warned ami",
+      "title": "Andy Burnham prepares to cut licence fee in plan to secure BBC’s future",
+      "summary": "PM expected to back reducing £180-a-year fee by £30 after weeks of speculation over broadcaster’s funding Andy Burnham is expected to cut the cost of the licence fee for millions of households as part of a BBC funding se",
       "link": "https://www.theguardian.com/media/2026/dec/15/bbc-further-cuts-under-andy-burnham-funding-plans-chair-warns",
       "image": "https://i.guim.co.uk/img/media/4282e575b452cbcaa37240a5902e8ee29ed44dfd/386_0_4806_3847/master/4806.jpg?width=140&quality=85&auto=format&fit=max&s=e42187fcdfddefdef68e3264a1d71012",
-      "published": "Tue, 15 Dec 2026 18:29:29 GMT"
+      "published": "Tue, 15 Dec 2026 23:09:12 GMT"
     },
     {
       "region": "UK Politics & National • Westminster",
       "section": "uk-politics",
       "outlet": "The Guardian Politics",
-      "title": "No 10 rejects Trump’s ‘two to tango’ comments on Ukraine as UK’s military chief says Russia policy is unchanged – politics live",
-      "summary": "No 10 says ‘only one aggressor in this situation’ as head of the armed forces says ‘we are seeking the defeat of Russia in Ukraine’ Andy Burnham met Xi Jinping , the Chinese president, at the G20 summit last night. Here ",
-      "link": "https://www.theguardian.com/politics/live/2026/dec/15/uk-andy-burnham-g20-russia-ai-trump-casey-defence-latest-news-updates",
-      "image": "https://i.guim.co.uk/img/media/25703d535f0e897959d374adb7b82cf0bbe377a8/2312_1614_3061_2449/master/3061.jpg?width=140&quality=85&auto=format&fit=max&s=85925aba94a953b944e79450ba82b12a",
-      "published": "Tue, 15 Dec 2026 18:10:40 GMT"
+      "title": "Trump rejects AI restrictions ‘to protect brilliant geniuses’ as UK seeks international safety pact",
+      "summary": "Andy Burnham has promised agreement will be voluntary as the US expresses misgivings over regulations Andy Burnham has promised the UK is seeking only voluntary agreement on AI safety standards after the US expressed dee",
+      "link": "https://www.theguardian.com/technology/2026/dec/15/donald-trump-andy-burnham-ai-global-safety-agreement",
+      "image": "https://i.guim.co.uk/img/media/e634a4fde122b588ce8220293eb972d695d89663/556_0_6337_5071/master/6337.jpg?width=140&quality=85&auto=format&fit=max&s=46db5dac0468a905aa193223a77a69f4",
+      "published": "Tue, 15 Dec 2026 21:42:25 GMT"
+    },
+    {
+      "region": "UK Politics & National • Westminster",
+      "section": "uk-politics",
+      "outlet": "The Guardian Politics",
+      "title": "Privately prescribed cannabis may be riskier than illicit drug, UK advisers warn",
+      "summary": "Government review raises concerns over strength of products, prescribing practices and lack of evidence of effectiveness Millions of cannabis products being used by patients via private prescription in the UK may carry e",
+      "link": "https://www.theguardian.com/society/2026/dec/15/privately-prescribed-cannabis-risk-illicit-drug-advisers-warn",
+      "image": "https://i.guim.co.uk/img/media/ff9c177a1006be0273471641eb678d15e285d0c0/500_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=c7c56e0e482c00bbabb52aa1e9346ceb",
+      "published": "Tue, 15 Dec 2026 19:24:45 GMT"
     },
     {
       "region": "UK Politics & National • Westminster",
@@ -238,10 +238,10 @@
       "section": "london-se",
       "outlet": "BBC London",
       "title": "Pre-Christmas Tube strikes called off after talks",
-      "summary": "Two 24-hour Tube strikes planned for later this week have been called off, after talks between TfL and the RMT union.",
+      "summary": "Two 24-hour Tube strikes planned for later this week are called off, after talks between TfL and the RMT union.",
       "link": "https://www.bbc.co.uk/news/articles/ck1ew543nx9zo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1a2d/live/537ff930-6139-11ee-b101-6f93d6dfbcc2.png",
-      "published": "Tue, 15 Dec 2026 18:53:40 GMT"
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7823/live/4c2a6b90-f8ba-11f1-906a-7134ca70d12f.jpg",
+      "published": "Tue, 15 Dec 2026 20:44:32 GMT"
     },
     {
       "region": "London & South East • Greater London",
@@ -267,31 +267,41 @@
       "region": "London & South East",
       "section": "london-se",
       "outlet": "Evening Standard London",
-      "title": "Could London get a new borough? Ministers urged to create first new council in capital since 1965",
-      "summary": "A report by the London Chamber of Commerce and Industry has urged ministers to create a new borough",
-      "link": "https://www.standard.co.uk/news/london/new-london-borough-crossrail-riverside-b1309153.html",
-      "image": "https://static.standard.co.uk/2026/12/15/17/25/Map-Section-Border-Design-(11).png?width=1200&auto=webp&crop=3%3A2",
-      "published": "Tue, 15 Dec 2026 18:29:30 GMT"
+      "title": "London’s foxes named ‘cleverest’ in the country, new study reveals",
+      "summary": "The study led by Dr Blake Morton revealed that London’s foxes were most likely to investigate and solve food puzzles",
+      "link": "https://www.standard.co.uk/news/london/london-foxes-clever-study-b1309185.html",
+      "image": "https://static.standard.co.uk/2026/12/15/22/11/pexels-brettjordan-32604875.jpg?width=1200&auto=webp&crop=3%3A2",
+      "published": "Tue, 15 Dec 2026 22:44:30 GMT"
     },
     {
       "region": "London & South East",
       "section": "london-se",
       "outlet": "Evening Standard London",
-      "title": "London police officer charged with indecent exposure",
-      "summary": "PC Thomas Clargo has been charged with one count of indecent exposure and will appear at court on Wednesday",
-      "link": "https://www.standard.co.uk/news/crime/met-police-charged-indecent-exposure-b1309157.html",
-      "image": "https://static.standard.co.uk/2026/03/07/18/45f998657534497394ba3f9064b92cbbY29udGVudHNlYXJjaGFwaSwxNzcyOTkyOTg0-2.20526046.jpg?width=1200&auto=webp&crop=3%3A2",
-      "published": "Tue, 15 Dec 2026 18:08:26 GMT"
+      "title": "Tube strikes are OFF over Christmas and New Year in huge relief for London after last-ditch TfL talks",
+      "summary": "The RMT has suspended four 24-hour walkouts across December and January—including strikes due to start on Thursday and Super Saturday—following last-ditch talks with transport bosses",
+      "link": "https://www.standard.co.uk/news/london/tube-strike-off-rmt-london-underground-christmas-b1308944.html",
+      "image": "https://static.standard.co.uk/2026/04/24/13/2272404284.jpg?width=1200&auto=webp&crop=3%3A2",
+      "published": "Tue, 15 Dec 2026 21:02:34 GMT"
     },
     {
       "region": "London & South East",
       "section": "london-se",
       "outlet": "Evening Standard London",
-      "title": "Revealed: The fascinating stories behind the names of London commuter stations",
-      "summary": "South Western Railway and Susie Dent have revealed the stories behind commuter stations as millions embark on journeys home for Christmas",
-      "link": "https://www.standard.co.uk/news/london/name-meanings-london-train-stations-waterloo-b1309146.html",
-      "image": "https://static.standard.co.uk/2026/12/15/16/58/south-western-railway.jpg?width=1200&auto=webp&crop=3%3A2",
-      "published": "Tue, 15 Dec 2026 17:23:52 GMT"
+      "title": "Dementia sufferer beat wife to death with walking stick at home in west London, court told",
+      "summary": "Michael Murphy allegedly attacked his wife at their home in Ealing in 2023",
+      "link": "https://www.standard.co.uk/news/crime/dementia-sufferer-wife-walking-stick-b1309169.html",
+      "image": "https://static.standard.co.uk/2026/10/23/12/822f9e9ab7d2d69687c3521ae9f2beccY29udGVudHNlYXJjaGFwaSwxNzkyODQyNjEx-2.25402006.jpg?width=1200&auto=webp&crop=3%3A2",
+      "published": "Tue, 15 Dec 2026 20:10:53 GMT"
+    },
+    {
+      "region": "London & South East • Greater London",
+      "section": "london-se",
+      "outlet": "MyLondon",
+      "title": "London Tube strikes cancelled but union boss warns 'further action' not off the table",
+      "summary": "The union said strikes planned for December and January have been suspended",
+      "link": "https://www.mylondon.news/news/transport/london-tube-strikes-cancelled-union-35060893",
+      "image": "https://i2-prod.mylondon.news/news/transport/article33588771.ece/ALTERNATES/s98/2_Kings-Cross-St-Pancras-station.jpg",
+      "published": "Tue, 15 Dec 2026 19:30:17 +0000"
     },
     {
       "region": "London & South East • Greater London",
@@ -312,16 +322,6 @@
       "link": "https://www.mylondon.news/news/north-london-news/sleazy-man-40-confronted-mum-35059717",
       "image": "https://i2-prod.mylondon.news/news/local-news/article35059403.ece/ALTERNATES/s98/2_Armando-de-Brito-court-photo.jpg",
       "published": "Tue, 15 Dec 2026 17:01:10 +0000"
-    },
-    {
-      "region": "London & South East • Greater London",
-      "section": "london-se",
-      "outlet": "MyLondon",
-      "title": "Fresh assault on West London green belt could see 2,100 homes built - locals unite against plan",
-      "summary": "Residents and politicians have opposed the plans which the development partnership claims would provide 1,000 affordable homes",
-      "link": "https://www.mylondon.news/news/west-london-news/fresh-assault-west-london-green-35057788",
-      "image": "https://i2-prod.mylondon.news/incoming/article35057673.ece/ALTERNATES/s98/1_ICKENHAM-MARSHESjpeg.jpg",
-      "published": "Tue, 15 Dec 2026 17:00:00 +0000"
     },
     {
       "region": "London & South East • Brighton & Sussex",
@@ -357,6 +357,16 @@
       "region": "London & South East • Oxfordshire",
       "section": "london-se",
       "outlet": "Oxford Mail",
+      "title": "Former Beefeater restaurant near the A34 is set to reopen",
+      "summary": "A former Beefeater restaurant near Didcot is set to reopen",
+      "link": "https://www.oxfordmail.co.uk/news/26821138.former-beefeater-restaurant-near-a34-set-reopen/?ref=rss",
+      "image": "https://www.oxfordmail.co.uk/resources/images/21849761/?type=app&htype=0",
+      "published": "Tue, 15 Dec 2026 20:00:00 +0000"
+    },
+    {
+      "region": "London & South East • Oxfordshire",
+      "section": "london-se",
+      "outlet": "Oxford Mail",
       "title": "Inquest to be held for 'caring person' killed in hit-and-run outside pub",
       "summary": "The inquest for a 23-year-old killed in a hit-and-run outside a pub in Bladon will be held tomorrow, after the driver was convicted of failing to stop.",
       "link": "https://www.oxfordmail.co.uk/news/26819156.inquest-caring-person-killed-hit-and-run-outside-pub/?ref=rss",
@@ -372,16 +382,6 @@
       "link": "https://www.oxfordmail.co.uk/news/26818799.hobbit-airbnb-ordered-close-due-eco-toilet-concerns/?ref=rss",
       "image": "https://www.oxfordmail.co.uk/resources/images/21846493/?type=app&htype=0",
       "published": "Tue, 15 Dec 2026 11:00:00 +0000"
-    },
-    {
-      "region": "London & South East • Oxfordshire",
-      "section": "london-se",
-      "outlet": "Oxford Mail",
-      "title": "Solar farm with 12,000 home power potential approved for Oxfordshire",
-      "summary": "Plans to build an Oxfordshire solar farm with the potential to power 12,000 homes have been given the green light following a delay.",
-      "link": "https://www.oxfordmail.co.uk/news/26816551.oxfordshire-solar-farm-12-000-home-power-approved/?ref=rss",
-      "image": "https://www.oxfordmail.co.uk/resources/images/21844062/?type=app&htype=0",
-      "published": "Tue, 15 Dec 2026 05:00:00 +0000"
     },
     {
       "region": "Scotland",
@@ -407,11 +407,31 @@
       "region": "Scotland",
       "section": "scotland",
       "outlet": "BBC Scotland",
-      "title": "Whistleblower surgeon backs Holyrood probe into NHS Grampian",
-      "summary": "Dr Mohammed Habib has met Health Secretary Angela Constance after warning of deaths and management failures.",
-      "link": "https://www.bbc.co.uk/news/articles/c65y1n54vp98o?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/abc9/live/9c6637c0-f89b-11f1-8195-9b194497d3ab.jpg",
-      "published": "Tue, 15 Dec 2026 17:56:22 GMT"
+      "title": "Scotland's Christmas Home of the Year 2026 announced",
+      "summary": "Judges Anna Campbell-Jones, Banjo Beale and Danny Campbell revealed the winner at the end of their BBC One Scotland programme on Tuesday.",
+      "link": "https://www.bbc.co.uk/news/articles/c9e85lyg7z2ro?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e20e/live/170965f0-f875-11f1-b1cd-f33974b307a7.png",
+      "published": "Tue, 15 Dec 2026 21:00:04 GMT"
+    },
+    {
+      "region": "Scotland • Edinburgh",
+      "section": "scotland",
+      "outlet": "The Scotsman",
+      "title": "Andy Burnham to welcome Donald Trump to ‘high profile’ event in Scotland",
+      "summary": "PM noted Trump’s ‘strong connections’ to Scotland",
+      "link": "https://www.scotsman.com/news/andy-burnham-to-welcome-donald-trump-to-high-profile-event-in-scotland-9508878",
+      "image": "https://www.scotsman.com/jpim-static/image/2026/12/15/21/44/01M9X8B8NHZVAQVJYKJEQ9FZ64-(1).jpg?width=1200&auto=webp&trim=0%2C0%2C0%2C0",
+      "published": "Tue, 15 Dec 2026 21:31:43 GMT"
+    },
+    {
+      "region": "Scotland • Edinburgh",
+      "section": "scotland",
+      "outlet": "The Scotsman",
+      "title": "NHS ‘on life support’ amid ‘worst ever’ A&E waiting times",
+      "summary": "Figures show 2,837 people waited more than 12 hours",
+      "link": "https://www.scotsman.com/news/politics/nhs-on-life-support-amid-worst-ever-ae-waiting-times-9508423",
+      "image": "https://www.scotsman.com/webimg/b25lY21zOmU4YmQ0YjQzLTYwM2UtNDEzNC1hODZhLWFmYzViYmNjODFiYjowNTdkNzBjNS1iYjRhLTQ3ZjEtOTc2Zi0xODg3OGI3OTc2M2M=.jpg?width=1200&auto=webp&crop=3%3A2",
+      "published": "Tue, 15 Dec 2026 18:47:59 GMT"
     },
     {
       "region": "Scotland • Edinburgh",
@@ -424,114 +444,114 @@
       "published": "Tue, 15 Dec 2026 18:28:04 GMT"
     },
     {
-      "region": "Scotland • Edinburgh",
+      "region": "Scotland • Glasgow",
       "section": "scotland",
-      "outlet": "The Scotsman",
-      "title": "Scottish government staff vote to strike over office working",
-      "summary": "The government has mandated that staff should work from one of their offices 40 per cent of the time",
-      "link": "https://www.scotsman.com/news/politics/scottish-government-staff-vote-to-strike-over-office-working-9508313",
-      "image": "https://www.scotsman.com/webimg/b25lY21zOmUyOWFmYmVlLWFlMzgtNGIwNy05YjBlLWFiNDM4ZTViNTYwMjo3YWUxZGI4MC1hOTUwLTQ2OTAtYjEwOC0yMWEzZjVjNmU5MzA=.jpg?width=1200&auto=webp&crop=3%3A2",
-      "published": "Tue, 15 Dec 2026 18:13:24 GMT"
-    },
-    {
-      "region": "Scotland • Edinburgh",
-      "section": "scotland",
-      "outlet": "The Scotsman",
-      "title": "Scrooge the Musical starts an hour late at first show after opening night scrapped",
-      "summary": "The musical’s opening night was cancelled on Saturday",
-      "link": "https://www.scotsman.com/arts-and-culture/scrooge-the-musical-starts-an-hour-late-at-first-show-after-opening-night-scrapped-9504468",
-      "image": "https://www.scotsman.com/jpim-static/image/2026/12/04/11/44/marti-2.jpeg?width=1200&auto=webp&trim=0%2C39%2C0%2C341",
-      "published": "Tue, 15 Dec 2026 16:41:03 GMT"
+      "outlet": "The Herald Scotland",
+      "title": "Balloch Castle, empty buildings and a bold vision for Loch Lomond",
+      "summary": "Plans to transform Balloch and Loch Lomond have been unveiled, to restore and improve public spaces and bring key sites into community ownership.",
+      "link": "https://www.heraldscotland.com/news/26821758.balloch-set-transformation-new-loch-lomond-plans/?ref=rss",
+      "image": "https://www.heraldscotland.com/resources/images/20673232/?type=app&htype=0",
+      "published": "Tue, 15 Dec 2026 19:53:00 +0000"
     },
     {
       "region": "Scotland • Glasgow",
       "section": "scotland",
       "outlet": "The Herald Scotland",
-      "title": "Trump says Burnham will open up North Sea as he attacks 'stupid windmills'",
-      "summary": "Donald Trump urges Prime Minister Andy Burnham to expand North Sea oil and gas drilling, attacks UK wind farms and backs Rosebank amid approval debate",
-      "link": "https://www.heraldscotland.com/news/26821655.trump-predicts-north-sea-drilling-expansion-burnham/?ref=rss",
-      "image": "https://www.heraldscotland.com/resources/images/21850511/?type=app&htype=0",
-      "published": "Tue, 15 Dec 2026 18:28:00 +0000"
+      "title": "Eljamel Inquiry hearings cancelled over Scottish Government cybersecurity fears",
+      "summary": "Eljamel Inquiry hearings cancelled on December 16 after Scottish Government cybersecurity maintenance disrupted livestreams and online evidence publication",
+      "link": "https://www.heraldscotland.com/news/26821746.eljamel-inquiry-hearings-cancelled-cybersecurity-concerns/?ref=rss",
+      "image": "https://www.heraldscotland.com/resources/images/21515863/?type=app&htype=0",
+      "published": "Tue, 15 Dec 2026 19:39:00 +0000"
     },
     {
       "region": "Scotland • Glasgow",
       "section": "scotland",
       "outlet": "The Herald Scotland",
-      "title": "Warning after 149 domestic abuse cases reported on Christmas Day last year",
-      "summary": "Scotland’s Lord Advocate Ruth Charteris warns domestic abuse perpetrators will face consequences after 149 cases were reported on Christmas Day last year",
-      "link": "https://www.heraldscotland.com/news/26821624.lord-advocate-warns-domestic-abusers-ahead-christmas/?ref=rss",
-      "image": "https://www.heraldscotland.com/resources/images/9649040/?type=app&htype=0",
-      "published": "Tue, 15 Dec 2026 18:13:00 +0000"
-    },
-    {
-      "region": "Scotland • Glasgow",
-      "section": "scotland",
-      "outlet": "The Herald Scotland",
-      "title": "'There must be a paper trail' over Humza Yousaf's ARI avoidable deaths meeting",
-      "summary": "Aamer Anwar says emails and an agenda for the October 2022 call must still exist, as the Permanent Secretary admits new rules for recording ministerial meetings reached staff 18 days later, with a Holyrood defeat looming",
-      "link": "https://www.heraldscotland.com/news/26821575.yousaf-ari-minutes-lawyer-says-paper-trail-must-exist/?ref=rss",
-      "image": "https://www.heraldscotland.com/resources/images/21850406/?type=app&htype=0",
-      "published": "Tue, 15 Dec 2026 17:50:52 +0000"
+      "title": "Glasgow GP manager exploited Covid disruption to embezzle almost £30,000",
+      "summary": "Glasgow GP practice manager James Minnis admits embezzling £29,760 from Woodside Health Centre during Covid; sentence deferred for reports",
+      "link": "https://www.heraldscotland.com/news/26821742.glasgow-gp-practice-manager-admits-embezzling-29-760-19/?ref=rss",
+      "image": "https://www.heraldscotland.com/resources/images/20901509/?type=app&htype=0",
+      "published": "Tue, 15 Dec 2026 19:30:00 +0000"
     },
     {
       "region": "Scotland",
       "section": "scotland",
       "outlet": "STV News",
-      "title": "Patient of Sam Eljamel endured three operations after being misdiagnosed with brain tumour",
-      "summary": "The husband of Sine Stirling told a public inquiry that his wife suffered 'extreme pain' after being operated on by Sam Eljamel.",
-      "link": "https://news.stv.tv/north/patient-of-sam-eljamel-endured-three-operations-after-being-misdiagnosed-with-brain-tumour",
-      "image": "https://news.stv.tv/wp-content/uploads/2026/12/8fd470d6ca5deb692a9543df9ab26261-1797359327-1120x720.jpeg",
-      "published": "Tue, 15 Dec 2026 18:47:25 +0000"
+      "title": "People who abuse women and girls at Christmas ‘will face the consequences’, says Lord Advocate",
+      "summary": "There were 149 cases of domestic abuse in Scotland on Christmas Day last year.",
+      "link": "https://news.stv.tv/scotland/people-who-abuse-women-and-girls-at-christmas-will-face-the-consequences-says-lord-advocate",
+      "image": "https://news.stv.tv/wp-content/uploads/2026/12/87f0604489c44ad7a9372a0d34cc8f1a-1797368092-1120x720.jpeg",
+      "published": "Tue, 15 Dec 2026 20:56:53 +0000"
     },
     {
       "region": "Scotland",
       "section": "scotland",
       "outlet": "STV News",
-      "title": "Delivery driver assaulted and robbed of parcels at petrol station in Paisley",
-      "summary": "The incident took place on Main Road, Ferguslie, while a delivery driver was collecting parcels",
-      "link": "https://news.stv.tv/west-central/delivery-driver-assaulted-and-robbed-of-parcels-at-petrol-station-in-paisley",
-      "image": "https://news.stv.tv/wp-content/uploads/2026/12/c2661e9b1a59ef9ef40b626c59af233b-1797353840-1120x720.jpeg",
-      "published": "Tue, 15 Dec 2026 18:05:53 +0000"
+      "title": "Decision on Glasgow homeless accommodation plans delayed due to ‘scale of interest’",
+      "summary": "Plans to convert student flats in the Gorbals into temporary accommodation have sparked 75 objections.",
+      "link": "https://news.stv.tv/west-central/decision-on-glasgow-homeless-accommodation-plans-delayed-due-to-scale-of-interest",
+      "image": "https://news.stv.tv/wp-content/uploads/2026/12/deda61b2f5be923e8e454808160c1fd3-1797367452.jpg",
+      "published": "Tue, 15 Dec 2026 20:45:55 +0000"
     },
     {
       "region": "Scotland",
       "section": "scotland",
       "outlet": "STV News",
-      "title": "New CalMac ferry MV Loch Indaal arrives in Scotland after voyage from Turkey",
-      "summary": "The vessel travelled more than 3,000 nautical miles on her maiden voyage, arriving at Inchgreen on Tuesday",
-      "link": "https://news.stv.tv/west-central/new-calmac-ferry-mv-loch-indaal-arrives-in-scotland-after-voyage-from-turkey",
-      "image": "https://news.stv.tv/wp-content/uploads/2026/12/ef7171d08231cc1a94285548dc11f6fb-1797355210-1280x720.jpeg",
-      "published": "Tue, 15 Dec 2026 17:58:25 +0000"
+      "title": "Thunderbirds return with new immersive Roblox video game",
+      "summary": "The game, launched on Roblox, was inspired by the 1960s sci-fi series which follows the exploits of International Rescue.",
+      "link": "https://news.stv.tv/entertainment/thunderbirds-return-with-new-immersive-roblox-video-game",
+      "image": "https://news.stv.tv/wp-content/uploads/2026/12/41f2cf8f5be19b9011d9e68229b727ef-1797366493-1120x720.jpeg",
+      "published": "Tue, 15 Dec 2026 20:32:02 +0000"
     },
     {
       "region": "Scotland • Aberdeen & Highlands",
       "section": "scotland",
       "outlet": "Press & Journal",
-      "title": "How whisky downturn has left Buckie Harbour with new budget gap",
-      "summary": "A \"complete drop off\" from the whisky trade has left Moray's marine services with a £109,000 budget black hole.",
-      "link": "https://www.pressandjournal.co.uk/fp/news/moray/7176423/buckie-harbour-whisky-grain-boats/",
-      "image": "https://wpcluster.dctdigital.com/wp-content/uploads/sites/2/2025/06/JH_240625_001-0958_66798931-1lyg9b2hm-e1751044863353-140x84.jpg",
-      "published": "Tue, 15 Dec 2026 18:03:43 +0000"
+      "title": "Cove Rangers stunned by East Kilbride’s late double; Hall Russell United knock Elgin City out of Aberdeenshire Shield",
+      "summary": "Two goals in closing stages leave Cove with nothing in dramatic finale at Balmoral Stadium, while Hall Russell United overcome Elgin on penalties.",
+      "link": "https://www.pressandjournal.co.uk/fp/sport/football/cove-rangers/7176457/cove-rangers-stunned-by-east-kilbrides-late-double-hall-russell-united-knock-elgin-city-out-of-aberdeenshire-shield/",
+      "image": "https://wpcluster.dctdigital.com/wp-content/uploads/sites/2/2026/12/KFX151226-03-3_80207921-2hzju2xze-scaled-e1797369717770-140x84.jpg",
+      "published": "Tue, 15 Dec 2026 22:07:19 +0000"
     },
     {
       "region": "Scotland • Aberdeen & Highlands",
       "section": "scotland",
       "outlet": "Press & Journal",
-      "title": "Aberdeen boss Mario Frick discusses January transfer window signing plan",
-      "summary": "Aberdeen manager Mario Frick is set to enter his first transfer window and admits he could look to cut the squad size in January.",
-      "link": "https://www.pressandjournal.co.uk/fp/sport/football/aberdeen-fc/7175914/aberdeen-fc-mario-frick-january-window-signings/",
-      "image": "https://wpcluster.dctdigital.com/wp-content/uploads/sites/2/2026/11/17316095x_79755941-1sz4zdkix-scaled-e1796045345846-140x84.jpg",
-      "published": "Tue, 15 Dec 2026 18:00:00 +0000"
+      "title": "Coronation Street stars swap Rovers Return for Fife Arms in Braemar",
+      "summary": "Real-life couple Sally Carman and Joe Duttine are making the most of their Deeside stay.",
+      "link": "https://www.pressandjournal.co.uk/fp/news/aberdeen-aberdeenshire/7176318/coronation-street-stars-fife-arms-braemar/",
+      "image": "https://wpcluster.dctdigital.com/wp-content/uploads/sites/2/2026/12/1661721743_80207740-3g6q4vvpu-e1797368518630-140x84.jpg",
+      "published": "Tue, 15 Dec 2026 21:16:49 +0000"
     },
     {
       "region": "Scotland • Aberdeen & Highlands",
       "section": "scotland",
       "outlet": "Press & Journal",
-      "title": "‘Aberdeen Royal Infirmary’s reputation not more important than lives of patients’ – whistleblower surgeon",
-      "summary": "Dr Habib and his lawyer condemned backlash from the Scottish Government and health board bosses which accused them of using inflammatory language to describe the scandal.",
-      "link": "https://www.pressandjournal.co.uk/fp/politics/7176354/aberdeen-royal-infirmary-grampian-whistleblower/",
-      "image": "https://wpcluster.dctdigital.com/wp-content/uploads/sites/2/2026/12/SCOTLAND_80206114-3d92ctcpr-scaled-e1797354929896-140x84.jpg",
-      "published": "Tue, 15 Dec 2026 17:16:54 +0000"
+      "title": "Currys slammed for viral Elgin video ‘making fun of local accents’",
+      "summary": "The festive video has received mixed reactions online, with some describing it as \"offensive and unimaginative\".",
+      "link": "https://www.pressandjournal.co.uk/fp/news/moray/7175484/currys-elgin-video-reactions/",
+      "image": "https://wpcluster.dctdigital.com/wp-content/uploads/sites/2/2026/12/Screenshot-2026-12-15-163230-2hzju2kxe-e1797352736329-140x84.jpg",
+      "published": "Tue, 15 Dec 2026 19:14:17 +0000"
+    },
+    {
+      "region": "Wales",
+      "section": "wales",
+      "outlet": "BBC Wales",
+      "title": "Woman fears contraceptive jab could have caused her brain tumours",
+      "summary": "Michelle is one of hundreds of women joining legal action against Pfizer, which makes Depo-Provera.",
+      "link": "https://www.bbc.co.uk/news/articles/cw7v2pe0yyrpo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6e97/live/6878ae70-f869-11f1-9530-a1ac7bb3bb16.jpg",
+      "published": "Tue, 15 Dec 2026 22:07:22 GMT"
+    },
+    {
+      "region": "Wales",
+      "section": "wales",
+      "outlet": "BBC Wales",
+      "title": "West Ham co-owner Sullivan faces new sexual misconduct claims",
+      "summary": "The women accuse the billionaire businessman of sexual abuse and predatory behaviour - claims he denies.",
+      "link": "https://www.bbc.co.uk/news/articles/cqdjvv8zgrzdo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e22f/live/9d26c050-f7e5-11f1-a11e-7d1d67700488.jpg",
+      "published": "Tue, 15 Dec 2026 22:00:03 GMT"
     },
     {
       "region": "Wales",
@@ -544,84 +564,74 @@
       "published": "Tue, 15 Dec 2026 16:57:13 GMT"
     },
     {
-      "region": "Wales",
+      "region": "Wales • Cardiff & Wales",
       "section": "wales",
-      "outlet": "BBC Wales",
-      "title": "Welsh government reduces job training cuts after criticism",
-      "summary": "Funding announcement follows claims planned cuts would make it harder for young people to find work.",
-      "link": "https://www.bbc.co.uk/news/articles/cwe85r16pxpgo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2a1a/live/416628b0-f8b1-11f1-94a5-a7bbb50a8a75.jpg",
-      "published": "Tue, 15 Dec 2026 18:22:30 GMT"
-    },
-    {
-      "region": "Wales",
-      "section": "wales",
-      "outlet": "BBC Wales",
-      "title": "House of the Dragon actor to star in new 'gripping' 1970s crime drama",
-      "summary": "Set in Port Talbot, the new BBC drama tells a \"gripping\" tale of family, community and their secrets.",
-      "link": "https://www.bbc.co.uk/news/articles/cqzr5d3zdl06o?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/118c/live/47b3ce00-f8ae-11f1-a177-cdd300155b36.jpg",
-      "published": "Tue, 15 Dec 2026 18:00:45 GMT"
+      "outlet": "WalesOnline",
+      "title": "Wales breaking news plus weather and traffic updates (Tuesday, December 15)",
+      "summary": "All of the latest news from across Wales and further afield",
+      "link": "https://www.walesonline.co.uk/news/wales-news/wales-breaking-news-plus-weather-35056054",
+      "image": "https://i2-prod.walesonline.co.uk/incoming/article27776660.ece/ALTERNATES/s98/1_LIVE-blog.jpg",
+      "published": "Tue, 15 Dec 2026 22:25:58 +0000"
     },
     {
       "region": "Wales • Cardiff & Wales",
       "section": "wales",
       "outlet": "WalesOnline",
-      "title": "Motorist in hospital with serious injuries after crash",
-      "summary": "Emergency services were called to the A5104 after a collision between a car and a motorbike on Monday left a motorcyclist with serious injuries",
-      "link": "https://www.walesonline.co.uk/news/wales-news/motorist-hospital-serious-injuries-after-35060294",
-      "image": "https://i2-prod.walesonline.co.uk/news/wales-news/article35060293.ece/ALTERNATES/s98/0_Crash.jpg",
-      "published": "Tue, 15 Dec 2026 18:47:42 +0000"
+      "title": "Susan Boyle opens up on mental health breakdown after Britain's Got Talent fame",
+      "summary": "Susan Boyle has opened up about suffering a mental health breakdown after becoming an overnight sensation on Britain's Got Talent, admitting the pressure of sudden fame became too much to bear",
+      "link": "https://www.walesonline.co.uk/lifestyle/showbiz/susan-boyle-opens-up-mental-35061158",
+      "image": "https://i2-prod.glasgowlive.co.uk/incoming/article35061161.ece/ALTERNATES/s98/0_Theres-Only-One-Susan-Boyle-Screening.jpg",
+      "published": "Tue, 15 Dec 2026 22:21:47 +0000"
     },
     {
       "region": "Wales • Cardiff & Wales",
       "section": "wales",
       "outlet": "WalesOnline",
-      "title": "EuroMillions results: Winning lottery and Thunderball numbers for Tuesday, December 15",
-      "summary": "Live results for tonight's EuroMillions draw",
-      "link": "https://www.walesonline.co.uk/news/wales-news/euromillions-results-winning-lottery-thunderball-35060597",
-      "image": "https://i2-prod.walesonline.co.uk/incoming/article33926566.ece/ALTERNATES/s98/0_EuroMillions-jackpot.jpg",
-      "published": "Tue, 15 Dec 2026 18:42:48 +0000"
-    },
-    {
-      "region": "Wales • Cardiff & Wales",
-      "section": "wales",
-      "outlet": "WalesOnline",
-      "title": "Dangerous criminal who's in Wales illegally robs man after deportation appeal",
-      "summary": "Rebwar Omar was due to be deported following a conviction for rape but his appeal against deportation has not yet been decided, even though the rape happened in 2011.",
-      "link": "https://www.walesonline.co.uk/news/wales-news/dangerous-criminal-whos-wales-illegally-35058714",
-      "image": "https://i2-prod.walesonline.co.uk/incoming/article35059324.ece/ALTERNATES/s98/0_SWEP_JE_RebwarOmar.jpg",
-      "published": "Tue, 15 Dec 2026 18:37:13 +0000"
+      "title": "BBC Strike's replacement revealed as gripping seventh series comes to end",
+      "summary": "Tom Burke and Holliday Grainger's Strike will be replaced as the crime drama draws to a close",
+      "link": "https://www.walesonline.co.uk/lifestyle/tv/bbc-strikes-replacement-revealed-gripping-35051285",
+      "image": "https://i2-prod.walesonline.co.uk/lifestyle/tv/article34984347.ece/ALTERNATES/s98/0_p0dn0sjg.jpg",
+      "published": "Tue, 15 Dec 2026 22:10:00 +0000"
     },
     {
       "region": "Wales",
       "section": "wales",
       "outlet": "Nation.Cymru",
-      "title": "Plaid maintains five-point lead over Reform as Labour recovery gathers pace",
-      "summary": "Mark MansfieldPlaid Cymru has maintained a five-point lead over Reform UK in voting intentions for a Senedd election, despite further signs of a recovery in sup...",
-      "link": "https://nation.cymru/news/plaid-maintains-five-point-lead-over-reform-as-labour-recovery-gathers-pace",
-      "image": "https://media.nation.cymru/2026/09/template-1200-x-800-px-228.jpg",
-      "published": "Tue, 15 Dec 26 18:41:07 +0000"
+      "title": "New installation unveiled at St David’s Cardiff celebrating local art and Welsh heritage",
+      "summary": "Nation Cymru staffSt David’s Cardiff has revealed a new piece of art inside the city shopping destination: a vibrant new mural celebrating Welsh heritage, creat...",
+      "link": "https://nation.cymru/culture/new-installation-unveiled-at-st-davids-cardiff-celebrating-local-art-and-welsh-heritage",
+      "image": "https://media.nation.cymru/media/2026/12/01M9WS1HBVYRP1AYV02AK5QQG5-social-1200x630.webp",
+      "published": "Tue, 15 Dec 26 21:20:05 +0000"
     },
     {
       "region": "Wales",
       "section": "wales",
       "outlet": "Nation.Cymru",
-      "title": "Roadside air pollution continues to fall in Cardiff",
-      "summary": "Nation.Cymru staffRoadside nitrogen dioxide levels in Cardiff fell again in 2025, with the citywide average down from about 23.5 microgrammes per cubic metre in...",
-      "link": "https://nation.cymru/news/roadside-air-pollution-continues-to-fall-in-cardiff",
-      "image": "https://media.nation.cymru/2026/09/The-Newport-Road-in-Cardiff.jpg",
-      "published": "Tue, 15 Dec 26 18:19:12 +0000"
+      "title": "Row over scrutiny as council backs new nuclear plans",
+      "summary": "Mark MansfieldAnti-nuclear campaigners have accused Anglesey Council of failing to properly scrutinise plans for a new nuclear power station on the island after...",
+      "link": "https://nation.cymru/news/row-over-scrutiny-as-council-backs-new-nuclear-plans",
+      "image": "https://media.nation.cymru/media/2026/12/01M9XK76PF3QGNGNF1ZWTGE6T4-social-1200x630.webp",
+      "published": "Tue, 15 Dec 26 20:58:05 +0000"
     },
     {
       "region": "Wales",
       "section": "wales",
       "outlet": "Nation.Cymru",
-      "title": "Dragons determined to end losing streak against Cardiff",
-      "summary": "Simon Thomas The Dragons have pledged to “go full throttle” as they look to finally end their long barren run against Cardiff.They have lost the last 22 league...",
-      "link": "https://nation.cymru/sport/dragons-determined-to-end-losing-streak-against-cardiff",
-      "image": "https://media.nation.cymru/media/2026/12/01M9WNHRAC4PFH04ASDDQ9G11D-social-1200x630.webp",
-      "published": "Tue, 15 Dec 26 17:57:32 +0000"
+      "title": "Cardiff University vice-chancellor warns of tough decisions ahead in Christmas message",
+      "summary": "Martin ShiptonCardiff University Vice-Chancellor Wendy Larner has sent an end-of-year message to all staff seeking to reassure them about their prospects in 202...",
+      "link": "https://nation.cymru/news/cardiff-university-vice-chancellor-warns-of-tough-decisions-ahead-in-christmas-message",
+      "image": "https://media.nation.cymru/2026/11/wendy-larner-feature-1200x800-1.jpg",
+      "published": "Tue, 15 Dec 26 20:40:05 +0000"
+    },
+    {
+      "region": "Wales • Newport",
+      "section": "wales",
+      "outlet": "South Wales Argus",
+      "title": "'Other families don’t have to’ says sister as campaign over fatal street race debated",
+      "summary": "Sophie Brimble’s family takes campaign for law reform to Parliament after her death in a 2017 Gwent street race, prompting calls to change fitness-to-plead laws.",
+      "link": "https://www.southwalesargus.co.uk/news/26820377.sophie-brimble-family-campaign-debated-parliament/?ref=rss",
+      "image": "https://www.southwalesargus.co.uk/resources/images/21848666/?type=app&htype=0",
+      "published": "Tue, 15 Dec 2026 19:00:00 +0000"
     },
     {
       "region": "Wales • Newport",
@@ -642,16 +652,6 @@
       "link": "https://www.southwalesargus.co.uk/news/26815811.newport-man-raped-woman-outside-hilton-cardiff-hotel/?ref=rss",
       "image": "https://www.southwalesargus.co.uk/resources/images/21842568/?type=app&htype=0",
       "published": "Tue, 15 Dec 2026 04:00:00 +0000"
-    },
-    {
-      "region": "Wales • Newport",
-      "section": "wales",
-      "outlet": "South Wales Argus",
-      "title": "Woman left with black eye after father-in-law punches her following shower",
-      "summary": "Daniel Saunders, 45, from Pontypool, left his daughter-in-law with a black eye after punching her before going into the street armed with a kitchen knife.",
-      "link": "https://www.southwalesargus.co.uk/news/26818120.woman-left-black-eye-pontypool-thug-punches/?ref=rss",
-      "image": "https://www.southwalesargus.co.uk/resources/images/19929220/?type=app&htype=0",
-      "published": "Tue, 15 Dec 2026 14:00:00 +0000"
     },
     {
       "region": "Wales • North Wales",
@@ -711,97 +711,77 @@
       "summary": "The Fórsa trade union said its members have voted to stop work for 12 hours on 23 December.",
       "link": "https://www.bbc.co.uk/news/articles/c32l54klrxrqo?at_medium=RSS&at_campaign=rss",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2a9d/live/0ababe70-f8ac-11f1-94a5-a7bbb50a8a75.jpg",
-      "published": "Tue, 15 Dec 2026 17:34:46 GMT"
+      "published": "Tue, 15 Dec 2026 20:09:49 GMT"
     },
     {
       "region": "Northern Ireland • Belfast",
       "section": "northern-ireland",
       "outlet": "Belfast Telegraph",
-      "title": "Trump says Burnham has ‘opened up’ North Sea and UK will become ‘very rich’",
+      "title": "Champagne caution as doctors warn of severe eye injuries caused by flying corks",
       "summary": "",
-      "link": "https://www.belfasttelegraph.co.uk/news/uk/trump-says-burnham-has-opened-up-north-sea-and-uk-will-become-very-rich/a/166213753.html",
-      "image": "https://prod-img.belfasttelegraph.co.uk/public/news/uk/yph8pj-af8ea110-9e8e-4a68-af17-50df42599c34-mhie-beltel-online-urn-newsml-pressassociation-io-634f7f1f-6bdd-4b04-b7d4-849de2946fce-featureimage.jpg/alternates/BASE_SIXTEEN_NINE/af8ea110-9e8e-4a68-af17-50df42599c34_mhie-beltel-online_urn_newsml_pressassociation_io_634f7f1f-6bdd-4b04-b7d4-849de2946fce-featureimage.jpg",
-      "published": "Tue, 15 Dec 2026 18:06:14 GMT"
+      "link": "https://www.belfasttelegraph.co.uk/news/uk/champagne-caution-as-doctors-warn-of-severe-eye-injuries-caused-by-flying-corks/a/166221881.html",
+      "image": "https://prod-img.belfasttelegraph.co.uk/public/news/uk/37mfkk-656ffb95-14be-4837-a3c4-5359d08450c1-mhie-beltel-online-urn-newsml-pressassociation-io-8272de07-5c22-4698-968b-6fe017f03e07-featureimage.jpg/alternates/BASE_SIXTEEN_NINE/656ffb95-14be-4837-a3c4-5359d08450c1_mhie-beltel-online_urn_newsml_pressassociation_io_8272de07-5c22-4698-968b-6fe017f03e07-featureimage.jpg",
+      "published": "Tue, 15 Dec 2026 23:30:00 GMT"
     },
     {
       "region": "Northern Ireland • Belfast",
       "section": "northern-ireland",
       "outlet": "Belfast Telegraph",
-      "title": "King offers ‘heartfelt thanks’ to organisations tackling loneliness",
+      "title": "Mother of Henry Nowak’s killer scheduled to be deported in new year",
       "summary": "",
-      "link": "https://www.belfasttelegraph.co.uk/news/uk/king-offers-heartfelt-thanks-to-organisations-tackling-loneliness/a/166213530.html",
-      "image": "https://prod-img.belfasttelegraph.co.uk/public/news/uk/hnsm70-9c0aa8b3-89b8-47a8-b295-fc54ea9cd479-mhie-beltel-online-urn-newsml-pressassociation-io-1c366f9e-062f-495c-9c75-15eb22f240d1-featureimage.jpg/alternates/BASE_SIXTEEN_NINE/9c0aa8b3-89b8-47a8-b295-fc54ea9cd479_mhie-beltel-online_urn_newsml_pressassociation_io_1c366f9e-062f-495c-9c75-15eb22f240d1-featureimage.jpg",
-      "published": "Tue, 15 Dec 2026 18:00:00 GMT"
+      "link": "https://www.belfasttelegraph.co.uk/news/uk/mother-of-henry-nowaks-killer-scheduled-to-be-deported-in-new-year/a/166221278.html",
+      "image": "https://prod-img.belfasttelegraph.co.uk/public/news/uk/ev93ze-242957e0-19c5-49ad-b3b4-9a310bd490e7-mhie-beltel-online-urn-newsml-pressassociation-io-ae416425-ae57-4406-a326-9cb9fcd7e8b4-featureimage.jpg/alternates/BASE_SIXTEEN_NINE/242957e0-19c5-49ad-b3b4-9a310bd490e7_mhie-beltel-online_urn_newsml_pressassociation_io_ae416425-ae57-4406-a326-9cb9fcd7e8b4-featureimage.jpg",
+      "published": "Tue, 15 Dec 2026 22:08:26 GMT"
     },
     {
       "region": "Northern Ireland • Belfast",
       "section": "northern-ireland",
       "outlet": "Belfast Telegraph",
-      "title": "Woman arrested by gardai probing death of Daniel Aruebose",
+      "title": "Harry and Meghan reveal Christmas card featuring Archie and Lili",
       "summary": "",
-      "link": "https://www.belfasttelegraph.co.uk/news/republic-of-ireland/woman-arrested-by-gardai-probing-death-of-daniel-aruebose/a/166213091.html",
-      "image": "https://prod-img.belfasttelegraph.co.uk/public/news/republic-of-ireland/fz0bh8-64b7cf16-10f0-4427-ab10-2cac67b122d8-mhie-beltel-online-urn-newsml-pressassociation-io-78cc48ae-3dda-4c50-804f-580064f4d79e-featureimage.jpg/alternates/BASE_SIXTEEN_NINE/64b7cf16-10f0-4427-ab10-2cac67b122d8_mhie-beltel-online_urn_newsml_pressassociation_io_78cc48ae-3dda-4c50-804f-580064f4d79e-featureimage.jpg",
-      "published": "Tue, 15 Dec 2026 17:51:07 GMT"
-    },
-    {
-      "region": "Northern Ireland • Belfast & Ulster",
-      "section": "northern-ireland",
-      "outlet": "The Irish News",
-      "title": "Donald Trump agrees to sit for deposition in 10 billion-dollar BBC lawsuit",
-      "summary": "He launched the lawsuit after the corporation apologised but declined to compensate him for the way a Panorama documentary edited a speech he made.",
-      "link": "https://www.irishnews.com/news/uk/donald-trump-agrees-to-sit-for-deposition-in-10-billion-dollar-bbc-lawsuit-HPXBDESVBJI47OXRGZ35X3EKMY/",
-      "image": "https://irishnews-irishnews-prod.web.arc-cdn.net/resizer/OnwMvRznfnbL27lMMM_LDnzzsQk=/1536x1097/cloudfront-eu-central-1.images.arcpublishing.com/irishnews/R4EGGYSC3FODLAZ5MFNTAHEZMQ.jpg",
-      "published": "Tue, 15 Dec 2026 18:37:59 +0000"
-    },
-    {
-      "region": "Northern Ireland • Belfast & Ulster",
-      "section": "northern-ireland",
-      "outlet": "The Irish News",
-      "title": "Cannabis on private prescription may be riskier than illegal drug, advisers warn",
-      "summary": "A 2018 change in the law made it legal to prescribe cannabis-based products for medicinal use (CBPMs) in the UK.",
-      "link": "https://www.irishnews.com/news/uk/cannabis-on-private-prescription-may-be-riskier-than-illegal-drug-advisers-warn-6KMIKXA5UNOTFPPWEOQFDT4XYA/",
-      "image": "https://irishnews-irishnews-prod.web.arc-cdn.net/resizer/KQr0J151qzDW8ZwlT7GVVTLjPug=/1536x1097/cloudfront-eu-central-1.images.arcpublishing.com/irishnews/CG2UXAU6BVMGJF7ZXZPUOF4LIA.jpg",
-      "published": "Tue, 15 Dec 2026 18:18:50 +0000"
-    },
-    {
-      "region": "Northern Ireland • Belfast & Ulster",
-      "section": "northern-ireland",
-      "outlet": "The Irish News",
-      "title": "Thunderbirds return with new immersive video game",
-      "summary": "The game, launched on Roblox, was inspired by the 1960s sci-fi series which follows the exploits of International Rescue.",
-      "link": "https://www.irishnews.com/entertainment/thunderbirds-return-with-new-immersive-video-game-M25TX3UEW5LZRPUH2Z2WOKUL7Y/",
-      "image": "https://irishnews-irishnews-prod.web.arc-cdn.net/resizer/qwtPmamQ1VyR5TmvmOu8QRhLTPM=/1536x1097/cloudfront-eu-central-1.images.arcpublishing.com/irishnews/5BCBDWZTCFJE3NJGNP5ED2OASA.jpg",
-      "published": "Tue, 15 Dec 2026 18:14:35 +0000"
+      "link": "https://www.belfasttelegraph.co.uk/news/uk/harry-and-meghan-reveal-christmas-card-featuring-archie-and-lili/a/166221202.html",
+      "image": "https://prod-img.belfasttelegraph.co.uk/public/news/uk/hxmk6s-004fb736-c208-4c1f-9735-16b23304e4a0-mhie-beltel-online-urn-newsml-pressassociation-io-f38c2b6c-0dc9-44c8-8768-5dec08f01934-featureimage.jpg/alternates/BASE_SIXTEEN_NINE/004fb736-c208-4c1f-9735-16b23304e4a0_mhie-beltel-online_urn_newsml_pressassociation_io_f38c2b6c-0dc9-44c8-8768-5dec08f01934-featureimage.jpg",
+      "published": "Tue, 15 Dec 2026 22:00:00 GMT"
     },
     {
       "region": "Northern Ireland • Belfast",
       "section": "northern-ireland",
       "outlet": "Belfast Live",
-      "title": "Aer Lingus 12-hour Christmas strike threat as Fórsa union serves notice for December 23",
-      "summary": "Aer Lingus workers are set to take part in a 12-hour stoppage just two days before Christmas in protest against proposed redundancies and company restructures",
-      "link": "https://www.belfastlive.co.uk/news/northern-ireland/aer-lingus-12-hour-christmas-35060748",
-      "image": "https://i2-prod.birminghammail.co.uk/news/uk-news/article35060740.ece/ALTERNATES/s98/0_Aer-Lingus-industrial-action.jpg",
-      "published": "Tue, 15 Dec 2026 18:45:10 +0000"
+      "title": "Major EU funded works on Waterworks gets approval despite environmental concerns",
+      "summary": "There will be park entrance improvements, an improved plaza, new lighting, replacement platforms, a new viewing area. And a basketball court",
+      "link": "https://www.belfastlive.co.uk/news/belfast-news/major-eu-funded-works-waterworks-35061013",
+      "image": "https://i2-prod.belfastlive.co.uk/incoming/article34782985.ece/ALTERNATES/s98/0_waterworks.jpg",
+      "published": "Tue, 15 Dec 2026 21:41:19 +0000"
     },
     {
       "region": "Northern Ireland • Belfast",
       "section": "northern-ireland",
       "outlet": "Belfast Live",
-      "title": "71 faces snapped enjoying the Belfast Christmas Market at the weekend",
-      "summary": "The city centre was buzzing this weekend!",
-      "link": "https://www.belfastlive.co.uk/whats-on/music-nightlife-news/gallery/71-faces-snapped-enjoying-belfast-35057347",
-      "image": "https://i2-prod.belfastlive.co.uk/incoming/article35057269.ece/ALTERNATES/s98/0_Belfast-Christmas-Socials-_JK02.jpg",
-      "published": "Tue, 15 Dec 2026 18:34:39 +0000"
+      "title": "Plan for flats on exclusive Belfast street met with scores of objections",
+      "summary": "The blueprints for the old car dealership include an apartment block, community garden car parking and new access roads",
+      "link": "https://www.belfastlive.co.uk/news/belfast-news/plan-flats-exclusive-belfast-street-35059960",
+      "image": "https://i2-prod.belfastlive.co.uk/news/belfast-news/article35059924.ece/ALTERNATES/s98/2_Ladas-Drive-East-Belfast.png",
+      "published": "Tue, 15 Dec 2026 21:37:13 +0000"
     },
     {
       "region": "Northern Ireland • Belfast",
       "section": "northern-ireland",
       "outlet": "Belfast Live",
-      "title": "Northern Ireland health workers to take industrial action on day before Christmas Eve",
-      "summary": "“Stormont must immediately ensure that pay increases are made or action will rapidly escalate.”",
-      "link": "https://www.belfastlive.co.uk/news/northern-ireland/northern-ireland-health-workers-take-35060713",
-      "image": "https://i2-prod.belfastlive.co.uk/incoming/article23659778.ece/ALTERNATES/s98/1_Ulster-Hospital-06_JKjpgstock.jpg",
-      "published": "Tue, 15 Dec 2026 18:31:09 +0000"
+      "title": "Man put boy of 13 and pregnant woman 'in fear of their lives' during 'appalling' incidents",
+      "summary": "The 47-year-old was recognised by the child when he shouted 'INLA. Hand over the money' with a distinctive stammer",
+      "link": "https://www.belfastlive.co.uk/news/man-put-boy-13-pregnant-35059905",
+      "image": "https://i2-prod.belfastlive.co.uk/news/northern-ireland/article30720518.ece/ALTERNATES/s98/0_01JGXT2NTPVTVSR37MSGE8S90J.jpg",
+      "published": "Tue, 15 Dec 2026 21:25:32 +0000"
+    },
+    {
+      "region": "Midlands",
+      "section": "midlands",
+      "outlet": "BBC Midlands",
+      "title": "West Ham co-owner Sullivan faces new sexual misconduct claims from 12 women",
+      "summary": "The women accuse the billionaire businessman, the former co-owner of Birmingham City, of sexual abuse and predatory behaviour - claims he denies.",
+      "link": "https://www.bbc.co.uk/news/articles/cqdjvv8zgrzdo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e22f/live/9d26c050-f7e5-11f1-a11e-7d1d67700488.jpg",
+      "published": "Tue, 15 Dec 2026 22:00:03 GMT"
     },
     {
       "region": "Midlands",
@@ -824,44 +804,44 @@
       "published": "Tue, 15 Dec 2026 11:54:31 GMT"
     },
     {
-      "region": "Midlands",
+      "region": "Midlands • Birmingham",
       "section": "midlands",
-      "outlet": "BBC Midlands",
-      "title": "Murderer jailed after victim's cry heard on 999 call",
-      "summary": "Paul Holloway is sentenced to a minimum prison term of 23 years for the murder of Mark Regan.",
-      "link": "https://www.bbc.co.uk/news/articles/cq99ez13l0jvo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/dedd/live/ec241ba0-d862-11f1-a701-fddedf244c16.jpg",
-      "published": "Tue, 15 Dec 2026 17:45:51 GMT"
+      "outlet": "BirminghamLive",
+      "title": "Witness appeal after man, 21, dies in crash near Bridgnorth",
+      "summary": "The 21-year-old man was pronounced dead at the scene",
+      "link": "https://www.birminghammail.co.uk/news/midlands-news/witness-appeal-after-man-21-35061014",
+      "image": "https://i2-prod.birminghammail.co.uk/incoming/article35061038.ece/ALTERNATES/s98/1_Screenshot-2026-12-15-205608.png",
+      "published": "Tue, 15 Dec 2026 21:02:47 +0000"
     },
     {
       "region": "Midlands • Birmingham",
       "section": "midlands",
       "outlet": "BirminghamLive",
-      "title": "Aer Lingus Christmas strike confirmed as staff walk out on December 23",
-      "summary": "Aer Lingus workers are set to take part in a 12-hour work stoppage from on Wednesday, December 23, in protest against proposed redundancies and company restructuring",
-      "link": "https://www.birminghammail.co.uk/news/uk-news/aer-lingus-christmas-strike-confirmed-35060746",
-      "image": "https://i2-prod.birminghammail.co.uk/news/uk-news/article35060734.ece/ALTERNATES/s98/0_New-livery-of-the-Irish-Rugby-Team-on-the-Aer-Lingus-company-Barcelona-Spain-24-Mar-2024.jpg",
-      "published": "Tue, 15 Dec 2026 18:36:58 +0000"
+      "title": "Prince William FULL TRANSCRIPT: Every word on Aston Villa, Unai Emery, owners NSWE and more",
+      "summary": "Every word Prince William exclusively told the Claret & Blue Podcast after opening up on his love for Aston Villa",
+      "link": "https://www.birminghammail.co.uk/sport/football/football-news/sky-limit-every-word-prince-35057055",
+      "image": "https://i2-prod.birminghammail.co.uk/incoming/article35059147.ece/ALTERNATES/s98/0_08-12-2026_AP-PWClaretBluePodcast-015JPG.jpg",
+      "published": "Tue, 15 Dec 2026 19:00:00 +0000"
     },
     {
       "region": "Midlands • Birmingham",
       "section": "midlands",
       "outlet": "BirminghamLive",
-      "title": "Jaguar Land Rover hit with legal challenge over Defender design",
-      "summary": "JLR issued a cease and desist letter ahead of the BYD Ti7's arrival in the UK in January",
-      "link": "https://www.birminghammail.co.uk/news/midlands-news/jaguar-land-rover-hit-legal-35059362",
-      "image": "https://i2-prod.birminghammail.co.uk/incoming/article35059640.ece/ALTERNATES/s98/0_NWP_BEM_090425JLR_11JPG.jpg",
-      "published": "Tue, 15 Dec 2026 18:11:57 +0000"
+      "title": "Dudley drugs bust sees two arrested as cash, clothes and more discovered at address",
+      "summary": "Officers carried out the raid after concerns were raised over suspected drug dealing",
+      "link": "https://www.birminghammail.co.uk/news/midlands-news/dudley-drugs-bust-sees-two-35060707",
+      "image": "https://i2-prod.birminghammail.co.uk/incoming/article35060761.ece/ALTERNATES/s98/1_Screenshot-2026-12-15-182711.png",
+      "published": "Tue, 15 Dec 2026 18:56:21 +0000"
     },
     {
-      "region": "Midlands • Birmingham",
+      "region": "Midlands • Nottingham",
       "section": "midlands",
-      "outlet": "BirminghamLive",
-      "title": "Trouble breaks out in Handsworth Wood as violent disorder probe launched",
-      "summary": "Officers were called to Handsworth Wood earlier this afternoon, Tuesday, December 15",
-      "link": "https://www.birminghammail.co.uk/news/midlands-news/trouble-breaks-out-handsworth-wood-35060042",
-      "image": "https://i2-prod.birminghammail.co.uk/incoming/article35060272.ece/ALTERNATES/s98/2_OF-Birmingham-Live-YouTube-Thumbnail-copy-2-4-Birmingham-Live-Template-6-1.png",
-      "published": "Tue, 15 Dec 2026 17:56:39 +0000"
+      "outlet": "Nottinghamshire Live",
+      "title": "Heartbroken Nottinghamshire mum demands urgent change after son, 14, died at dangerous crossing",
+      "summary": "Josh Travis was hit by a train at a crossing that the authorities knew was high-risk",
+      "link": "https://www.nottinghampost.com/news/local-news/heartbroken-nottinghamshire-mum-demands-urgent-11280922",
+      "image": "https://i2-prod.nottinghampost.com/incoming/article11281276.ece/ALTERNATES/s98/3_JAJ_TEM_151226JoshTravis_006JPG.jpg",
+      "published": "Tue, 15 Dec 2026 18:54:31 +0000"
     },
     {
       "region": "Midlands • Nottingham",
@@ -882,16 +862,6 @@
       "link": "https://www.nottinghampost.com/whats-on/food-drink/gallery/tucked-away-beeston-shop-serving-11280783",
       "image": "https://i2-prod.nottinghampost.com/incoming/article11280976.ece/ALTERNATES/s98/1_JAJ_TEM_151226Focaccia_002JPG.jpg",
       "published": "Tue, 15 Dec 2026 14:40:38 +0000"
-    },
-    {
-      "region": "Midlands • Nottingham",
-      "section": "midlands",
-      "outlet": "Nottinghamshire Live",
-      "title": "Nottingham Forest hit with Murillo blow as defender banned for Everton clash",
-      "summary": "Nottingham Forest will be without Brazilian defender Murillo for this weekend’s showdown with Everton following the yellow card he picked up in the draw with Sunderland",
-      "link": "https://www.nottinghampost.com/sport/football/football-news/nottingham-forest-everton-murillo-ban-11280888",
-      "image": "https://i2-prod.hampshirelive.news/incoming/article11280884.ece/ALTERNATES/s98/0_GettyImages-2309731549.jpg",
-      "published": "Tue, 15 Dec 2026 14:31:54 +0000"
     },
     {
       "region": "Midlands • Leicester",
@@ -931,7 +901,17 @@
       "summary": "Michelle Pearson, 37, and her four youngest children died following a fire at their home in Salford.",
       "link": "https://www.bbc.co.uk/news/articles/ck5y1n42zv37o?at_medium=RSS&at_campaign=rss",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/56cf/live/042fefd0-c0da-11f1-8cf3-7dbc6a5861dd.png",
-      "published": "Tue, 15 Dec 2026 18:24:00 GMT"
+      "published": "Tue, 15 Dec 2026 20:22:00 GMT"
+    },
+    {
+      "region": "North of England • Greater Manchester",
+      "section": "north-england",
+      "outlet": "BBC Manchester",
+      "title": "Mum demands justice as son's suspected killer found in Australia",
+      "summary": "Ex-soldier Daniel Burke went to Ukraine to help in their war against Russia when he was killed.",
+      "link": "https://www.bbc.co.uk/news/articles/cqm2ldv3z3vgo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ce51/live/3aafe430-b951-11ef-84bf-dbb52689c9f2.jpg",
+      "published": "Tue, 15 Dec 2026 20:01:50 GMT"
     },
     {
       "region": "North of England • Greater Manchester",
@@ -946,72 +926,62 @@
     {
       "region": "North of England • Greater Manchester",
       "section": "north-england",
-      "outlet": "BBC Manchester",
-      "title": "£900,000 council thief exploited weaknesses in system, report finds",
-      "summary": "An audit report says measures have since been put in place to reduce the risk of further fraud.",
-      "link": "https://www.bbc.co.uk/news/articles/cwq6englmdm5o?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/de68/live/adbf4340-f86e-11f1-9530-a1ac7bb3bb16.jpg",
-      "published": "Tue, 15 Dec 2026 12:55:56 GMT"
+      "outlet": "Manchester Evening News",
+      "title": "Doctors issue warning over risk of severe eye injuries over Christmas due to Champagne or prosecco",
+      "summary": "A man needed eye surgery after being hit with a flying cork",
+      "link": "https://www.manchestereveningnews.co.uk/news/uk-news/doctors-issue-warning-over-risk-35058117",
+      "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article35058218.ece/ALTERNATES/s98/0_How-to-stop-heartburn-and-painful-bloating-during-Christmas-week.jpg",
+      "published": "Tue, 15 Dec 2026 23:30:00 +0000"
     },
     {
       "region": "North of England • Greater Manchester",
       "section": "north-england",
       "outlet": "Manchester Evening News",
-      "title": "Man City vs Bradford City LIVE team news as Maresca gives Haaland and four other stars the night off",
-      "summary": "Manchester City welcome Bradford City to the Etihad tonight in a Carabao Cup quarter-final",
+      "title": "Andy Burnham promises to show Donald Trump iconic Manchester monument when city hosts next G20 summit",
+      "summary": "The PM said it represented the 'connection' between the UK and the US presidency",
+      "link": "https://www.manchestereveningnews.co.uk/news/greater-manchester-news/andy-burnham-promises-show-donald-35061178",
+      "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article35061174.ece/ALTERNATES/s98/0_The-US-Hosts-The-G20-Leaders-Summit-In-Doral-Florida.jpg",
+      "published": "Tue, 15 Dec 2026 23:05:55 +0000"
+    },
+    {
+      "region": "North of England • Greater Manchester",
+      "section": "north-england",
+      "outlet": "Manchester Evening News",
+      "title": "Man City vs Bradford reaction as Rayan Cherki states aim and Enzo Maresca tackles squad question",
+      "summary": "Manchester City beat Bradford City 5-0 in the Carabao Cup quarter-finals",
       "link": "https://www.manchestereveningnews.co.uk/sport/football/football-news/man-city-vs-bradford-live-35060083",
-      "image": "https://i2-prod.manchestereveningnews.co.uk/sport/football/article35060227.ece/ALTERNATES/s98/0_GettyImages-2307316057jpgManch.jpg",
-      "published": "Tue, 15 Dec 2026 18:39:31 +0000"
-    },
-    {
-      "region": "North of England • Greater Manchester",
-      "section": "north-england",
-      "outlet": "Manchester Evening News",
-      "title": "EuroMillions results: Winning numbers for tonight's £14m jackpot - Tuesday, December 15",
-      "summary": "Live results checker for tonight's EuroMillions draw",
-      "link": "https://www.manchestereveningnews.co.uk/news/uk-news/euromillions-results-winning-numbers-tonights-35058892",
-      "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article35058897.ece/ALTERNATES/s98/0_EuroMillions-jackpot.jpg",
-      "published": "Tue, 15 Dec 2026 18:30:00 +0000"
-    },
-    {
-      "region": "North of England • Greater Manchester",
-      "section": "north-england",
-      "outlet": "Manchester Evening News",
-      "title": "Nonsensical Trafford street sign branded 'embarrassing' and a 'shambles'",
-      "summary": "A second sign was put up in the wrong county",
-      "link": "https://www.manchestereveningnews.co.uk/news/greater-manchester-news/nonsensical-trafford-street-sign-branded-35060583",
-      "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article35060588.ece/ALTERNATES/s98/0_stret-sign.jpg",
-      "published": "Tue, 15 Dec 2026 18:27:30 +0000"
+      "image": "https://i2-prod.manchestereveningnews.co.uk/sport/football/article35061099.ece/ALTERNATES/s98/0_GettyImages-2310063935.jpg",
+      "published": "Tue, 15 Dec 2026 23:00:59 +0000"
     },
     {
       "region": "North of England • Liverpool & Merseyside",
       "section": "north-england",
       "outlet": "Liverpool Echo",
-      "title": "I tried £250 device that promised to transform my sleep",
-      "summary": "As a loud snorer, I was curious to see if my sleep could be improved by a clinically-backed gadget",
-      "link": "https://www.liverpoolecho.co.uk/whats-on/shopping/tried-250-device-promised-transform-35059990",
-      "image": "https://i2-prod.liverpoolecho.co.uk/incoming/article35060075.ece/ALTERNATES/s98/0_unnamed_result.jpg",
-      "published": "Tue, 15 Dec 2026 18:41:27 +0000"
+      "title": "Liverpool given definitive reason why Florian Wirtz didn't get a penalty vs Leeds",
+      "summary": "Many Liverpool fans were left furious by the decision during the goalless draw at Anfield",
+      "link": "https://www.liverpoolecho.co.uk/sport/football/football-news/liverpool-florian-wirtz-penalty-leeds-35061177",
+      "image": "https://i2-prod.liverpoolecho.co.uk/incoming/article35061185.ece/ALTERNATES/s98/0_GettyImages-2309527940.jpg",
+      "published": "Tue, 15 Dec 2026 23:02:01 +0000"
     },
     {
       "region": "North of England • Liverpool & Merseyside",
       "section": "north-england",
       "outlet": "Liverpool Echo",
-      "title": "Kirkdale neighbours 'terrified' after woman found dead as murder probe launched",
-      "summary": "Two women, aged 27 and 28, have been arrested on suspicion of murder",
-      "link": "https://www.liverpoolecho.co.uk/news/liverpool-news/kirkdale-neighbours-terrified-after-woman-35058040",
-      "image": "https://i2-prod.liverpoolecho.co.uk/incoming/article35059742.ece/ALTERNATES/s98/0_A-police-scene-on-Argos-Place-in-Kirkdale-today.jpg",
-      "published": "Tue, 15 Dec 2026 18:27:57 +0000"
+      "title": "Ian Rush feared 'time was up' with partner Carol saving Liverpool legend's life",
+      "summary": "Ian Rush has opened up about being hospitalised after collapsing at home",
+      "link": "https://www.liverpoolecho.co.uk/sport/football/football-news/ian-rush-health-partner-liverpool-35061132",
+      "image": "https://i2-prod.liverpoolecho.co.uk/sport/football/football-news/article35061130.ece/ALTERNATES/s98/0_Manchester-City-v-Liverpool-Emirates-FA-Cup-Quarter-Final.jpg",
+      "published": "Tue, 15 Dec 2026 21:57:20 +0000"
     },
     {
       "region": "North of England • Liverpool & Merseyside",
       "section": "north-england",
       "outlet": "Liverpool Echo",
-      "title": "Wallasey Tunnel LIVE as traffic queues due to blocked lane",
-      "summary": "An obstruction in the tunnel has led to long tailbacks this evening",
-      "link": "https://www.liverpoolecho.co.uk/news/liverpool-news/wallasey-tunnel-live-updates-traffic-35060508",
-      "image": "https://i2-prod.liverpoolecho.co.uk/incoming/article35060528.ece/ALTERNATES/s98/0_BHR_LEC_151226_TUNNELjpeg.jpg",
-      "published": "Tue, 15 Dec 2026 18:12:19 +0000"
+      "title": "EuroMillions results LIVE: Winning National Lottery results for £14m jackpot on Tuesday, December 15",
+      "summary": "A staggering amount of money is up for grabs in tonight's EuroMillions draw",
+      "link": "https://www.liverpoolecho.co.uk/news/uk-world-news/live-winning-euromillions-numbers-tonight-35058340",
+      "image": "https://i2-prod.liverpoolecho.co.uk/news/article33693282.ece/ALTERNATES/s98/1_EuroMillions.jpg",
+      "published": "Tue, 15 Dec 2026 20:51:27 +0000"
     },
     {
       "region": "North of England • Leeds & Yorkshire",
@@ -1047,47 +1017,47 @@
       "region": "North of England • Newcastle",
       "section": "north-england",
       "outlet": "ChronicleLive",
-      "title": "Reform UK defies the experts and stakes its reputation in Gateshead on flyover link road reopening",
-      "summary": "Reform UK's desire to press ahead with restoring the A167 link road between the Five Bridges and Park Lane roundabouts flies in the face of expert opinion",
-      "link": "https://www.chroniclelive.co.uk/news/news-opinion/reform-uk-defies-experts-stakes-35059691",
-      "image": "https://i2-prod.chroniclelive.co.uk/incoming/article35025811.ece/ALTERNATES/s98/0_SGP_NEC_251126FLY07JPG.jpg",
-      "published": "Tue, 15 Dec 2026 18:39:26 +0000"
+      "title": "Sister's terrifying brush with killer who kept woman's body in freezer",
+      "summary": "Delia McInerney's sister was in search for answers and was due to meet up with the man who killed her",
+      "link": "https://www.chroniclelive.co.uk/news/uk-news/sisters-terrifying-brush-killer-who-35061108",
+      "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article35061073.ece/ALTERNATES/s98/2_George-Gordon-court-case.jpg",
+      "published": "Tue, 15 Dec 2026 22:09:41 +0000"
     },
     {
       "region": "North of England • Newcastle",
       "section": "north-england",
       "outlet": "ChronicleLive",
-      "title": "Tyne Bridge restoration could extend into 2029 as council seeks new cash for extra repairs",
-      "summary": "Newcastle City Council is asking for extra Government funds to expand the Tyne Bridge restoration works, but says that the North East icon will still be looking its best for 2028's 100th anniversary",
-      "link": "https://www.chroniclelive.co.uk/news/north-east-news/tyne-bridge-restoration-could-extend-35060239",
-      "image": "https://i2-prod.chroniclelive.co.uk/incoming/article35060246.ece/ALTERNATES/s98/0_NGR-261026-TYNETRAFFIC01jpeg.jpg",
-      "published": "Tue, 15 Dec 2026 18:29:12 +0000"
+      "title": "Two cats put to sleep after 'severe neglect and suffering' at hands of Gateshead man",
+      "summary": "A vet who gave evidence in the case concluded that Loki’s injury was very likely to have been non-accidental",
+      "link": "https://www.chroniclelive.co.uk/news/north-east-news/two-cats-put-sleep-after-35061011",
+      "image": "https://i2-prod.chroniclelive.co.uk/incoming/article35061025.ece/ALTERNATES/s98/0_imagemaker-2026-12-15T204741106.jpg",
+      "published": "Tue, 15 Dec 2026 21:37:28 +0000"
     },
     {
       "region": "North of England • Newcastle",
       "section": "north-england",
       "outlet": "ChronicleLive",
-      "title": "Byker tip death: Heartbreak as man dies at scene after being hit by car",
-      "summary": "Police and ambulance crews were called to the Byker tip, on Glasshouse Street in Newcastle",
-      "link": "https://www.chroniclelive.co.uk/news/north-east-news/newcastle-police-incident-live-updates-35054836",
-      "image": "https://i2-prod.chroniclelive.co.uk/incoming/article35059218.ece/ALTERNATES/s98/0_CCP_NEC_141226_BYKER14JPG.jpg",
-      "published": "Tue, 15 Dec 2026 18:08:33 +0000"
+      "title": "Winning EuroMillions and Thunderball numbers for Tuesday's £14m jackpot",
+      "summary": "All of the important details about the Euromillions and Thunderball draws",
+      "link": "https://www.chroniclelive.co.uk/news/uk-news/winning-euromillions-thunderball-numbers-tuesdays-35060971",
+      "image": "https://i2-prod.gazettelive.co.uk/incoming/article33876189.ece/ALTERNATES/s98/0_EuroMillions-jackpot.jpg",
+      "published": "Tue, 15 Dec 2026 21:03:24 +0000"
     }
   ],
   "ai_briefing": {
-    "source_mode": "Built-in socio-economic and national summary",
+    "source_mode": "Built-in Socio-Economic & National Summary (set GEMINI_API_KEY for AI prose)",
     "paragraphs": [
-      "Compiled at **2026-12-15 18:54 UTC**. Reporting across the UK centres on household cost pressures, public-service strain, digital and physical security, and institutional accountability. Key figures in context include **£217m** (European governments have voted to reallocate €260m (£217m) of funds towards their own programme of human and...); **£3.85bn** (£3.85bn fighter jet contract will make war 'less likely', says Streeting); **£9bn** (More than £9bn of COVID fraud and errors still not recovered, MPs say); **£10.9bn** (More than £9bn of the estimated £10.9bn lost to fraud and error during the COVID pandemic has still not been...); **£109,000** (A \"complete drop off\" from the whisky trade has left Moray's marine services with a £109,000 budget black hole).",
+      "Compiled at **2026-12-16 00:02 UTC**. Reporting across the UK centres on household cost pressures, public-service strain, digital and physical security, and institutional accountability. Key figures in context include **£180** (PM expected to back reducing £180-a-year fee by £30 after weeks of speculation over broadcaster’s funding Andy...); **£30** (PM expected to back reducing £180-a-year fee by £30 after weeks of speculation over broadcaster’s funding Andy...); **£3.85bn** (£3.85bn fighter jet contract will make war 'less likely', says Streeting); **£9bn** (More than £9bn of COVID fraud and errors still not recovered, MPs say); **£10.9bn** (More than £9bn of the estimated £10.9bn lost to fraud and error during the COVID pandemic has still not been...).",
       "National and Westminster coverage focuses on UK-wide statecraft, regulation, defence, and care oversight, while Scotland, Wales, Northern Ireland, and English regions show how devolved policy, local budgets, and regional infrastructure shape the same pressures differently on the ground."
     ],
     "bullets": [
-      "**UK Politics & National:** SNP stands in way of Burnham’s plan to water down UK electric vehicle target; BBC faces further cuts under Andy Burnham’s funding plans, chair warns. Figures: **£3.85bn** (£3.85bn fighter jet contract will make war 'less likely', says Streeting); **£9bn** (More than £9bn of COVID fraud and errors still not recovered, MPs say).",
+      "**UK Politics & National:** Andy Burnham prepares to cut licence fee in plan to secure BBC’s future; Trump rejects AI restrictions ‘to protect brilliant geniuses’ as UK seeks international safety pact. Figures: **£180** (PM expected to back reducing £180-a-year fee by £30 after weeks of speculation over broadcaster’s funding Andy...); **£30** (PM expected to back reducing £180-a-year fee by £30 after weeks of speculation over broadcaster’s funding Andy...).",
       "**London & South East:** Pre-Christmas Tube strikes called off after talks; Restaurant helps allergy sufferers eat confidently.",
-      "**Scotland:** Eljamel patient had three brain surgeries after terminal cancer misdiagnosis; Extra police officers to tackle violence and disorder in Glasgow city centre. Figures: **£109,000** (A \"complete drop off\" from the whisky trade has left Moray's marine services with a £109,000 budget black hole).",
-      "**Wales:** Puppies sold at 'industrial scale' in £1.3m fraud as dead dogs and cash found; Welsh government reduces job training cuts after criticism. Figures: **£1.3m** (Puppies sold at 'industrial scale' in £1.3m fraud as dead dogs and cash found); **10 years** (Mackenzie Davies, 18, has been locked up for 10 years after raping a woman outside Hilton Cardiff Hotel and...).",
-      "**Northern Ireland:** Men convicted of kidnap and assault of Kevin Lunney have sentences reduced; Proposals to give Irish a 'greater presence' in public realm published. Figures: **10 billion** (Donald Trump agrees to sit for deposition in 10 billion-dollar BBC lawsuit).",
-      "**Midlands:** 'Smug' doorman's one punch of colleague was fatal; Birmingham named as UK's 'most generous' city. Figures: **23 years** (Paul Holloway is sentenced to a minimum prison term of 23 years for the murder of Mark Regan).",
-      "**North of England:** Mother and children's arson deaths probably preventable, says coroner; 'Greedy' pharmacist jailed over online drug sales. Figures: **£900,000** (£900,000 council thief exploited weaknesses in system, report finds); **£14m** (EuroMillions results: Winning numbers for tonight's £14m jackpot - Tuesday, December 15)."
+      "**Scotland:** Eljamel patient had three brain surgeries after terminal cancer misdiagnosis; Extra police officers to tackle violence and disorder in Glasgow city centre. Figures: **£30,000** (Glasgow GP manager exploited Covid disruption to embezzle almost £30,000); **£29,760** (Glasgow GP practice manager James Minnis admits embezzling £29,760 from Woodside Health Centre during Covid;...).",
+      "**Wales:** Woman fears contraceptive jab could have caused her brain tumours; West Ham co-owner Sullivan faces new sexual misconduct claims. Figures: **£1.3m** (Puppies sold at 'industrial scale' in £1.3m fraud as dead dogs and cash found); **10 years** (Mackenzie Davies, 18, has been locked up for 10 years after raping a woman outside Hilton Cardiff Hotel and...).",
+      "**Northern Ireland:** Men convicted of kidnap and assault of Kevin Lunney have sentences reduced; Proposals to give Irish a 'greater presence' in public realm published.",
+      "**Midlands:** West Ham co-owner Sullivan faces new sexual misconduct claims from 12 women; 'Smug' doorman's one punch of colleague was fatal.",
+      "**North of England:** Mother and children's arson deaths probably preventable, says coroner; Mum demands justice as son's suspected killer found in Australia. Figures: **£14m** (EuroMillions results LIVE: Winning National Lottery results for £14m jackpot on Tuesday, December 15)."
     ]
   }
 }

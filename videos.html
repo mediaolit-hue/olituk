@@ -113,6 +113,25 @@
             margin-left: auto;
             margin-right: auto;
         }
+
+            /* ...your existing CSS stays above... */
+    .video-feed-container {
+        align-items: center;
+    }
+    .olit-embed-box {
+        width: 100%;
+        margin: 0 auto;
+        border: 2px solid var(--border-sharp);
+        border-top: 5px solid #b22222;
+        background: var(--bg-cream);
+    }
+    .olit-embed-video {
+        display: block;
+        width: 100%;
+        margin: 0 auto;
+    }
+</style>
+
         .video-feed-container {
             display: flex;
             flex-direction: column;
@@ -369,10 +388,7 @@
     <div class="video-feed-container">
 
         <article class="olit-embed-box">
-            <div class="olit-embed-head">
-                <span>The Olit / UK</span>
-                <span class="olit-embed-date">2026-12-18</span>
-            </div>
+           
             <div class="olit-embed-body">
                 <h3 class="olit-embed-title">Bridget Phillipson on Draft Bill Scope &amp; Criminal Responsibility</h3>
                 <video class="olit-embed-video" controls preload="metadata" playsinline aria-label="Bridget Phillipson on draft bill scope and criminal responsibility">
